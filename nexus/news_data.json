@@ -63,48 +63,5 @@
     ],
     "data_as_of": "2026-11-25T18:36:05Z",
     "id": "energy-d5b22ab22c257e48"
-  },
-  {
-    "title": "Report looks at reasons for Vogtle construction delays",
-    "summary": "A lack of a realistic schedule; a failure to adhere to the Nuclear Regulatory Commission’s quality assurance requirements; and changes to Westinghouse’s AP1000 incomplete reactor design during construction were the primary reasons Vogtle-3 and -4 suffered delays, a new report says. Columbia University’s Center on Global Energy Policy (CGEP) issued its report, “Insights into Construction Delays at the Vogtle Nuclear Plant: Primary Sources of Delay Identified by the Independent Construction Monitor,” on November 15. This report investigated the delays that ultimately made the country’s most recent commercial reactor project a costly affair and outlined the lessons learned that current and future projects can take from Vogtle.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-11-25/article-8619/report-looks-at-reasons-for-vogtle-construction-delays/",
-    "timestamp": "2026-11-25T15:24:00Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-11-25/article-8619/report-looks-at-reasons-for-vogtle-construction-delays/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-11-25T15:24:00Z",
-    "id": "energy-3f093440fc8ef00b"
-  },
-  {
-    "title": "Framatome Inaugurates Major Components Facility As France Prepares For Reactor Rollout",
-    "summary": "Framatome, the nuclear engineering subsidiary of French state-owned utility EDF, has inaugurated a new €100m ($109m) nuclear component manufacturing facility as France prepares to advance its next generation of nuclear power projects. The facility at Le Creusot in eastern France is dedicated to the manufacturing and assembly of nuclear reactor pressure vessel internals. Framatome said the project entailed the acquisition and complete transformation of roughly 15,000 m2 of industrial spaces, with the integration of large-scale machining, welding and assembly equipment.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/framatome-inaugurates-major-components-facility-as-france-prepares-for-reactor-rollout-11-3-2026",
-    "timestamp": "2026-11-25T08:53:23Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/framatome-inaugurates-major-components-facility-as-france-prepares-for-reactor-rollout-11-3-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-11-25T08:53:23Z",
-    "id": "energy-29720cf10ac3bb44"
   }
 ]

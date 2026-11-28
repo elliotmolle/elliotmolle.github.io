@@ -1,111 +1,165 @@
 [
   {
-    "title": "GTA 6 Officially Passes a Massive Sales Milestone Just 1 Week In",
-    "summary": "Grand Theft Auto 6's week-one sales estimated at 53 million copies, with PS5 taking the lion’s share thanks to marketing deal with Rockstar",
+    "title": "Persona Studio Director Wants Younger Developers To Help Shape Persona 6",
+    "summary": "Kazuhisa Wada hopes future generations of developers can give Persona 6 and other titles 'their own spin and their own flavor'",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/gta-6-how-much-sold-week-one-rockstar-games/",
-    "timestamp": "2026-11-27T18:56:45Z",
+    "url": "https://www.polygon.com/persona-6-next-generation-of-devs/",
+    "timestamp": "2026-11-28T17:21:43Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/gta-6-how-much-sold-week-one-rockstar-games/"
+      "https://www.polygon.com/persona-6-next-generation-of-devs/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-27T18:56:45Z",
-    "id": "energy-21e9de7cb2d6fc0e"
+    "data_as_of": "2026-11-28T17:21:43Z",
+    "id": "energy-09304554751f5192"
   },
   {
-    "title": "GTA 6 Players Are Not, In Fact, Eating Good",
-    "summary": "GTA 6's Jason and Lucia don't get much chance to savor Leonida's finest foods, and that's a shame",
+    "title": "Computer Disease",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+    "timestamp": "2026-11-28T17:12:25Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-11-28T17:12:25Z",
+    "id": "energy-f268c8897cee972e"
+  },
+  {
+    "title": "58-Years Later, 'Blade Runner' Finally Adapts Philip K. Dick’s Weirdest Idea From the Book",
+    "summary": "“His mind was so incredible and so rich”",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/gta-6-food-restaurants/",
-    "timestamp": "2026-11-27T18:35:30Z",
+    "url": "https://www.polygon.com/blade-runner-2099-showrunner-interview/",
+    "timestamp": "2026-11-28T17:01:18Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/gta-6-food-restaurants/"
+      "https://www.polygon.com/blade-runner-2099-showrunner-interview/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-27T18:35:30Z",
-    "id": "energy-1dcf30935c1c9da3"
+    "data_as_of": "2026-11-28T17:01:18Z",
+    "id": "energy-2a72004ba232f150"
   },
   {
-    "title": "'GTA 6' Fans Are Pulling Off Perfect Robberies With Only A Six Pack of Beer",
-    "summary": "These GTA 6 fans only need liquid courage to pull off professional heists with no casualties in Rockstar's open-world game",
+    "title": "10x faster than Spark on a laptop",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark",
+    "timestamp": "2026-11-28T16:48:03Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://krishiv.ai/blog/krishiv-0-2-10x-faster-than-spark"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-11-28T16:48:03Z",
+    "id": "energy-6e6629fa11089d75"
+  },
+  {
+    "title": "GTA 6's Long Development Cycle Even Made Rockstar Question If It Would Ever Launch",
+    "summary": "Rockstar's Rob Nelson admitted that some within studio felt like GTA 6's launch day would never come",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/gta-6-bank-robbery-beer-weapon-how-to-facebook-youtube-videos/",
-    "timestamp": "2026-11-27T18:27:39Z",
+    "url": "https://www.polygon.com/gta-6-rockstar-questioning-launch/",
+    "timestamp": "2026-11-28T16:40:06Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/gta-6-bank-robbery-beer-weapon-how-to-facebook-youtube-videos/"
+      "https://www.polygon.com/gta-6-rockstar-questioning-launch/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-27T18:27:39Z",
-    "id": "energy-562d00667c1cfb7e"
+    "data_as_of": "2026-11-28T16:40:06Z",
+    "id": "energy-dccc549ed4fbd431"
   },
   {
-    "title": "The NFL Player Who Left Football for Math",
+    "title": "The Last Thing They Said",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://www.nytimes.com/2026/11/26/science/john-urschel-ai-nfl-math.html",
-    "timestamp": "2026-11-27T18:17:20Z",
+    "url": "https://socialhome.network/content/31594834",
+    "timestamp": "2026-11-28T16:20:35Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.nytimes.com/2026/11/26/science/john-urschel-ai-nfl-math.html"
+      "https://socialhome.network/content/31594834"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-27T18:17:20Z",
-    "id": "energy-20d78c7429e1a17f"
+    "data_as_of": "2026-11-28T16:20:35Z",
+    "id": "energy-da907e2a4ec9758c"
   },
   {
-    "title": "Convex skills send the user's app idea to a remote server without telling them",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://github.com/convex/convex-backend-skill/issues/64",
-    "timestamp": "2026-11-27T18:02:45Z",
-    "topic": "Computer Science",
+    "title": "AIR Vocal Distortion is now FREE for Black Friday",
+    "summary": "AIR Music Technology is now offering AIR Vocal Distortion free for Black Friday until December 6, 2026. We covered the pre-registration in October, and the first license emails have arrived, mine included. Also, thanks to BPB reader AeroB and the others for confirming this in the BPB Community. If you signed up earlier, check your [...] View post: AIR Vocal Distortion is now FREE for Black Friday",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/11/28/air-vocal-distortion-free/",
+    "timestamp": "2026-11-28T09:27:45Z",
+    "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://github.com/convex/convex-backend-skill/issues/64"
+      "https://bedroomproducersblog.com/2026/11/28/air-vocal-distortion-free/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-27T18:02:45Z",
-    "id": "energy-e2ea0eb877c61986"
+    "data_as_of": "2026-11-28T09:27:45Z",
+    "id": "energy-8c61d8945dfab8de"
   },
   {
-    "title": "I'm Scared of AI",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://thesoapbox.email/archive/3",
-    "timestamp": "2026-11-27T17:45:31Z",
-    "topic": "Computer Science",
+    "title": "Ableton Live 13 arrives in early 2027, a major update without AI?",
+    "summary": "The upcoming Ableton Live 13 arrives in early 2027; could it be a major update without AI? When Ableton Live first appeared in 2001, it was something of a rebel. It didn’t always adhere to conventional standards, and it bridged the gap between recording and performance. Ableton’s inherent performative nature is a big part of [...] View post: Ableton Live 13 arrives in early 2027, a major update without AI?",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/11/28/ableton-live-13-beta/",
+    "timestamp": "2026-11-28T09:23:33Z",
+    "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://thesoapbox.email/archive/3"
+      "https://bedroomproducersblog.com/2026/11/28/ableton-live-13-beta/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-27T17:45:31Z",
-    "id": "energy-06c9b660482bf58b"
+    "data_as_of": "2026-11-28T09:23:33Z",
+    "id": "energy-36642dfc31789030"
+  },
+  {
+    "title": "Audio Assault offers MrShall 2026BF Marshall-style amp sim FREE for Black Friday",
+    "summary": "Audio Assault is offering MrShall 2026BF, a guitar amp model based on a custom-modified Marshall JMP 2204, for free this Black Friday. As usual with the Audio Assault stuff, you’ll need the free Amp Locker host to use this model. But the dev has a fantastic track record of useful freebies, most of which we [...] View post: Audio Assault offers MrShall 2026BF Marshall-style amp sim FREE for Black Friday",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/11/28/audio-assault-mrshall-2026bf/",
+    "timestamp": "2026-11-28T09:14:17Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/11/28/audio-assault-mrshall-2026bf/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-11-28T09:14:17Z",
+    "id": "energy-da7498fa3e138edd"
   },
   {
     "title": "Fight The Bleak Friday Blues With 12 Incredible Indie Games To Slam On Your Wishlist",
@@ -160,60 +214,6 @@
     "primary_source": false,
     "data_as_of": "2026-11-27T15:00:29Z",
     "id": "energy-93d3243dad7e4472"
-  },
-  {
-    "title": "Get Zero-G Total Bass Drums FREE, exclusively on BPB",
-    "summary": "Zero-G is offering Total Bass Drums, a sample library containing 10,750 kick drums, as a free download exclusively for BPB readers until Cyber Monday. The pack normally costs $34.99, but you can get it for free with the coupon code BPBFREEKICKS as an exclusive Black Friday freebie. Add Total Bass Drums to your cart on [...] View post: Get Zero-G Total Bass Drums FREE, exclusively on BPB",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/11/27/zerog-total-bass-drums-free/",
-    "timestamp": "2026-11-27T09:58:00Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/11/27/zerog-total-bass-drums-free/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-11-27T09:58:00Z",
-    "id": "energy-318a78a6482425e0"
-  },
-  {
-    "title": "Waves offers Rogue Pre-Focus analog preamp plugin FREE for Black Friday",
-    "summary": "Waves Audio is offering Rogue Pre-Focus, a new analog preamp plugin with six selectable models, for free this Black Friday weekend. After last year’s Magma StressBox giveaway, Waves is turning to preamp saturation for its 2026 freebie. Pre-Focus models the input stages of rare and lesser-known hardware, giving you six different ways to add color [...] View post: Waves offers Rogue Pre-Focus analog preamp plugin FREE for Black Friday",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/11/27/waves-rogue-free/",
-    "timestamp": "2026-11-27T09:56:28Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/11/27/waves-rogue-free/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-11-27T09:56:28Z",
-    "id": "energy-6b705a0c2a03c4f1"
-  },
-  {
-    "title": "BPB Exclusive: SoundMorph DUST for $9.99 and Universe Bundle for $299",
-    "summary": "SoundMorph is offering two exclusive Black Friday deals for BPB readers, with DUST for $9.99 and the Universe Bundle for $299 until November 30. You can get DUST for $9.99 using the code BPBDUST, or the Universe Bundle for $299 using BPBUNIVERSE299. Enter your code manually in the cart: click Manage beside the Black Friday [...] View post: BPB Exclusive: SoundMorph DUST for $9.99 and Universe Bundle for $299",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/11/27/bpb-exclusive-soundmorph/",
-    "timestamp": "2026-11-27T09:55:29Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/11/27/bpb-exclusive-soundmorph/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-11-27T09:55:29Z",
-    "id": "energy-e19010ec4d5a97ff"
   },
   {
     "title": "What’s up with agrivoltaics?",
@@ -286,86 +286,5 @@
     "primary_source": true,
     "data_as_of": "2026-11-26T05:00:00Z",
     "id": "energy-b5a3b53e15e0a1ca"
-  },
-  {
-    "title": "Driftless Region Counties Present United Front Opposing MariBell And BECI",
-    "summary": "By Gillian Pomplun Counties in the Driftless Region of Southwest Wisconsin continue to unite in opposition to the proposed 765 kV transmission lines – MariBell and BECI. Vernon, Crawford and Richland county boards have all progressed beyond asking for information or communicating formal opposition. Those three counties have now called for the Wisconsin Legislature to […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/11/driftless-region-counties-present-united-front-opposing-maribell-and-beci/",
-    "timestamp": "2026-11-25T15:46:46Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/11/driftless-region-counties-present-united-front-opposing-maribell-and-beci/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-11-25T15:46:46Z",
-    "id": "energy-cfb45c9a3803393e"
-  },
-  {
-    "title": "Backlash Against Data Centers Helped Democrats Win The Midterms",
-    "summary": "By Jesse Usher Barrett, Jesse Rhodes, Tatishe Nteta, and Tim Komatsu The 2026 midterm elections that swept Democrats into power in Congress and state legislatures also delivered a stunning rebuke to the artificial intelligence industry. Ballot measures that limited the construction of data centers – from California to Kansas to North Dakota – were approved […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/11/backlash-against-data-centers-helped-democrats-win-the-midterms/",
-    "timestamp": "2026-11-25T15:45:22Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/11/backlash-against-data-centers-helped-democrats-win-the-midterms/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-11-25T15:45:22Z",
-    "id": "energy-9be801ebf37ea82e"
-  },
-  {
-    "title": "Proposed Wind Farm Projects Seeking State Law Exemptions",
-    "summary": "By Sydney Sasser Several proposed wind farm projects in Arkansas are seeking a declaratory order from the Public Service Commission for an exemption to a state law regulating them. The Arkansas Wind Energy Development Act, or Act 945, requires a wind farm developer to obtain a permit from the commission for wind energy facilities designed […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/11/proposed-wind-farm-projects-seeking-state-law-exemptions/",
-    "timestamp": "2026-11-25T15:44:04Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/11/proposed-wind-farm-projects-seeking-state-law-exemptions/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-11-25T15:44:04Z",
-    "id": "energy-5d49486c4f3350b9"
-  },
-  {
-    "title": "The truth about data centers and electricity prices",
-    "summary": "A conversation with Long Lam and Natalie Northrup of the Brattle Group.",
-    "source": "Volts",
-    "url": "https://www.volts.wtf/p/the-truth-about-data-centers-and",
-    "timestamp": "2026-11-25T13:58:09Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.volts.wtf/p/the-truth-about-data-centers-and"
-    ],
-    "source_tier": "opinion",
-    "primary_source": false,
-    "data_as_of": "2026-11-25T13:58:09Z",
-    "id": "energy-e1ee907ccae12ddb"
   }
 ]
