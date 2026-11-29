@@ -19,49 +19,5 @@
     ],
     "data_as_of": "2026-11-27T13:33:18Z",
     "id": "energy-3294feb31cb3b81b"
-  },
-  {
-    "title": "Y-12’s new playbook on STEM and skilled trades outreach",
-    "summary": "The Y-12 National Security Complex in Oak Ridge, Tenn., which was born out of the Manhattan Project in 1943, is revamping its educational outreach program to develop a pipeline of employees to ensure the safety and efficacy of the nation’s nuclear deterrent.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-11-25/article-8537/y12s-new-playbook-on-stem-and-skilled-trades-outreach/",
-    "timestamp": "2026-11-25T21:00:24Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-11-25/article-8537/y12s-new-playbook-on-stem-and-skilled-trades-outreach/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-11-25T21:00:24Z",
-    "id": "energy-663f491c8d601753"
-  },
-  {
-    "title": "Helium bubble replenishment keeps MSR fuel clean",
-    "summary": "Researchers at Rensselaer Polytechnic Institute and Argonne National Laboratory have developed models to predict how helium bubbles behave in the liquid fuel of molten salt reactors. Unlike conventional reactors, where fission products remain trapped in fuel pellets, fission products in an MSR circulate throughout the system and can create operational challenges if not properly managed.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-11-25/article-8620/helium-bubble-replenishment-keeps-msr-fuel-clean/",
-    "timestamp": "2026-11-25T18:36:05Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-11-25/article-8620/helium-bubble-replenishment-keeps-msr-fuel-clean/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-11-25T18:36:05Z",
-    "id": "energy-d5b22ab22c257e48"
   }
 ]
