@@ -1,23 +1,158 @@
 [
   {
-    "title": "Nucleoeléctrica Argentina Signs ‘Landmark’ Agreement With Canada’s Candu Energy",
-    "summary": "Nucleoeléctrica Argentina has signed what it called a landmark agreement with Candu Energy to deliver specialised engineering services and technical assistance to the Canadian company on life-extension projects, scheduled outages and the construction of new nuclear facilities, both in Canada and around the world. Nucleoeléctrica, Argentina’s state nuclear company, said the agreement opens up new business opportunities in the global nuclear services market. Under the agreement, Nucleoeléctrica will provide support to Candu Energy on Candu reactor projects.",
+    "title": "Lance ISR operations to resume following cyberattack",
+    "summary": "Inside the Lance Central Processing Plant. (Photo: Peninsula Energy) Earlier today, Peninsula Energy announced that wellfield extraction at its Lance Uranium Project near Gillette, Wyo., is expected to resume in the next three to five days. The company temporarily halted mining and processing at the site following a November 20 cyberattack that targeted the project’s operating server. The attack bypassed Peninsula Energy’s corporate and administrative systems, focusing on software used by the facility’s Central Processing Plant (CPP) and wellfield control systems.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-11-30/article-8624/lance-isr-operations-to-resume-following-cyberattack/",
+    "timestamp": "2026-11-30T22:19:33Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-11-30/article-8624/lance-isr-operations-to-resume-following-cyberattack/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-11-30T22:19:33Z",
+    "id": "energy-b7a302215b6e164b"
+  },
+  {
+    "title": "Entergy’s Drew Marsh talks economic impact of data centers at EEI 2026",
+    "summary": "Drew Marsh joined the New York Stock Exchange’s Ashley Mastronardi at EEI’s fall conference to discuss the economic impacts of data centers and the role Entergy plays. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/entergys-drew-marsh-talks-economic-impact-of-data-centers-at-eei-2026",
+    "timestamp": "2026-11-30T21:32:40Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/entergys-drew-marsh-talks-economic-impact-of-data-centers-at-eei-2026"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-11-30T21:32:40Z",
+    "id": "energy-9ec4db1c445a99bb"
+  },
+  {
+    "title": "SRS to begin head end processes for HALEU production at H Canyon",
+    "summary": "The H Canyon facility at the Department of Energy’s Savannah River Site is ready to begin the first stage in a series of processes that ultimately will lead to the production of high-assay low-enriched uranium. In February, the DOE’s Office of Environmental Management announced that operations at H Canyon would resume as part of a mission later named Fuel Utilization, Extraction, Leverage (FUEL). Previously, from 2003 to 2011, H Canyon and other facilities in SRS’s H Area produced low-enriched uranium for commercial nuclear reactors by downblending high-enriched uranium with natural uranium.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-11-30/article-8623/srs-to-begin-head-end-processes-for-haleu-production-at-h-canyon/",
+    "timestamp": "2026-11-30T21:07:06Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-11-30/article-8623/srs-to-begin-head-end-processes-for-haleu-production-at-h-canyon/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-11-30T21:07:06Z",
+    "id": "energy-b699362ed48381eb"
+  },
+  {
+    "title": "NRG Pallas details plans for new medical isotope processing facility",
+    "summary": "The Dutch nuclear technology company NRG Pallas has selected engineering group Royal Kuijpers to construct a new medical radioisotope processing facility at the Energy & Health Campus in Petten, the Netherlands. Construction of the facility, to be called the Nuclear Health Centre 1 (NHC-1), is to begin in early 2027, with first production in 2030.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-11-30/article-8622/nrg-pallas-details-plans-for-new-medical-isotope-processing-facility/",
+    "timestamp": "2026-11-30T16:54:14Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-11-30/article-8622/nrg-pallas-details-plans-for-new-medical-isotope-processing-facility/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-11-30T16:54:14Z",
+    "id": "energy-993452abbc67db19"
+  },
+  {
+    "title": "Entergy New Orleans celebrates the power of community partnerships",
+    "summary": "We’re helping build a stronger, more resilient New Orleans through meaningful partnerships with the people and organizations that serve our communities every day. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/entergy-new-orleans-celebrates-the-power-of-community-partnerships",
+    "timestamp": "2026-11-30T15:56:39Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/entergy-new-orleans-celebrates-the-power-of-community-partnerships"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-11-30T15:56:39Z",
+    "id": "energy-d5ef958243b3cc60"
+  },
+  {
+    "title": "Taiwan Reopens Door To Nuclear With Vote To End ‘Nuclear-Free Homeland’",
+    "summary": "A majority of residents in Taiwan voted in a referendum on Saturday (28 November) to abandon a policy that phased out the island’s commercial nuclear power plants. The referendum, initiated by the main opposition party, the Kuomintang (KMT), asked voters if they wanted to scrap a policy called “nuclear-free homeland”, which required the country to phase out nuclear energy. Preliminary results show that the proposal passed with about 62% of valid votes in favour and 38% against. A total of 20,003,835 people were eligible to vote in the referendum, according to the Central Election Commission.",
     "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/nucleoelectrica-argentina-signs-landmark-agreement-with-canada-s-candu-energy-11-5-2026",
-    "timestamp": "2026-11-27T13:33:18Z",
+    "url": "https://www.nucnet.org/news/taiwan-reopens-door-to-nuclear-with-vote-to-end-nuclear-free-homeland-11-1-2026",
+    "timestamp": "2026-11-30T14:08:50Z",
     "topic": "Energy",
     "category": "Nuclear Technology",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.nucnet.org/news/nucleoelectrica-argentina-signs-landmark-agreement-with-canada-s-candu-energy-11-5-2026"
+      "https://www.nucnet.org/news/taiwan-reopens-door-to-nuclear-with-vote-to-end-nuclear-free-homeland-11-1-2026"
     ],
     "source_tier": "trade",
     "primary_source": false,
     "entities": [
       "NucNet"
     ],
-    "data_as_of": "2026-11-27T13:33:18Z",
-    "id": "energy-3294feb31cb3b81b"
+    "data_as_of": "2026-11-30T14:08:50Z",
+    "id": "energy-e18e022682de5fd5"
+  },
+  {
+    "title": "Iter Completes Most Challenging Lift Yet With 1,400-Tonne Tokamak Module",
+    "summary": "The seventh of nine tokamak modules has been installed at the €22bn ($23.9bn) International Thermonuclear Experimental Reactor (Iter) nuclear fusion project in France, leaving only two of the segments of the machine’s torus-shaped core still to be installed. In a first for Iter, assembly teams manoeuvred a five-storey-tall module into position between two previously installed modules. The operation involved a suspended load of nearly 1,400 tonnes, including the lifting rig, with clearances of approximately 5cms on either side.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/iter-completes-most-challenging-lift-yet-with-1-400-tonne-tokamak-module-11-1-2026",
+    "timestamp": "2026-11-30T11:38:21Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/iter-completes-most-challenging-lift-yet-with-1-400-tonne-tokamak-module-11-1-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-11-30T11:38:21Z",
+    "id": "energy-4d0f0eeb5ec65e95"
   }
 ]

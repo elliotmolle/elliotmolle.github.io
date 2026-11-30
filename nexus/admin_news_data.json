@@ -1,236 +1,281 @@
 [
   {
-    "title": "Footage Of EA’s Cancelled Open World Star Wars Game, Project ‘Orca,’ Appears To Leak Online",
-    "summary": "The three minute video, which appears to be early in development, is reminiscent of the Uncharted games for good reason",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688",
-    "timestamp": "2026-11-29T18:00:35Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/footage-of-eas-cancelled-open-world-star-wars-game-project-orca-appears-to-leak-online-2001001688"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-11-29T18:00:35Z",
-    "id": "energy-3c9223417e1c542b"
-  },
-  {
-    "title": "Get Boz ReCoil spring reverb and UJAM Finisher NEO for $0.84 at JRRshop",
-    "summary": "Here’s a pretty cool combo that lets you get a Boz Digital Labs plugin for free. You can choose from several sub-$1 deals for this, but I’d pick Finisher NEO for JRRshop’s $0.84 plugin deal, which includes Boz Digital Labs’ ReCoil spring reverb as a free bonus. NEO is a fun multi-effect that’s super easy [...] View post: Get Boz ReCoil spring reverb and UJAM Finisher NEO for $0.84 at JRRshop",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/11/29/boz-recoil-spring-reverb-jrr/",
-    "timestamp": "2026-11-29T17:54:25Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/11/29/boz-recoil-spring-reverb-jrr/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-11-29T17:54:25Z",
-    "id": "energy-c787d1c7fd5a25f7"
-  },
-  {
-    "title": "Microplastics in Household Dust",
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://idw-online.de/en/news881452",
-    "timestamp": "2026-11-29T17:48:42Z",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "timestamp": "2026-11-30T23:00:42Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://idw-online.de/en/news881452"
+      "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-29T17:48:42Z",
-    "id": "energy-c053c33bb7151d4c"
+    "data_as_of": "2026-11-30T23:00:42Z",
+    "id": "energy-1fcd2e1d186fe59e"
   },
   {
-    "title": "Thump One 3 adds arpeggiators and snapshot morphing to Toybox Audio’s FREE synth",
-    "summary": "A single note can now trigger arpeggios and repeats in Thump One 3, the latest version of Toybox Audio’s free wavetable synth for macOS and Windows. We covered the original Thump One in 2023. Its two engines combine wavetables derived from analog kick drums with a Roland JP-8000-style supersaw layer, covering kicks, basses, and leads. [...] View post: Thump One 3 adds arpeggiators and snapshot morphing to Toybox Audio’s FREE synth",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/",
-    "timestamp": "2026-11-29T17:47:50Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/11/29/thump-one-3-update/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-11-29T17:47:50Z",
-    "id": "energy-c98e857c2ba26e91"
-  },
-  {
-    "title": "Våld Labs opens Ravik synth preorders at €34.99, plus an extra 10% off for BPB readers",
-    "summary": "Våld Labs has opened desktop preorders for Ravik, an eight-channel performance synthesizer and sequencer, at €34.99 with an additional 10% discount for BPB readers. Ravik combines synthesized drums, basslines, melodies, and evolving textures in one instrument. Each channel can take any of those roles, so you can build a percussion kit or spread a fuller [...] View post: Våld Labs opens Ravik synth preorders at €34.99, plus an extra 10% off for BPB readers",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/11/29/vald-labs-ravik/",
-    "timestamp": "2026-11-29T17:46:37Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/11/29/vald-labs-ravik/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-11-29T17:46:37Z",
-    "id": "energy-d37b3beb72e76198"
-  },
-  {
-    "title": "All map fragment locations in the Fortnite Chapter 7 mini season",
-    "summary": "Here's where to find all the currently available map fragments in Fortnite's Chapter 7 mini season.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations/",
-    "timestamp": "2026-11-29T17:34:48Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/fortnite-chapter-7-mini-season-c7ms-map-fragment-locations/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-11-29T17:34:48Z",
-    "id": "energy-31c88b3fb94b54e2"
-  },
-  {
-    "title": "Nearly 2B credentials exposed in a publicly accessible database",
+    "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-    "timestamp": "2026-11-29T17:26:09Z",
+    "url": "https://cirg.org/statements/1/",
+    "timestamp": "2026-11-30T22:55:32Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.expressvpn.com/research/2billion-credentials-exposed"
+      "https://cirg.org/statements/1/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-29T17:26:09Z",
-    "id": "energy-09783bca0c80f5e2"
+    "data_as_of": "2026-11-30T22:55:32Z",
+    "id": "energy-37831782d4be8378"
   },
   {
-    "title": "Building an Unpopular World",
+    "title": "How to escape the Saw trap Easter egg in GTA 6",
+    "summary": "GTA 6's Saw trap Easter egg throws Jason or Lucia into a dangerous game. Here's how to escape GTA 6's Saw trap and what you get for it",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/gta-6-saw-trap-easter-egg-how-to-escape/",
+    "timestamp": "2026-11-30T22:52:53Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/gta-6-saw-trap-easter-egg-how-to-escape/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-11-30T22:52:53Z",
+    "id": "energy-93fbd05ec8ffb799"
+  },
+  {
+    "title": "Valve Is So Overwhelmed Right Now It’s Canceling The February 2027 Steam Next Fest",
+    "summary": "The flood of new games is only getting worse",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983",
+    "timestamp": "2026-11-30T22:11:43Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/valve-is-so-overwhelmed-right-now-its-canceling-the-february-2027-steam-next-fest-2001001983"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-11-30T22:11:43Z",
+    "id": "energy-010f8411cd1f200a"
+  },
+  {
+    "title": "Street Fighter Movie Officially Sets Streaming Release Date",
+    "summary": "The 2026 Street Fighter movie gets a streaming release date as digital purchases arrive on Dec. 1, just six weeks after its theatrical debut.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/street-fighter-movie-streaming-release-date-december-2026/",
+    "timestamp": "2026-11-30T22:10:25Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/street-fighter-movie-streaming-release-date-december-2026/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-11-30T22:10:25Z",
+    "id": "energy-adcefc12232d1890"
+  },
+  {
+    "title": "John v Blankenbaker, the maker of the Kenbak-1 computer, has died",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://www.writingruxandrabio.com/p/building-an-unpopular-world",
-    "timestamp": "2026-11-29T17:19:13Z",
+    "url": "https://www.kenbak.com/johnblankenbaker",
+    "timestamp": "2026-11-30T22:01:06Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.writingruxandrabio.com/p/building-an-unpopular-world"
+      "https://www.kenbak.com/johnblankenbaker"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-29T17:19:13Z",
-    "id": "energy-3b04374c3f7ef81e"
+    "data_as_of": "2026-11-30T22:01:06Z",
+    "id": "energy-4f7496415117b6a7"
   },
   {
-    "title": "Disney's Hexed Couldn't Eliminate Hunger Games At The Thanksgiving Box Office",
-    "summary": "Disney's latest animated movie did worse than the latest Hunger Games and Focker In-Law over Thanksgiving",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/hexed-opening-weekend-box-office/",
-    "timestamp": "2026-11-29T17:18:26Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/hexed-opening-weekend-box-office/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-11-29T17:18:26Z",
-    "id": "energy-32a4c1c0b71bba6c"
-  },
-  {
-    "title": "10 Years Ago, Final Fantasy Proved All the Haters Wrong in One Unexpected Way",
-    "summary": "The Final Fantasy 15 multimedia project may not have lived up to its biggest ambitions, but the core four castmembers are still worth celebrating",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/final-fantasy-15-10th-anniversary/",
-    "timestamp": "2026-11-29T17:00:19Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/final-fantasy-15-10th-anniversary/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-11-29T17:00:19Z",
-    "id": "energy-894d967e1e2b7657"
-  },
-  {
-    "title": "Ginuwine Drops AI-Made Beat-Em-Up About Breaking Into Sony And Stealing His Masters",
-    "summary": "My Ride: The Ginuwine Story Game is no Streets of Rage I'll say that much",
+    "title": "Wife Begs World Of Warcraft Players To Kill Her Husband So He’ll Go To Bed",
+    "summary": "The viral bounty worked",
     "source": "Kotaku",
-    "url": "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584",
-    "timestamp": "2026-11-28T22:26:42Z",
+    "url": "https://kotaku.com/wife-begs-world-of-warcraft-players-to-kill-her-husband-so-hell-go-to-bed-2001001980",
+    "timestamp": "2026-11-30T21:58:25Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/ginuwine-drops-ai-made-beat-em-up-about-breaking-into-sony-and-stealing-his-masters-2001001584"
+      "https://kotaku.com/wife-begs-world-of-warcraft-players-to-kill-her-husband-so-hell-go-to-bed-2001001980"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-28T22:26:42Z",
-    "id": "energy-c61ee47013d93253"
+    "data_as_of": "2026-11-30T21:58:25Z",
+    "id": "energy-9e4c4e8ad45c5dfe"
   },
   {
-    "title": "Skate Ending Seasonal Updates, Live-Service Passes, In-Game Currency And Other Live-Service Staples",
-    "summary": "Developer Full Circle says the Early Access game will still receive support, but are seeking a more 'agile' approach to updates",
+    "title": "The Best GTA 6 Easter Eggs We’ve Seen So Far",
+    "summary": "Grand Theft Auto 6 features tons of celebrity cameos, pop-culture references, and nods to past Rockstar games. Here are a few of our faves.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/gta-6-easter-eggs/",
+    "timestamp": "2026-11-30T20:54:41Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/gta-6-easter-eggs/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-11-30T20:54:41Z",
+    "id": "energy-4a8a6ecc5c0300d9"
+  },
+  {
+    "title": "This Is One Of The Most In-Depth Looks At Why Dragon Age: The Veilguard’s Development Was So Tumultuous",
+    "summary": "Mark Darrah says that The Veilguard begins around when the original game pitch would have ended",
     "source": "Kotaku",
-    "url": "https://kotaku.com/skate-ending-seasonal-updates-live-service-passes-in-game-currency-and-other-live-service-staples-2001001580",
-    "timestamp": "2026-11-28T21:08:49Z",
+    "url": "https://kotaku.com/dragon-age-veilguard-bioware-dreadwolf-solas-development-canceled-2001001974",
+    "timestamp": "2026-11-30T20:45:08Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/skate-ending-seasonal-updates-live-service-passes-in-game-currency-and-other-live-service-staples-2001001580"
+      "https://kotaku.com/dragon-age-veilguard-bioware-dreadwolf-solas-development-canceled-2001001974"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-28T21:08:49Z",
-    "id": "energy-dafbe3db72413ff6"
+    "data_as_of": "2026-11-30T20:45:08Z",
+    "id": "energy-08c98c65825f2802"
   },
   {
-    "title": "What’s up with agrivoltaics?",
-    "summary": "A conversation with Jordan Macknick of the National Laboratory of the Rockies.",
-    "source": "Volts",
-    "url": "https://www.volts.wtf/p/whats-up-with-agrivoltaics",
-    "timestamp": "2026-11-27T09:02:33Z",
+    "title": "Get Excite Audio’s Bloom Palette Object Lite found-sound instrument for FREE",
+    "summary": "Signing up for Plugin Boutique’s Beat Challenge gets you Bloom Palette Object Lite for free. It’s a sample-based instrument from Excite Audio built around everyday objects, percussion, and acoustic instruments. To claim it, follow the Challenge Pack link below, enter your artist name and email, and tick the required promotional-email consent box. Plugin Boutique sends [...] View post: Get Excite Audio’s Bloom Palette Object Lite found-sound instrument for FREE",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/11/30/excite-audios-bloom-palette-object-lite/",
+    "timestamp": "2026-11-30T16:53:38Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/11/30/excite-audios-bloom-palette-object-lite/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-11-30T16:53:38Z",
+    "id": "energy-c19225fa6de015f8"
+  },
+  {
+    "title": "The Crow Hill Company releases GUM, a plugin with 128 free instruments",
+    "summary": "The Crow Hill Company has released GUM, a plugin containing 128 free instruments. The Crow Hill Company (Pedal Bass, Harmonic Piano, and Vintage String Synth) is back with another freebie, and this one’s been a few years in the making. Synth legends and music technology pioneers Dave Smith (Sequential Circuits) and Ikutaro Kakehashi (Roland) were [...] View post: The Crow Hill Company releases GUM, a plugin with 128 free instruments",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/",
+    "timestamp": "2026-11-30T15:48:48Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/11/30/crow-hill-gum-free/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-11-30T15:48:48Z",
+    "id": "energy-4b44e0da806dfb93"
+  },
+  {
+    "title": "4 Big Takeaways From IBJ’s Energy Summit",
+    "summary": "By Joey Harris A few years into the data center buildout, conversations about how the facilities’ massive power demands will be met still involve some speculation, but policymakers and experts have a clearer picture of what’s to come. It’s likely that enough new electric generation to power hundreds of cities will be needed to meet […]",
+    "source": "MISO XenWatch",
+    "url": "https://misoxenwatch.com/2026/11/4-big-takeaways-from-ibjs-energy-summit/",
+    "timestamp": "2026-11-30T15:47:58Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.volts.wtf/p/whats-up-with-agrivoltaics"
+      "https://misoxenwatch.com/2026/11/4-big-takeaways-from-ibjs-energy-summit/"
     ],
-    "source_tier": "opinion",
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "MISO"
+    ],
+    "data_as_of": "2026-11-30T15:47:58Z",
+    "id": "energy-3293392c5b71daaf"
+  },
+  {
+    "title": "Stakeholders Resist MISO Plan For Fewer In-Person Meetings",
+    "summary": "By Amanda Durish Cook MISO wants to halve its in-person stakeholder meetings beginning in 2027, reasoning that attendance has dropped off in recent years. Several stakeholders, however, are insisting the RTO continue to make space available at its Carmel, Ind., Eagan, Minn., and Little Rock, Ark., offices and maintain an option to participate in person. […]",
+    "source": "MISO XenWatch",
+    "url": "https://misoxenwatch.com/2026/11/stakeholders-resist-miso-plan-for-fewer-in-person-meetings/",
+    "timestamp": "2026-11-30T15:47:07Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://misoxenwatch.com/2026/11/stakeholders-resist-miso-plan-for-fewer-in-person-meetings/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "MISO"
+    ],
+    "data_as_of": "2026-11-30T15:47:07Z",
+    "id": "energy-5efbaec6a7186ef7"
+  },
+  {
+    "title": "Opinion: Trump Keeps Bailing Out Coal. Ratepayers Get The Bill.",
+    "summary": "By The Editorial Board Coal is losing in the marketplace. The Trump administration’s answer is to overrule the market and make consumers pay the difference. Late on Friday the 13th, Energy Secretary Chris Wright issued an emergency order requiring the J.H. Campbell coal plant near Grand Rapids, Michigan, to continue operating. That was the seventh […]",
+    "source": "MISO XenWatch",
+    "url": "https://misoxenwatch.com/2026/11/opinion-trump-keeps-bailing-out-coal-ratepayers-get-the-bill/",
+    "timestamp": "2026-11-30T15:46:33Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://misoxenwatch.com/2026/11/opinion-trump-keeps-bailing-out-coal-ratepayers-get-the-bill/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "MISO"
+    ],
+    "data_as_of": "2026-11-30T15:46:33Z",
+    "id": "energy-6f34907d478a2368"
+  },
+  {
+    "title": "Fracture Sounds releases Blueprint: String Chords, a FREE chamber strings ensemble for Kontakt Player",
+    "summary": "Developer Fracture Sounds has released Blueprint: String Chords, a free chamber string ensemble for Kontakt Player. The Blueprint series has already given us many excellent instruments, including Alt Woodwind Ensemble, Gentle Brass, and more. In fact, String Chords is the 29th addition to the Blueprint series. Blueprint instruments are compatible with the free Kontakt Player [...] View post: Fracture Sounds releases Blueprint: String Chords, a FREE chamber strings ensemble for Kontakt Player",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/",
+    "timestamp": "2026-11-30T15:36:54Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/11/30/fracture-sounds-blueprint-string-chords/"
+    ],
+    "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-11-27T09:02:33Z",
-    "id": "energy-1d3aee68e11dd3d5"
+    "data_as_of": "2026-11-30T15:36:54Z",
+    "id": "energy-b8fb0eb09cfedecc"
   }
 ]
