@@ -1,16 +1,16 @@
 [
   {
-    "title": "Lance ISR operations to resume following cyberattack",
-    "summary": "Inside the Lance Central Processing Plant. (Photo: Peninsula Energy) Earlier today, Peninsula Energy announced that wellfield extraction at its Lance Uranium Project near Gillette, Wyo., is expected to resume in the next three to five days. The company temporarily halted mining and processing at the site following a November 20 cyberattack that targeted the project’s operating server. The attack bypassed Peninsula Energy’s corporate and administrative systems, focusing on software used by the facility’s Central Processing Plant (CPP) and wellfield control systems.",
+    "title": "NRC licenses GLE’s Paducah Laser Enrichment Facility",
+    "summary": "In a global first, the Nuclear Regulatory Commission announced on November 30 that it has licensed the first-ever commercial laser uranium enrichment facility. The NRC granted the license for Global Laser Enrichment to construct and operate its Paducah Laser Enrichment Facility (PLEF) near the site of the former Paducah Gaseous Diffusion Plant in Kentucky. The license was issued ahead of schedule; previously, Silex Systems (the Australian firm that developed GLE’s enrichment technology and that holds 51 percent ownership of GLE) had said that it expected to receive the license in 2027.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-11-30/article-8624/lance-isr-operations-to-resume-following-cyberattack/",
-    "timestamp": "2026-11-30T22:19:33Z",
+    "url": "https://www.ans.org/news/2026-12-01/article-8626/nrc-licenses-gles-paducah-laser-enrichment-facility/",
+    "timestamp": "2026-12-01T21:27:47Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-11-30/article-8624/lance-isr-operations-to-resume-following-cyberattack/"
+      "https://www.ans.org/news/2026-12-01/article-8626/nrc-licenses-gles-paducah-laser-enrichment-facility/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,8 +18,163 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-11-30T22:19:33Z",
-    "id": "energy-b7a302215b6e164b"
+    "data_as_of": "2026-12-01T21:27:47Z",
+    "id": "energy-3e17045d80fba962"
+  },
+  {
+    "title": "Entergy Mississippi supports urban greenspace renewal for Giving Tuesday",
+    "summary": "On Giving Tuesday, Entergy Mississippi joined LeFleur’s Bluff Conservancy to announce a $1 million gift from Entergy Mississippi to advance the organization’s vision of creating a world-class urban park. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/entergy-mississippi-supports-urban-greenspace-renewal-for-giving-tuesday",
+    "timestamp": "2026-12-01T18:41:42Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/entergy-mississippi-supports-urban-greenspace-renewal-for-giving-tuesday"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-01T18:41:42Z",
+    "id": "energy-e73bee31c758de24"
+  },
+  {
+    "title": "Breaking the stalemate",
+    "summary": "Marla Morales For too long, America has failed to recognize that used nuclear fuel is an untapped resource that presents an enormous opportunity for economic growth and increased energy independence. The Department of Energy’s Nuclear Lifecycle Innovation Campus (NLIC) initiative recognizes this opportunity and gives states and communities across the country the chance to diversify their economies and create a multigenerational workforce for multigenerational facilities while enabling the next American nuclear renaissance. The federal government is responsible for managing and disposing of used nuclear fuel, which is currently safely stored in several states across the country. Under existing law, the government was supposed to begin picking up that fuel in 1998 and sending it to a permanent deep geologic repository for disposal in Nevada. That plan has proven unworkable.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-01/article-8600/breaking-the-stalemate/",
+    "timestamp": "2026-12-01T17:59:21Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-01/article-8600/breaking-the-stalemate/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-01T17:59:21Z",
+    "id": "energy-d1dc00ef7c1f4628"
+  },
+  {
+    "title": "Taiwanese voters in support of nuclear power; South Africa plots 5.2-GW nuclear expansion",
+    "summary": "Voters in Taiwan support nuclear power returning to the Asian island, unofficial vote tallies from Saturday’s local elections reported. A referendum question asked voters: “Do you support the government’s use of nuclear power to revitalize the economy as a means of abolishing the ‘nuclear-free homeland’ energy policy?” The “nuclear-free homeland” policy refers to efforts to phase out nuclear energy under former Taiwanese President Ing-wen Tsai, which culminated with the shuttering of Maanshan-2, Taiwan’s last operating reactor, in 2025.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-01/article-8625/taiwanese-voters-in-support-of-nuclear-power-south-africa-plots-52gw-nuclear-expansion/",
+    "timestamp": "2026-12-01T15:40:25Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-01/article-8625/taiwanese-voters-in-support-of-nuclear-power-south-africa-plots-52gw-nuclear-expansion/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-01T15:40:25Z",
+    "id": "energy-c590b72f6813be11"
+  },
+  {
+    "title": "Holtec Completes Fuel Loading As Work Gathers Pace On Palisades Restart",
+    "summary": "Holtec International has completed nuclear fuel loading and reassembled the reactor head at the Palisades nuclear plant in Michigan, achievements the company said are a significant advancement towards restoring the facility to operation. Upon its return to service, Palisades will become the US’s 95th operating commercial nuclear reactor and the first to be revived and refurbished, reversing its May 2022 shutdown and subsequent limited decommissioning. Once it returns to operation the plant will have a minimum additional service life of 30 years",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/holtec-completes-fuel-loading-as-work-gathers-pace-on-palisades-restart-12-2-2026",
+    "timestamp": "2026-12-01T14:30:41Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/holtec-completes-fuel-loading-as-work-gathers-pace-on-palisades-restart-12-2-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-01T14:30:41Z",
+    "id": "energy-4273882e1248beab"
+  },
+  {
+    "title": "EIF at 25: Entergy supports sustainable farming in Louisiana",
+    "summary": "An Entergy Environmental Initiatives Fund grant to the UL Lafayette Foundation is helping researchers work with regional rice farmers to test methods of trapping carbon through a variety of farming practices. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/eif-at-25-entergy-supports-sustainable-farming-in-louisiana",
+    "timestamp": "2026-12-01T14:00:48Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/eif-at-25-entergy-supports-sustainable-farming-in-louisiana"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-01T14:00:48Z",
+    "id": "energy-de8eb62b35343815"
+  },
+  {
+    "title": "India’s Rajasthan-8 Achieves First Criticality With Commercial Operation In Coming Months",
+    "summary": "The Rajasthan-8 pressurised heavy water reactor (PHWR) in the northern Indian state of Rajasthan has reached first criticality, state company Nuclear Power Company of India Ltd (NPCIL) announced. NPCIL said the 700-MW plant successfully achieved first criticality on at 03:35 local time on 30 November, following clearance from the Atomic Energy Regulatory Board. NPCIL said Rajasthan-8 is expected to begin commercial operation in this financial year, which ends on 31 March 2027.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/india-s-rajasthan-8-achieves-first-criticality-with-commercial-operation-in-coming-months-12-2-2026",
+    "timestamp": "2026-12-01T13:59:29Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/india-s-rajasthan-8-achieves-first-criticality-with-commercial-operation-in-coming-months-12-2-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-01T13:59:29Z",
+    "id": "energy-001174efd026444e"
+  },
+  {
+    "title": "India’s Kaiga-1 Nuclear Plant Returns To Grid After Major Refurbishment",
+    "summary": "Nuclear Power Corporation of India (NPCIL) announced that it has reconnected Unit 1 of the Kaiga nuclear power station to the electricity grid following a major refurbishment that lasted 607 days. NPCIL said the 220-MW pressurised heavy water reactor (PHWR), in the southwestern state of Karnataka, was synchronised with the grid at 13:58 local time on 29 November. The reactor unit was shut down on 1 April 2025 for the replacement of coolant channels and feeder pipes and other modernisation and ageing management work intended to extend its operating lifetime.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/india-s-kaiga-1-nuclear-plant-returns-to-grid-after-major-refurbishment-12-2-2026",
+    "timestamp": "2026-12-01T10:21:33Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/india-s-kaiga-1-nuclear-plant-returns-to-grid-after-major-refurbishment-12-2-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-01T10:21:33Z",
+    "id": "energy-721d2c80d97476ec"
   },
   {
     "title": "Entergy’s Drew Marsh talks economic impact of data centers at EEI 2026",
@@ -44,115 +199,5 @@
     ],
     "data_as_of": "2026-11-30T21:32:40Z",
     "id": "energy-9ec4db1c445a99bb"
-  },
-  {
-    "title": "SRS to begin head end processes for HALEU production at H Canyon",
-    "summary": "The H Canyon facility at the Department of Energy’s Savannah River Site is ready to begin the first stage in a series of processes that ultimately will lead to the production of high-assay low-enriched uranium. In February, the DOE’s Office of Environmental Management announced that operations at H Canyon would resume as part of a mission later named Fuel Utilization, Extraction, Leverage (FUEL). Previously, from 2003 to 2011, H Canyon and other facilities in SRS’s H Area produced low-enriched uranium for commercial nuclear reactors by downblending high-enriched uranium with natural uranium.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-11-30/article-8623/srs-to-begin-head-end-processes-for-haleu-production-at-h-canyon/",
-    "timestamp": "2026-11-30T21:07:06Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-11-30/article-8623/srs-to-begin-head-end-processes-for-haleu-production-at-h-canyon/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-11-30T21:07:06Z",
-    "id": "energy-b699362ed48381eb"
-  },
-  {
-    "title": "NRG Pallas details plans for new medical isotope processing facility",
-    "summary": "The Dutch nuclear technology company NRG Pallas has selected engineering group Royal Kuijpers to construct a new medical radioisotope processing facility at the Energy & Health Campus in Petten, the Netherlands. Construction of the facility, to be called the Nuclear Health Centre 1 (NHC-1), is to begin in early 2027, with first production in 2030.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-11-30/article-8622/nrg-pallas-details-plans-for-new-medical-isotope-processing-facility/",
-    "timestamp": "2026-11-30T16:54:14Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-11-30/article-8622/nrg-pallas-details-plans-for-new-medical-isotope-processing-facility/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-11-30T16:54:14Z",
-    "id": "energy-993452abbc67db19"
-  },
-  {
-    "title": "Entergy New Orleans celebrates the power of community partnerships",
-    "summary": "We’re helping build a stronger, more resilient New Orleans through meaningful partnerships with the people and organizations that serve our communities every day. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/entergy-new-orleans-celebrates-the-power-of-community-partnerships",
-    "timestamp": "2026-11-30T15:56:39Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/entergy-new-orleans-celebrates-the-power-of-community-partnerships"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-11-30T15:56:39Z",
-    "id": "energy-d5ef958243b3cc60"
-  },
-  {
-    "title": "Taiwan Reopens Door To Nuclear With Vote To End ‘Nuclear-Free Homeland’",
-    "summary": "A majority of residents in Taiwan voted in a referendum on Saturday (28 November) to abandon a policy that phased out the island’s commercial nuclear power plants. The referendum, initiated by the main opposition party, the Kuomintang (KMT), asked voters if they wanted to scrap a policy called “nuclear-free homeland”, which required the country to phase out nuclear energy. Preliminary results show that the proposal passed with about 62% of valid votes in favour and 38% against. A total of 20,003,835 people were eligible to vote in the referendum, according to the Central Election Commission.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/taiwan-reopens-door-to-nuclear-with-vote-to-end-nuclear-free-homeland-11-1-2026",
-    "timestamp": "2026-11-30T14:08:50Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/taiwan-reopens-door-to-nuclear-with-vote-to-end-nuclear-free-homeland-11-1-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-11-30T14:08:50Z",
-    "id": "energy-e18e022682de5fd5"
-  },
-  {
-    "title": "Iter Completes Most Challenging Lift Yet With 1,400-Tonne Tokamak Module",
-    "summary": "The seventh of nine tokamak modules has been installed at the €22bn ($23.9bn) International Thermonuclear Experimental Reactor (Iter) nuclear fusion project in France, leaving only two of the segments of the machine’s torus-shaped core still to be installed. In a first for Iter, assembly teams manoeuvred a five-storey-tall module into position between two previously installed modules. The operation involved a suspended load of nearly 1,400 tonnes, including the lifting rig, with clearances of approximately 5cms on either side.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/iter-completes-most-challenging-lift-yet-with-1-400-tonne-tokamak-module-11-1-2026",
-    "timestamp": "2026-11-30T11:38:21Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/iter-completes-most-challenging-lift-yet-with-1-400-tonne-tokamak-module-11-1-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-11-30T11:38:21Z",
-    "id": "energy-4d0f0eeb5ec65e95"
   }
 ]
