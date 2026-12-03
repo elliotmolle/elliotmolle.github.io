@@ -1,16 +1,16 @@
 [
   {
-    "title": "NRC licenses GLE’s Paducah Laser Enrichment Facility",
-    "summary": "In a global first, the Nuclear Regulatory Commission announced on November 30 that it has licensed the first-ever commercial laser uranium enrichment facility. The NRC granted the license for Global Laser Enrichment to construct and operate its Paducah Laser Enrichment Facility (PLEF) near the site of the former Paducah Gaseous Diffusion Plant in Kentucky. The license was issued ahead of schedule; previously, Silex Systems (the Australian firm that developed GLE’s enrichment technology and that holds 51 percent ownership of GLE) had said that it expected to receive the license in 2027.",
+    "title": "DOE selects three states for NLIC host agreements",
+    "summary": "The Department of Energy’s Office of Nuclear Energy started December with a major announcement: On December 1, it posted on X that the DOE will be drafting host agreements with Utah, Oklahoma, and Tennessee for its Nuclear Lifecycle Innovation Campuses (NLIC) initiative.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-01/article-8626/nrc-licenses-gles-paducah-laser-enrichment-facility/",
-    "timestamp": "2026-12-01T21:27:47Z",
+    "url": "https://www.ans.org/news/2026-12-02/article-8630/doe-selects-three-states-for-nlic-host-agreements/",
+    "timestamp": "2026-12-02T21:55:24Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-01/article-8626/nrc-licenses-gles-paducah-laser-enrichment-facility/"
+      "https://www.ans.org/news/2026-12-02/article-8630/doe-selects-three-states-for-nlic-host-agreements/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,8 +18,140 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-01T21:27:47Z",
-    "id": "energy-3e17045d80fba962"
+    "data_as_of": "2026-12-02T21:55:24Z",
+    "id": "energy-dae3bff567d8b52d"
+  },
+  {
+    "title": "Carr honored as All-Star Lineworker at Conerly ceremony",
+    "summary": "Albert Carr, a senior cable splicer in Jackson, was named this year's Entergy All-Star Lineworker and recognized at the Conerly Trophy ceremony. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/carr-honored-as-all-star-lineworker-at-conerly-ceremony",
+    "timestamp": "2026-12-02T19:32:11Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/carr-honored-as-all-star-lineworker-at-conerly-ceremony"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-02T19:32:11Z",
+    "id": "energy-c997e354329ef1ed"
+  },
+  {
+    "title": "Maritime surges: Bluecore Energy, Tesser Atomics, Ocean Atomics, and ATLAS",
+    "summary": "In recent weeks, several nuclear maritime efforts in early stages of development reached new milestones. On the start-up front, Tesser Atomics and Ocean Atomics emerged from stealth, and Bluecore Energy announced plans to work with Idaho National Laboratory. Outside the private sector, the International Atomic Energy Agency’s ATLAS initiative held its first steering committee meeting.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-02/article-8629/maritime-surges-bluecore-energy-tesser-atomics-ocean-atomics-and-atlas/",
+    "timestamp": "2026-12-02T19:01:56Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-02/article-8629/maritime-surges-bluecore-energy-tesser-atomics-ocean-atomics-and-atlas/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-02T19:01:56Z",
+    "id": "energy-653f348caa37620a"
+  },
+  {
+    "title": "Radioisotopes from Cold War nuclear tests serve as paleoenvironmental markers",
+    "summary": "An international research team has probed an “atomic calendar” in the sediment of eight lakes in southern South America. Led by scientists from the University of Basel (Switzerland), the Université Savoie Mont Blanc (France), and the Laboratoire des Sciences du Climat et de l’Envionnement/Centre de l’Energie Atomique (France), the team published a paper describing their findings in the European Geosciences Union (EGU) journal Geochronology, including their analysis of the sedimentary plutonium left over from fallout from French Cold War–era (1966–1974) atmospheric nuclear tests at the Mururoa and Fangataufa atolls in Polynesia.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-02/article-8628/radioisotopes-from-cold-war-nuclear-tests-serve-as-paleoenvironmental-markers/",
+    "timestamp": "2026-12-02T17:12:55Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-02/article-8628/radioisotopes-from-cold-war-nuclear-tests-serve-as-paleoenvironmental-markers/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-02T17:12:55Z",
+    "id": "energy-46bcc45dee39447f"
+  },
+  {
+    "title": "Monthly wholesale electricity prices and demand in New England, October 2026",
+    "summary": "Wholesale prices were down in both the day-ahead and the real-time markets in October. The post Monthly wholesale electricity prices and demand in New England, October 2026 appeared first on ISO Newswire.",
+    "source": "ISO Newswire",
+    "url": "https://isonewswire.com/2026/12/02/monthly-wholesale-electricity-prices-and-demand-in-new-england-october-2026/",
+    "timestamp": "2026-12-02T15:15:12Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://isonewswire.com/2026/12/02/monthly-wholesale-electricity-prices-and-demand-in-new-england-october-2026/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "ISO New England",
+      "ISO-NE"
+    ],
+    "data_as_of": "2026-12-02T15:15:12Z",
+    "id": "energy-fdbdd5d4c223b9c3"
+  },
+  {
+    "title": "Bluecore Advances Testing And Demonstration Plans For Floating Reactor With Idaho National Laboratory",
+    "summary": "US maritime reactor developer Bluecore Energy is advancing its testing and demonstration pathway at the Idaho National Laboratory (INL) as it progresses on work to deploy its floating nuclear systems designed to deliver electricity to ports, industrial facilities and coastal communities. The Long Beach, California-based company said it intends to test its reactor technology at the INL and refine its engineering models before looking at fuel testing and a criticality demonstration. The company also announced concept-level approval in principle from the American Bureau of Shipping, formal pre-application engagement with the US Nuclear Regulatory Commission (NRC), coordination with the US Coast Guard, and the public availability of its regulatory engagement plan and quality assurance program description in the NRC’s document database.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/bluecore-advances-testing-and-demonstration-plans-for-floating-reactor-with-idaho-national-laboratory-12-3-2026",
+    "timestamp": "2026-12-02T13:42:36Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/bluecore-advances-testing-and-demonstration-plans-for-floating-reactor-with-idaho-national-laboratory-12-3-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-02T13:42:36Z",
+    "id": "energy-bcc81f3870224ef3"
+  },
+  {
+    "title": "Steam Generator Set Delivered For Russia’s Leningrad 2-3 Nuclear Plant",
+    "summary": "A complete set of four steam generators has been delivered for the Leningrad 2-3 nuclear reactor unit under construction near Sosnovy Bor in northwest Russia, with installation of the equipment planned for 2027, state nuclear corporation Rosatom said. Rosatom said in a statement that each steam generator is approximately 13 metres long, has an internal diameter of 4.2 metres, and weighs 420 tonnes. The steam generators form part of the VVER-1200 pressurised water reactor reactor’s primary cooling system, transferring heat from the reactor coolant to the secondary circuit to produce steam for electricity generation.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/steam-generator-set-delivered-for-russia-s-leningrad-2-3-nuclear-plant-12-3-2026",
+    "timestamp": "2026-12-02T10:10:19Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/steam-generator-set-delivered-for-russia-s-leningrad-2-3-nuclear-plant-12-3-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-02T10:10:19Z",
+    "id": "energy-84c318a29e467d10"
   },
   {
     "title": "Entergy Mississippi supports urban greenspace renewal for Giving Tuesday",
@@ -44,50 +176,6 @@
     ],
     "data_as_of": "2026-12-01T18:41:42Z",
     "id": "energy-e73bee31c758de24"
-  },
-  {
-    "title": "Breaking the stalemate",
-    "summary": "Marla Morales For too long, America has failed to recognize that used nuclear fuel is an untapped resource that presents an enormous opportunity for economic growth and increased energy independence. The Department of Energy’s Nuclear Lifecycle Innovation Campus (NLIC) initiative recognizes this opportunity and gives states and communities across the country the chance to diversify their economies and create a multigenerational workforce for multigenerational facilities while enabling the next American nuclear renaissance. The federal government is responsible for managing and disposing of used nuclear fuel, which is currently safely stored in several states across the country. Under existing law, the government was supposed to begin picking up that fuel in 1998 and sending it to a permanent deep geologic repository for disposal in Nevada. That plan has proven unworkable.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-01/article-8600/breaking-the-stalemate/",
-    "timestamp": "2026-12-01T17:59:21Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-01/article-8600/breaking-the-stalemate/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-01T17:59:21Z",
-    "id": "energy-d1dc00ef7c1f4628"
-  },
-  {
-    "title": "Taiwanese voters in support of nuclear power; South Africa plots 5.2-GW nuclear expansion",
-    "summary": "Voters in Taiwan support nuclear power returning to the Asian island, unofficial vote tallies from Saturday’s local elections reported. A referendum question asked voters: “Do you support the government’s use of nuclear power to revitalize the economy as a means of abolishing the ‘nuclear-free homeland’ energy policy?” The “nuclear-free homeland” policy refers to efforts to phase out nuclear energy under former Taiwanese President Ing-wen Tsai, which culminated with the shuttering of Maanshan-2, Taiwan’s last operating reactor, in 2025.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-01/article-8625/taiwanese-voters-in-support-of-nuclear-power-south-africa-plots-52gw-nuclear-expansion/",
-    "timestamp": "2026-12-01T15:40:25Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-01/article-8625/taiwanese-voters-in-support-of-nuclear-power-south-africa-plots-52gw-nuclear-expansion/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-01T15:40:25Z",
-    "id": "energy-c590b72f6813be11"
   },
   {
     "title": "Holtec Completes Fuel Loading As Work Gathers Pace On Palisades Restart",
@@ -133,71 +221,5 @@
     ],
     "data_as_of": "2026-12-01T14:00:48Z",
     "id": "energy-de8eb62b35343815"
-  },
-  {
-    "title": "India’s Rajasthan-8 Achieves First Criticality With Commercial Operation In Coming Months",
-    "summary": "The Rajasthan-8 pressurised heavy water reactor (PHWR) in the northern Indian state of Rajasthan has reached first criticality, state company Nuclear Power Company of India Ltd (NPCIL) announced. NPCIL said the 700-MW plant successfully achieved first criticality on at 03:35 local time on 30 November, following clearance from the Atomic Energy Regulatory Board. NPCIL said Rajasthan-8 is expected to begin commercial operation in this financial year, which ends on 31 March 2027.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/india-s-rajasthan-8-achieves-first-criticality-with-commercial-operation-in-coming-months-12-2-2026",
-    "timestamp": "2026-12-01T13:59:29Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/india-s-rajasthan-8-achieves-first-criticality-with-commercial-operation-in-coming-months-12-2-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-01T13:59:29Z",
-    "id": "energy-001174efd026444e"
-  },
-  {
-    "title": "India’s Kaiga-1 Nuclear Plant Returns To Grid After Major Refurbishment",
-    "summary": "Nuclear Power Corporation of India (NPCIL) announced that it has reconnected Unit 1 of the Kaiga nuclear power station to the electricity grid following a major refurbishment that lasted 607 days. NPCIL said the 220-MW pressurised heavy water reactor (PHWR), in the southwestern state of Karnataka, was synchronised with the grid at 13:58 local time on 29 November. The reactor unit was shut down on 1 April 2025 for the replacement of coolant channels and feeder pipes and other modernisation and ageing management work intended to extend its operating lifetime.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/india-s-kaiga-1-nuclear-plant-returns-to-grid-after-major-refurbishment-12-2-2026",
-    "timestamp": "2026-12-01T10:21:33Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/india-s-kaiga-1-nuclear-plant-returns-to-grid-after-major-refurbishment-12-2-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-01T10:21:33Z",
-    "id": "energy-721d2c80d97476ec"
-  },
-  {
-    "title": "Entergy’s Drew Marsh talks economic impact of data centers at EEI 2026",
-    "summary": "Drew Marsh joined the New York Stock Exchange’s Ashley Mastronardi at EEI’s fall conference to discuss the economic impacts of data centers and the role Entergy plays. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/entergys-drew-marsh-talks-economic-impact-of-data-centers-at-eei-2026",
-    "timestamp": "2026-11-30T21:32:40Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/entergys-drew-marsh-talks-economic-impact-of-data-centers-at-eei-2026"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-11-30T21:32:40Z",
-    "id": "energy-9ec4db1c445a99bb"
   }
 ]
