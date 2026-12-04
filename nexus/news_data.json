@@ -1,16 +1,16 @@
 [
   {
-    "title": "DOE selects three states for NLIC host agreements",
-    "summary": "The Department of Energy’s Office of Nuclear Energy started December with a major announcement: On December 1, it posted on X that the DOE will be drafting host agreements with Utah, Oklahoma, and Tennessee for its Nuclear Lifecycle Innovation Campuses (NLIC) initiative.",
+    "title": "Zap reaches DOE milestones for plasma pressure and stability",
+    "summary": "Zap Energy announced it achieved stable plasma columns lasting more than 15 microseconds and plasma compression reaching a peak pressure of 2.4 gigapascals, meeting two milestones in the Department of Energy’s Milestone-Based Fusion Development Program.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-02/article-8630/doe-selects-three-states-for-nlic-host-agreements/",
-    "timestamp": "2026-12-02T21:55:24Z",
+    "url": "https://www.ans.org/news/2026-12-04/article-8636/zap-reaches-doe-milestones-for-plasma-pressure-and-stability/",
+    "timestamp": "2026-12-04T18:31:09Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-02/article-8630/doe-selects-three-states-for-nlic-host-agreements/"
+      "https://www.ans.org/news/2026-12-04/article-8636/zap-reaches-doe-milestones-for-plasma-pressure-and-stability/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,21 +18,86 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-02T21:55:24Z",
-    "id": "energy-dae3bff567d8b52d"
+    "data_as_of": "2026-12-04T18:31:09Z",
+    "id": "energy-4bfb07009f11fdc2"
   },
   {
-    "title": "Carr honored as All-Star Lineworker at Conerly ceremony",
-    "summary": "Albert Carr, a senior cable splicer in Jackson, was named this year's Entergy All-Star Lineworker and recognized at the Conerly Trophy ceremony. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/carr-honored-as-all-star-lineworker-at-conerly-ceremony",
-    "timestamp": "2026-12-02T19:32:11Z",
+    "title": "Shine joins CURIE project to explore novel fuel reprocessing technique",
+    "summary": "The University of Alabama–Birmingham and technology firm Shine Technologies have announced that Shine will partner with the university to develop a new process for extracting uranium from used nuclear fuel.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-04/article-8635/shine-joins-curie-project-to-explore-novel-fuel-reprocessing-technique/",
+    "timestamp": "2026-12-04T15:33:36Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/blog/carr-honored-as-all-star-lineworker-at-conerly-ceremony"
+      "https://www.ans.org/news/2026-12-04/article-8635/shine-joins-curie-project-to-explore-novel-fuel-reprocessing-technique/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-04T15:33:36Z",
+    "id": "energy-da2fb55d72c308f1"
+  },
+  {
+    "title": "US Microreactor Company Secures Uranium Supply For Ambitious Deployment Programme",
+    "summary": "US-based compact nuclear fission microreactors maker Antares has secured enough natural uranium supply to fuel more than 20 reactors and uranium hexafluoride conversion services, having signed an agreement with uranium hexafluoride supplier ConverDyn. The company deal marks a major step in its efforts to secure material and specialised production services needed to fuel its fleets of reactors. “This natural uranium investment secures a limited US-origin resource that clears the path for commercial and defence deployments of Antares microreactors well before the end of the decade,” said Antares chief executive officer Jordan Bramble.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/us-microreactor-company-secures-uranium-supply-for-ambitious-deployment-programme-12-5-2026",
+    "timestamp": "2026-12-04T13:46:31Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/us-microreactor-company-secures-uranium-supply-for-ambitious-deployment-programme-12-5-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-04T13:46:31Z",
+    "id": "energy-7fe8ba9757352e37"
+  },
+  {
+    "title": "Duke seeks second 20-year license extension for Brunswick",
+    "summary": "Duke Energy has submitted a subsequent license renewal (SLR) application to the Nuclear Regulatory Commission to extend operations at its Brunswick nuclear power plant by another 20 years, the utility announced Wednesday. The operating licenses for Brunswick-1 and -2 are set to expire on September 8, 2036, and December 27, 2034, respectively. If approved, the operating licenses would be extended into 2056 for Unit 1 and 2054 for Unit 2.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-04/article-8634/duke-seeks-second-20year-license-extension-for-brunswick/",
+    "timestamp": "2026-12-04T13:11:46Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-04/article-8634/duke-seeks-second-20year-license-extension-for-brunswick/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-04T13:11:46Z",
+    "id": "energy-24115e4f14718c59"
+  },
+  {
+    "title": "Entergy Arkansas strengthens reliability in southwest Little Rock",
+    "summary": "Entergy Arkansas is strengthening the electric grid in southwest Little Rock through a reliability project designed to reduce power outages and better serve customers as the community continues to grow. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/entergy-arkansas-strengthens-reliability-in-southwest-little-rock",
+    "timestamp": "2026-12-03T21:55:00Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/entergy-arkansas-strengthens-reliability-in-southwest-little-rock"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -42,52 +107,77 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-02T19:32:11Z",
-    "id": "energy-c997e354329ef1ed"
+    "data_as_of": "2026-12-03T21:55:00Z",
+    "id": "energy-27f6a4b64b9d17e2"
   },
   {
-    "title": "Maritime surges: Bluecore Energy, Tesser Atomics, Ocean Atomics, and ATLAS",
-    "summary": "In recent weeks, several nuclear maritime efforts in early stages of development reached new milestones. On the start-up front, Tesser Atomics and Ocean Atomics emerged from stealth, and Bluecore Energy announced plans to work with Idaho National Laboratory. Outside the private sector, the International Atomic Energy Agency’s ATLAS initiative held its first steering committee meeting.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-02/article-8629/maritime-surges-bluecore-energy-tesser-atomics-ocean-atomics-and-atlas/",
-    "timestamp": "2026-12-02T19:01:56Z",
+    "title": "Meet the pros: Gina Taylor",
+    "summary": "For Gina Taylor, senior manager of emergency preparedness at our Nuclear Headquarters in Jackson, Mississippi, emergency preparedness is about more than plans, procedures and regulatory requirements. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/meet-the-pros-gina-taylor",
+    "timestamp": "2026-12-03T21:35:19Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-02/article-8629/maritime-surges-bluecore-energy-tesser-atomics-ocean-atomics-and-atlas/"
+      "https://www.entergy.com/blog/meet-the-pros-gina-taylor"
     ],
-    "source_tier": "trade",
-    "primary_source": false,
+    "source_tier": "primary",
+    "primary_source": true,
     "entities": [
-      "American Nuclear Society",
-      "ANS"
+      "Entergy"
     ],
-    "data_as_of": "2026-12-02T19:01:56Z",
-    "id": "energy-653f348caa37620a"
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-03T21:35:19Z",
+    "id": "energy-a93bb9f53864b90a"
   },
   {
-    "title": "Radioisotopes from Cold War nuclear tests serve as paleoenvironmental markers",
-    "summary": "An international research team has probed an “atomic calendar” in the sediment of eight lakes in southern South America. Led by scientists from the University of Basel (Switzerland), the Université Savoie Mont Blanc (France), and the Laboratoire des Sciences du Climat et de l’Envionnement/Centre de l’Energie Atomique (France), the team published a paper describing their findings in the European Geosciences Union (EGU) journal Geochronology, including their analysis of the sedimentary plutonium left over from fallout from French Cold War–era (1966–1974) atmospheric nuclear tests at the Mururoa and Fangataufa atolls in Polynesia.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-02/article-8628/radioisotopes-from-cold-war-nuclear-tests-serve-as-paleoenvironmental-markers/",
-    "timestamp": "2026-12-02T17:12:55Z",
+    "title": "Entergy Texas connects customers with bill assistance and essential resources at Community Resource Day",
+    "summary": "For some Southeast Texas families, balancing energy bills with other everyday expenses can be a challenge. Entergy Texas, in partnership with CenterPoint Energy, hosted the Community Resource Day in Beaumont on Dec. 2, bringing together utility assistance programs and essential community resources to reach those in need. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/news/entergy-texas-connects-customers-with-bill-assistance-and-essential-resources-at-community-resource-day",
+    "timestamp": "2026-12-03T17:19:19Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-02/article-8628/radioisotopes-from-cold-war-nuclear-tests-serve-as-paleoenvironmental-markers/"
+      "https://www.entergy.com/news/entergy-texas-connects-customers-with-bill-assistance-and-essential-resources-at-community-resource-day"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-03T17:19:19Z",
+    "id": "energy-187f94546e0f677d"
+  },
+  {
+    "title": "Duke Energy Seeks Second Lifetime Extension For Brunswick Nuclear Reactors",
+    "summary": "US utility Duke Energy has applied to extend the operating licences of both reactors at its Brunswick nuclear power station in North Carolina by a further 20 years, a statement said. According to the company, the licence renewal application submitted to the Nuclear Regulatory Commission for the two-unit station near Southport will allow operation for up to 80 years.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/duke-energy-seeks-second-lifetime-extension-for-brunswick-nuclear-reactors-12-4-2026",
+    "timestamp": "2026-12-03T13:04:59Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/duke-energy-seeks-second-lifetime-extension-for-brunswick-nuclear-reactors-12-4-2026"
     ],
     "source_tier": "trade",
     "primary_source": false,
     "entities": [
-      "American Nuclear Society",
-      "ANS"
+      "NucNet"
     ],
-    "data_as_of": "2026-12-02T17:12:55Z",
-    "id": "energy-46bcc45dee39447f"
+    "data_as_of": "2026-12-03T13:04:59Z",
+    "id": "energy-80c971097af048f2"
   },
   {
     "title": "Monthly wholesale electricity prices and demand in New England, October 2026",
@@ -131,95 +221,5 @@
     ],
     "data_as_of": "2026-12-02T13:42:36Z",
     "id": "energy-bcc81f3870224ef3"
-  },
-  {
-    "title": "Steam Generator Set Delivered For Russia’s Leningrad 2-3 Nuclear Plant",
-    "summary": "A complete set of four steam generators has been delivered for the Leningrad 2-3 nuclear reactor unit under construction near Sosnovy Bor in northwest Russia, with installation of the equipment planned for 2027, state nuclear corporation Rosatom said. Rosatom said in a statement that each steam generator is approximately 13 metres long, has an internal diameter of 4.2 metres, and weighs 420 tonnes. The steam generators form part of the VVER-1200 pressurised water reactor reactor’s primary cooling system, transferring heat from the reactor coolant to the secondary circuit to produce steam for electricity generation.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/steam-generator-set-delivered-for-russia-s-leningrad-2-3-nuclear-plant-12-3-2026",
-    "timestamp": "2026-12-02T10:10:19Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/steam-generator-set-delivered-for-russia-s-leningrad-2-3-nuclear-plant-12-3-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-02T10:10:19Z",
-    "id": "energy-84c318a29e467d10"
-  },
-  {
-    "title": "Entergy Mississippi supports urban greenspace renewal for Giving Tuesday",
-    "summary": "On Giving Tuesday, Entergy Mississippi joined LeFleur’s Bluff Conservancy to announce a $1 million gift from Entergy Mississippi to advance the organization’s vision of creating a world-class urban park. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/entergy-mississippi-supports-urban-greenspace-renewal-for-giving-tuesday",
-    "timestamp": "2026-12-01T18:41:42Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/entergy-mississippi-supports-urban-greenspace-renewal-for-giving-tuesday"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-01T18:41:42Z",
-    "id": "energy-e73bee31c758de24"
-  },
-  {
-    "title": "Holtec Completes Fuel Loading As Work Gathers Pace On Palisades Restart",
-    "summary": "Holtec International has completed nuclear fuel loading and reassembled the reactor head at the Palisades nuclear plant in Michigan, achievements the company said are a significant advancement towards restoring the facility to operation. Upon its return to service, Palisades will become the US’s 95th operating commercial nuclear reactor and the first to be revived and refurbished, reversing its May 2022 shutdown and subsequent limited decommissioning. Once it returns to operation the plant will have a minimum additional service life of 30 years",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/holtec-completes-fuel-loading-as-work-gathers-pace-on-palisades-restart-12-2-2026",
-    "timestamp": "2026-12-01T14:30:41Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/holtec-completes-fuel-loading-as-work-gathers-pace-on-palisades-restart-12-2-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-01T14:30:41Z",
-    "id": "energy-4273882e1248beab"
-  },
-  {
-    "title": "EIF at 25: Entergy supports sustainable farming in Louisiana",
-    "summary": "An Entergy Environmental Initiatives Fund grant to the UL Lafayette Foundation is helping researchers work with regional rice farmers to test methods of trapping carbon through a variety of farming practices. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/eif-at-25-entergy-supports-sustainable-farming-in-louisiana",
-    "timestamp": "2026-12-01T14:00:48Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/eif-at-25-entergy-supports-sustainable-farming-in-louisiana"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-01T14:00:48Z",
-    "id": "energy-de8eb62b35343815"
   }
 ]
