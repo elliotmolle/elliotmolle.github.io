@@ -1,5 +1,49 @@
 [
   {
+    "title": "A tale of two cleanups: Politics and policy at Hanford and Savannah River",
+    "summary": "Nuclear News recently reported that the Department of Energy’s Hanford Field Office had submitted two permit modification requests to the state of Washington that could speed the cleanup of Hanford’s liquid waste. The modifications would allow the DOE to start grouting low--activity liquid waste to save time and money. The decision was the culmination of a multi--decade discussion that has involved the DOE, the Government Accountability Office, Washington environmental officials, members of its congressional delegation, and numerous nongovernmental organizations and environmental groups.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-04/article-8604/a-tale-of-two-cleanups-politics-and-policy-at-hanford-and-savannah-river/",
+    "timestamp": "2026-12-04T22:11:17Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-04/article-8604/a-tale-of-two-cleanups-politics-and-policy-at-hanford-and-savannah-river/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-04T22:11:17Z",
+    "id": "energy-6f7789301de36c06"
+  },
+  {
+    "title": "China to surpass France in nuclear power capacity",
+    "summary": "If you blinked this year, you may have missed a new reactor entering commercial operation in China. So far in 2026, the country has brought a total of six power reactors on line.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-04/article-8637/china-to-surpass-france-in-nuclear-power-capacity/",
+    "timestamp": "2026-12-04T21:24:46Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-04/article-8637/china-to-surpass-france-in-nuclear-power-capacity/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-04T21:24:46Z",
+    "id": "energy-e75d4d9017ec6265"
+  },
+  {
     "title": "Zap reaches DOE milestones for plasma pressure and stability",
     "summary": "Zap Energy announced it achieved stable plasma columns lasting more than 15 microseconds and plasma compression reaching a peak pressure of 2.4 gigapascals, meeting two milestones in the Department of Energy’s Milestone-Based Fusion Development Program.",
     "source": "ANS Newswire",
@@ -22,28 +66,6 @@
     "id": "energy-4bfb07009f11fdc2"
   },
   {
-    "title": "Shine joins CURIE project to explore novel fuel reprocessing technique",
-    "summary": "The University of Alabama–Birmingham and technology firm Shine Technologies have announced that Shine will partner with the university to develop a new process for extracting uranium from used nuclear fuel.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-04/article-8635/shine-joins-curie-project-to-explore-novel-fuel-reprocessing-technique/",
-    "timestamp": "2026-12-04T15:33:36Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-04/article-8635/shine-joins-curie-project-to-explore-novel-fuel-reprocessing-technique/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-04T15:33:36Z",
-    "id": "energy-da2fb55d72c308f1"
-  },
-  {
     "title": "US Microreactor Company Secures Uranium Supply For Ambitious Deployment Programme",
     "summary": "US-based compact nuclear fission microreactors maker Antares has secured enough natural uranium supply to fuel more than 20 reactors and uranium hexafluoride conversion services, having signed an agreement with uranium hexafluoride supplier ConverDyn. The company deal marks a major step in its efforts to secure material and specialised production services needed to fuel its fleets of reactors. “This natural uranium investment secures a limited US-origin resource that clears the path for commercial and defence deployments of Antares microreactors well before the end of the decade,” said Antares chief executive officer Jordan Bramble.",
     "source": "NucNet: Global Nuclear News",
@@ -63,28 +85,6 @@
     ],
     "data_as_of": "2026-12-04T13:46:31Z",
     "id": "energy-7fe8ba9757352e37"
-  },
-  {
-    "title": "Duke seeks second 20-year license extension for Brunswick",
-    "summary": "Duke Energy has submitted a subsequent license renewal (SLR) application to the Nuclear Regulatory Commission to extend operations at its Brunswick nuclear power plant by another 20 years, the utility announced Wednesday. The operating licenses for Brunswick-1 and -2 are set to expire on September 8, 2036, and December 27, 2034, respectively. If approved, the operating licenses would be extended into 2056 for Unit 1 and 2054 for Unit 2.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-04/article-8634/duke-seeks-second-20year-license-extension-for-brunswick/",
-    "timestamp": "2026-12-04T13:11:46Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-04/article-8634/duke-seeks-second-20year-license-extension-for-brunswick/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-04T13:11:46Z",
-    "id": "energy-24115e4f14718c59"
   },
   {
     "title": "Entergy Arkansas strengthens reliability in southwest Little Rock",
@@ -178,48 +178,5 @@
     ],
     "data_as_of": "2026-12-03T13:04:59Z",
     "id": "energy-80c971097af048f2"
-  },
-  {
-    "title": "Monthly wholesale electricity prices and demand in New England, October 2026",
-    "summary": "Wholesale prices were down in both the day-ahead and the real-time markets in October. The post Monthly wholesale electricity prices and demand in New England, October 2026 appeared first on ISO Newswire.",
-    "source": "ISO Newswire",
-    "url": "https://isonewswire.com/2026/12/02/monthly-wholesale-electricity-prices-and-demand-in-new-england-october-2026/",
-    "timestamp": "2026-12-02T15:15:12Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://isonewswire.com/2026/12/02/monthly-wholesale-electricity-prices-and-demand-in-new-england-october-2026/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "ISO New England",
-      "ISO-NE"
-    ],
-    "data_as_of": "2026-12-02T15:15:12Z",
-    "id": "energy-fdbdd5d4c223b9c3"
-  },
-  {
-    "title": "Bluecore Advances Testing And Demonstration Plans For Floating Reactor With Idaho National Laboratory",
-    "summary": "US maritime reactor developer Bluecore Energy is advancing its testing and demonstration pathway at the Idaho National Laboratory (INL) as it progresses on work to deploy its floating nuclear systems designed to deliver electricity to ports, industrial facilities and coastal communities. The Long Beach, California-based company said it intends to test its reactor technology at the INL and refine its engineering models before looking at fuel testing and a criticality demonstration. The company also announced concept-level approval in principle from the American Bureau of Shipping, formal pre-application engagement with the US Nuclear Regulatory Commission (NRC), coordination with the US Coast Guard, and the public availability of its regulatory engagement plan and quality assurance program description in the NRC’s document database.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/bluecore-advances-testing-and-demonstration-plans-for-floating-reactor-with-idaho-national-laboratory-12-3-2026",
-    "timestamp": "2026-12-02T13:42:36Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/bluecore-advances-testing-and-demonstration-plans-for-floating-reactor-with-idaho-national-laboratory-12-3-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-02T13:42:36Z",
-    "id": "energy-bcc81f3870224ef3"
   }
 ]
