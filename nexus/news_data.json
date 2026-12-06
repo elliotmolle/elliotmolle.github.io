@@ -133,50 +133,5 @@
     ],
     "data_as_of": "2026-12-03T21:35:19Z",
     "id": "energy-a93bb9f53864b90a"
-  },
-  {
-    "title": "Entergy Texas connects customers with bill assistance and essential resources at Community Resource Day",
-    "summary": "For some Southeast Texas families, balancing energy bills with other everyday expenses can be a challenge. Entergy Texas, in partnership with CenterPoint Energy, hosted the Community Resource Day in Beaumont on Dec. 2, bringing together utility assistance programs and essential community resources to reach those in need. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/news/entergy-texas-connects-customers-with-bill-assistance-and-essential-resources-at-community-resource-day",
-    "timestamp": "2026-12-03T17:19:19Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/news/entergy-texas-connects-customers-with-bill-assistance-and-essential-resources-at-community-resource-day"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-03T17:19:19Z",
-    "id": "energy-187f94546e0f677d"
-  },
-  {
-    "title": "Duke Energy Seeks Second Lifetime Extension For Brunswick Nuclear Reactors",
-    "summary": "US utility Duke Energy has applied to extend the operating licences of both reactors at its Brunswick nuclear power station in North Carolina by a further 20 years, a statement said. According to the company, the licence renewal application submitted to the Nuclear Regulatory Commission for the two-unit station near Southport will allow operation for up to 80 years.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/duke-energy-seeks-second-lifetime-extension-for-brunswick-nuclear-reactors-12-4-2026",
-    "timestamp": "2026-12-03T13:04:59Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/duke-energy-seeks-second-lifetime-extension-for-brunswick-nuclear-reactors-12-4-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-03T13:04:59Z",
-    "id": "energy-80c971097af048f2"
   }
 ]

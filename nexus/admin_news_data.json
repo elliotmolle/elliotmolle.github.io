@@ -1,147 +1,201 @@
 [
   {
-    "title": "Teaser Suggests Brand New Day’s Post-Credits Scene Ties Into Upcoming Spider-Verse Film, Not Doomsday",
-    "summary": "A new promo for Miles Morales’ next dimension-crossing animated adventure tangles its web with the MCU",
+    "title": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
+    "summary": "Star Trek: Insurrection is streaming free on Pluto TV. Here's why this underrated TNG movie deserves another look.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/star-trek-insurrection-underrated-next-generation-movie/",
+    "timestamp": "2026-12-06T18:00:19Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/star-trek-insurrection-underrated-next-generation-movie/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-06T18:00:19Z",
+    "id": "energy-8daceb5090033595"
+  },
+  {
+    "title": "How fast can *you* break an elliptic curve?",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://ecdlp.live/",
+    "timestamp": "2026-12-06T17:44:04Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://ecdlp.live/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-06T17:44:04Z",
+    "id": "energy-79275b597ae1a9bd"
+  },
+  {
+    "title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
+    "summary": "Power Rangers: Battle for the Grid got delisted, and its servers are going offline soon",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
+    "timestamp": "2026-12-06T17:37:51Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-06T17:37:51Z",
+    "id": "energy-f9dfec6a3031f036"
+  },
+  {
+    "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://opsh.dev/",
+    "timestamp": "2026-12-06T17:20:26Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://opsh.dev/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-06T17:20:26Z",
+    "id": "energy-5669c3e7b628b711"
+  },
+  {
+    "title": "Mid-conversation system instructions in the Gemini API",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "timestamp": "2026-12-06T17:08:35Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-06T17:08:35Z",
+    "id": "energy-3bc8010b354655ee"
+  },
+  {
+    "title": "GTA 6 Proves More Games Need to Embrace Failure",
+    "summary": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
+    "timestamp": "2026-12-06T17:00:17Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-06T17:00:17Z",
+    "id": "energy-934e7113c1d7523d"
+  },
+  {
+    "title": "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’",
+    "summary": "Art Of The Brand hosts Camille Moore and Phillip Millar feel Rockstar is missing out on the 'innovation' of selling out like other popular games",
     "source": "Kotaku",
-    "url": "https://kotaku.com/teaser-suggests-brand-new-days-post-credits-scene-ties-into-upcoming-spider-verse-film-not-doomsday-2001005242",
-    "timestamp": "2026-12-05T18:23:58Z",
+    "url": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
+    "timestamp": "2026-12-06T16:30:16Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/teaser-suggests-brand-new-days-post-credits-scene-ties-into-upcoming-spider-verse-film-not-doomsday-2001005242"
+      "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-05T18:23:58Z",
-    "id": "energy-582322c39e395321"
+    "data_as_of": "2026-12-06T16:30:16Z",
+    "id": "energy-701aa2c21f7ea39c"
   },
   {
-    "title": "Prime Video's Lord of the Rings Series Just Crossed an Unforgivable Line",
-    "summary": "The Rings of Power season 3 finale takes its Peter Jackson homages too far with a Lord of the Rings Easter egg that undercuts a pivotal scene.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/lotr-lord-of-the-rings-the-rings-of-power-season-3-finale-gandalf-resurrection/",
-    "timestamp": "2026-12-05T18:00:18Z",
-    "topic": "Gaming",
+    "title": "Tom Wolfe’s Synth Vault Advent offers FREE presets for Omnisphere, Pigments, and Diva",
+    "summary": "I love Tom Wolfe’s patches, and I’d easily rate them among the best around, alongside Luftrum’s. The great news is that his Synth Vault Advent calendar is back for 2026, with a free synth preset every day until Christmas and three complete soundbanks coming on Christmas Day. The daily downloads cover Spectrasonics Omnisphere, Arturia Pigments, [...] View post: Tom Wolfe’s Synth Vault Advent offers FREE presets for Omnisphere, Pigments, and Diva",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/",
+    "timestamp": "2026-12-06T16:14:41Z",
+    "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/lotr-lord-of-the-rings-the-rings-of-power-season-3-finale-gandalf-resurrection/"
+      "https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-05T18:00:18Z",
-    "id": "energy-d36c06e5de2d94ef"
+    "data_as_of": "2026-12-06T16:14:41Z",
+    "id": "energy-1b46e9fb7766bc5e"
   },
   {
-    "title": "10 Cozy Indie Gems From Wholesome Snack Showcase 2026 That Deserve Your Wishlist",
-    "summary": "Wholesome Games more than delivered with its latest showcase. We picked 10 of the best games you need to watch.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/10-best-games-wholesome-snack-showcase-2026/",
-    "timestamp": "2026-12-05T17:30:19Z",
-    "topic": "Gaming",
+    "title": "EVA Instruments offers Nearizer FX, Upsizer FX, and Virtual Stage FX for $9 each",
+    "summary": "EVA Instruments is offering Nearizer FX, Upsizer FX, and Virtual Stage FX for $9 each. These three effects let you control how close, large, or far back a sound feels in your mix. The EVA Instruments effects tackle different ways to adjust the spatial perception in your mix, but the cool thing is you get [...] View post: EVA Instruments offers Nearizer FX, Upsizer FX, and Virtual Stage FX for $9 each",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/",
+    "timestamp": "2026-12-06T16:13:29Z",
+    "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/10-best-games-wholesome-snack-showcase-2026/"
+      "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-05T17:30:19Z",
-    "id": "energy-28a605a1d2fb358f"
+    "data_as_of": "2026-12-06T16:13:29Z",
+    "id": "energy-f5787fd6df2c7569"
   },
   {
-    "title": "Power Rangers Fighting Game To End Service This Month, Immediately Delisting From Digital Purchase",
-    "summary": "Power Rangers: Battle for the Grid debuted in 2019 and while its received updates and Street Fighters for years, its Morphin’ Time has come to a sudden end",
+    "title": "Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life",
+    "summary": "The traditionally secretive developer issued a rare statement directed to the, like, one or two people sore that he started a family",
     "source": "Kotaku",
-    "url": "https://kotaku.com/power-rangersfighting-game-to-end-service-this-month-immediately-delisting-from-digital-purchase-2001005237",
-    "timestamp": "2026-12-05T17:23:06Z",
+    "url": "https://kotaku.com/deltarune-creator-toby-fox-issues-appropriate-response-to-fans-upset-about-his-personal-life-2001005254",
+    "timestamp": "2026-12-05T22:11:58Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/power-rangersfighting-game-to-end-service-this-month-immediately-delisting-from-digital-purchase-2001005237"
+      "https://kotaku.com/deltarune-creator-toby-fox-issues-appropriate-response-to-fans-upset-about-his-personal-life-2001005254"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-05T17:23:06Z",
-    "id": "energy-be54ef752e449890"
+    "data_as_of": "2026-12-05T22:11:58Z",
+    "id": "energy-3536408dbfe31027"
   },
   {
-    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-    "timestamp": "2026-12-05T17:22:31Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.anthropic.com/news/joint-statement-cryptography"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-05T17:22:31Z",
-    "id": "energy-af53a5e4279c5e5f"
-  },
-  {
-    "title": "Congress Could Put Encrypted Messaging at Risk in Next Week's Defense Vote",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote",
-    "timestamp": "2026-12-05T17:09:04Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-05T17:09:04Z",
-    "id": "energy-29f5d588c0ce6094"
-  },
-  {
-    "title": "8 Side Activities Better Than the Main Game They Live In",
-    "summary": "Nothing takes an already great game to the next level quite like a winning minigame, and these are some of the very best.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/best-minigames-ever-retrospective/",
-    "timestamp": "2026-12-05T17:00:18Z",
+    "title": "YouTube Reportedly Planning To Demonetize AI-Generated Music",
+    "summary": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments elsewhere",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247",
+    "timestamp": "2026-12-05T20:18:05Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/best-minigames-ever-retrospective/"
+      "https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-05T17:00:18Z",
-    "id": "energy-69d3025caafb897d"
-  },
-  {
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://mistral.ai/products/vibe/",
-    "timestamp": "2026-12-05T15:38:36Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://mistral.ai/products/vibe/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-05T15:38:36Z",
-    "id": "energy-0dc433bb9f491407"
+    "data_as_of": "2026-12-05T20:18:05Z",
+    "id": "energy-757a96cb6d122ea4"
   },
   {
     "title": "DBridge is a FREE diode-bridge compressor from Analog Obsession",
@@ -160,42 +214,6 @@
     "primary_source": false,
     "data_as_of": "2026-12-05T11:23:37Z",
     "id": "energy-d465e9139702b3bd"
-  },
-  {
-    "title": "World Of Warcraft: Forever Is Teasing A Brand New, Pirate-Themed Raid",
-    "summary": "Bring on the booty",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259",
-    "timestamp": "2026-12-04T23:02:16Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/world-of-warcraft-forever-is-teasing-a-brand-new-pirate-themed-raid-2001004259"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-04T23:02:16Z",
-    "id": "energy-a5a3942d602bd3e9"
-  },
-  {
-    "title": "Riemann Dub Techno 5 sample pack is FREE for a limited time",
-    "summary": "Riemann Dub Techno 5 gives you loops, one-shots, and MIDI for building dub techno tracks, and the €29.95 sample pack is currently free. I try to cover every high-quality WAV sample pack I come across because they’re so convenient and easy to use compared to the plugins and huge libraries we often see nowadays. This [...] View post: Riemann Dub Techno 5 sample pack is FREE for a limited time",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/",
-    "timestamp": "2026-12-04T16:41:33Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/04/riemann-dub-techno-5-free/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-04T16:41:33Z",
-    "id": "energy-dbabc815291feb7a"
   },
   {
     "title": "Surging Energy Demand Drives $14.7B In New Power Lines",
@@ -277,23 +295,5 @@
     "primary_source": false,
     "data_as_of": "2026-12-04T14:02:24Z",
     "id": "energy-834acff747a2d90e"
-  },
-  {
-    "title": "Acustica Audio releases VISTA, a FREE plugin and hardware analyzer",
-    "summary": "I’ve usually avoided Acustica Audio’s effects because they’ve always been too CPU-demanding for my use, even though they sound very good. The company’s new release, VISTA, is a different kind of tool, though. It’s a free standalone application for measuring audio plugins and hardware processors, which is quite helpful in this age of AI-made plugins. [...] View post: Acustica Audio releases VISTA, a FREE plugin and hardware analyzer",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/",
-    "timestamp": "2026-12-04T12:21:51Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/04/acustica-audio-vista-analyzer/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-04T12:21:51Z",
-    "id": "energy-94035b0b6a94990a"
   }
 ]
