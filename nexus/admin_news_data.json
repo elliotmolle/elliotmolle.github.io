@@ -1,129 +1,245 @@
 [
   {
-    "title": "28 Years Later, Paramount's Near-Perfect Sci-Fi Classic is Officially Free on Streaming",
-    "summary": "Star Trek: Insurrection is streaming free on Pluto TV. Here's why this underrated TNG movie deserves another look.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/star-trek-insurrection-underrated-next-generation-movie/",
-    "timestamp": "2026-12-06T18:00:19Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/star-trek-insurrection-underrated-next-generation-movie/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-06T18:00:19Z",
-    "id": "energy-8daceb5090033595"
-  },
-  {
-    "title": "How fast can *you* break an elliptic curve?",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://ecdlp.live/",
-    "timestamp": "2026-12-06T17:44:04Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://ecdlp.live/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-06T17:44:04Z",
-    "id": "energy-79275b597ae1a9bd"
-  },
-  {
-    "title": "Power Rangers' 2019 Fighting Game Is Going Offline This Month",
-    "summary": "Power Rangers: Battle for the Grid got delisted, and its servers are going offline soon",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/",
-    "timestamp": "2026-12-06T17:37:51Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/power-rangers-battle-for-the-grid-delisted/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-06T17:37:51Z",
-    "id": "energy-f9dfec6a3031f036"
-  },
-  {
-    "title": "Show HN: Opsh – A terminal AI assistant for Linux servers over SSH",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://opsh.dev/",
-    "timestamp": "2026-12-06T17:20:26Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://opsh.dev/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-06T17:20:26Z",
-    "id": "energy-5669c3e7b628b711"
-  },
-  {
-    "title": "Mid-conversation system instructions in the Gemini API",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "timestamp": "2026-12-06T17:08:35Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-06T17:08:35Z",
-    "id": "energy-3bc8010b354655ee"
-  },
-  {
-    "title": "GTA 6 Proves More Games Need to Embrace Failure",
-    "summary": "GTA 6 lets you fail several key missions and live with the consequences, if you choose",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/",
-    "timestamp": "2026-12-06T17:00:17Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/gta-6-mission-failure-shark-breakfast-run/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-06T17:00:17Z",
-    "id": "energy-934e7113c1d7523d"
-  },
-  {
-    "title": "Branding Podcasters Lament That GTA VI Doesn’t Feature Real Brands: ‘They’re Not Following Fortnite’",
-    "summary": "Art Of The Brand hosts Camille Moore and Phillip Millar feel Rockstar is missing out on the 'innovation' of selling out like other popular games",
+    "title": "The Command Zone Podcast Fires One Of Its Hosts After Racist Tirade",
+    "summary": "Jimmy Wong has been let go",
     "source": "Kotaku",
-    "url": "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258",
-    "timestamp": "2026-12-06T16:30:16Z",
+    "url": "https://kotaku.com/the-command-zone-podcast-fires-one-of-its-hosts-after-racist-tirade-2001005634",
+    "timestamp": "2026-12-07T23:20:58Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/branding-podcasters-lament-that-gta-vi-doesnt-feature-real-brands-theyre-not-following-fortnite-2001005258"
+      "https://kotaku.com/the-command-zone-podcast-fires-one-of-its-hosts-after-racist-tirade-2001005634"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-06T16:30:16Z",
-    "id": "energy-701aa2c21f7ea39c"
+    "data_as_of": "2026-12-07T23:20:58Z",
+    "id": "energy-31bb027ebe4bcc8b"
+  },
+  {
+    "title": "Someone Hid An Anti-AI Speech In Ubisoft’s New Rayman Game: ‘Devs Are People And Without Devs There Are No Games’",
+    "summary": "The message is hidden in Rayman Legends: Retold and is activated with a cheat code",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/someone-hid-an-anti-ai-speech-in-ubisofts-new-rayman-game-devs-are-people-and-without-devs-there-are-no-games-2001005663",
+    "timestamp": "2026-12-07T22:44:05Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/someone-hid-an-anti-ai-speech-in-ubisofts-new-rayman-game-devs-are-people-and-without-devs-there-are-no-games-2001005663"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-07T22:44:05Z",
+    "id": "energy-6ef1fcca94625340"
+  },
+  {
+    "title": "Fable Will Have The Longest Main Story In The Series, But A Short One By Modern RPG Standards",
+    "summary": "Playground Games recently revealed how long the game will take to complete",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/fable-will-have-the-longest-main-story-in-the-series-but-a-short-one-by-modern-rpg-standards-2001005632",
+    "timestamp": "2026-12-07T22:30:50Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/fable-will-have-the-longest-main-story-in-the-series-but-a-short-one-by-modern-rpg-standards-2001005632"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-07T22:30:50Z",
+    "id": "energy-86f9fc6f4bf8265f"
+  },
+  {
+    "title": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons",
+    "summary": "The Simpsons vs The Future: The Movie gets its first trailer and a new 2027 release date in the style of Avengers: Doomsday.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/the-simpsons-movie-2-vs-the-future-2027/",
+    "timestamp": "2026-12-07T22:02:52Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/the-simpsons-movie-2-vs-the-future-2027/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-07T22:02:52Z",
+    "id": "energy-132a6aee365fc586"
+  },
+  {
+    "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+    "timestamp": "2026-12-07T21:20:41Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-07T21:20:41Z",
+    "id": "energy-5346397a6383c054"
+  },
+  {
+    "title": "Clothing store locations and options in GTA 6",
+    "summary": "GTA 6's clothing stores give you dozens of outfit options. Here's where to find GTA 6's clothing stores and what they have for sale",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/gta-6-clothing-store-locations-stock/",
+    "timestamp": "2026-12-07T21:13:26Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/gta-6-clothing-store-locations-stock/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-07T21:13:26Z",
+    "id": "energy-05257c781cda4f12"
+  },
+  {
+    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+    "timestamp": "2026-12-07T21:06:26Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.openwall.com/lists/oss-security/2026/12/07/3"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-07T21:06:26Z",
+    "id": "energy-c6031de6b497e291"
+  },
+  {
+    "title": "5 Years Later, D&D’s Best Magic: The Gathering Crossover Deserves a Second Look",
+    "summary": "Strixhaven: A Curriculum of Chaos may not work well as a narrative adventure, but the world-building and character options are sublime.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/dnd-mtg-secrets-of-strixhaven-a-curriculum-of-chaos-5th-anniversary/",
+    "timestamp": "2026-12-07T21:04:18Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/dnd-mtg-secrets-of-strixhaven-a-curriculum-of-chaos-5th-anniversary/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-07T21:04:18Z",
+    "id": "energy-90d7df115d42b0f0"
+  },
+  {
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "timestamp": "2026-12-07T19:49:54Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://cohere.com/blog/transcribe-2"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-07T19:49:54Z",
+    "id": "energy-5bfd95be1eb11ff1"
+  },
+  {
+    "title": "Sports betting scandal timeline: From the repeal of PASPA to Emmanuel Clase",
+    "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+    "source": "www.espn.com - MMA",
+    "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+    "timestamp": "2026-12-07T19:00:25Z",
+    "topic": "UFC",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "UFC",
+      "MMA"
+    ],
+    "data_as_of": "2026-12-07T19:00:25Z",
+    "id": "energy-d2ada63ea86d1b9b"
+  },
+  {
+    "title": "The in-your-face history of the BMF belt, as told by the man who inspired it",
+    "summary": "Charles Oliveira and Diego Lopes can thank Nate Diaz for the chance to add BMF to their UFC legacies.",
+    "source": "www.espn.com - MMA",
+    "url": "https://www.espn.com/mma/story/_/id/48090414/the-untold-origin-story-bmf-title-told-man-created-it",
+    "timestamp": "2026-12-07T15:33:04Z",
+    "topic": "UFC",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.espn.com/mma/story/_/id/48090414/the-untold-origin-story-bmf-title-told-man-created-it"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "UFC",
+      "MMA"
+    ],
+    "data_as_of": "2026-12-07T15:33:04Z",
+    "id": "energy-f4057393ffdbc684"
+  },
+  {
+    "title": "PitchNet 1.0 adds polyphonic editing to the FREE pitch correction plugin",
+    "summary": "With version 1.0, PitchNet expands its pitch correction capabilities with polyphonic editing, which lets you change individual notes within recorded chords. The open-source pitch editor from Session Loops is available both as a standalone application and a plugin for Windows, macOS, and Linux. We wrote about PitchNet back in October, when we covered it as [...] View post: PitchNet 1.0 adds polyphonic editing to the FREE pitch correction plugin",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/07/pitchnet-polyphonic-pitch-correction/",
+    "timestamp": "2026-12-07T13:57:50Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/07/pitchnet-polyphonic-pitch-correction/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-07T13:57:50Z",
+    "id": "energy-58c8a50b8f36d4a6"
+  },
+  {
+    "title": "The full SynthMaster 2 synth plugin is FREE for Windows, macOS, and iPad",
+    "summary": "The full version of SynthMaster 2, KV331 Audio’s hybrid synthesizer plugin for Windows and macOS, is now available for free instead of $49. The offer ends on December 14. We’ve previously covered the SynthMaster 2 Player giveaway, but this time we get the complete synth for free, including its full synthesis engine controls. So even [...] View post: The full SynthMaster 2 synth plugin is FREE for Windows, macOS, and iPad",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/",
+    "timestamp": "2026-12-07T11:41:51Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-07T11:41:51Z",
+    "id": "energy-4f8d9cecfc022f1f"
   },
   {
     "title": "Tom Wolfe’s Synth Vault Advent offers FREE presets for Omnisphere, Pigments, and Diva",
@@ -144,156 +260,43 @@
     "id": "energy-1b46e9fb7766bc5e"
   },
   {
-    "title": "EVA Instruments offers Nearizer FX, Upsizer FX, and Virtual Stage FX for $9 each",
-    "summary": "EVA Instruments is offering Nearizer FX, Upsizer FX, and Virtual Stage FX for $9 each. These three effects let you control how close, large, or far back a sound feels in your mix. The EVA Instruments effects tackle different ways to adjust the spatial perception in your mix, but the cool thing is you get [...] View post: EVA Instruments offers Nearizer FX, Upsizer FX, and Virtual Stage FX for $9 each",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/",
-    "timestamp": "2026-12-06T16:13:29Z",
-    "topic": "Music Production",
+    "title": "Kopylov shrugs off short notice to cruise past Adesanya in Riyadh",
+    "summary": "Roman Kopylov made the most of a short-notice opportunity, cruising to a decision win over former middleweight champion Israel Adesanya.",
+    "source": "www.espn.com - MMA",
+    "url": "https://www.espn.com/boxing/story/_/id/50696412/kopylov-shrugs-short-notice-cruise-adesanya",
+    "timestamp": "2026-12-05T23:16:24Z",
+    "topic": "UFC",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://bedroomproducersblog.com/2026/12/06/eva-instruments-releases/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-06T16:13:29Z",
-    "id": "energy-f5787fd6df2c7569"
-  },
-  {
-    "title": "Deltarune Creator Toby Fox Issues Appropriate Response To Fans Upset About His Personal Life",
-    "summary": "The traditionally secretive developer issued a rare statement directed to the, like, one or two people sore that he started a family",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/deltarune-creator-toby-fox-issues-appropriate-response-to-fans-upset-about-his-personal-life-2001005254",
-    "timestamp": "2026-12-05T22:11:58Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/deltarune-creator-toby-fox-issues-appropriate-response-to-fans-upset-about-his-personal-life-2001005254"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-05T22:11:58Z",
-    "id": "energy-3536408dbfe31027"
-  },
-  {
-    "title": "YouTube Reportedly Planning To Demonetize AI-Generated Music",
-    "summary": "A week after Tidal's hardline ban, the video platform aims to introduce new tools to flag and discourage AI-made music, despite Google's investments elsewhere",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247",
-    "timestamp": "2026-12-05T20:18:05Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/youtube-reportedly-planning-to-demonetize-ai-generated-music-2001005247"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-05T20:18:05Z",
-    "id": "energy-757a96cb6d122ea4"
-  },
-  {
-    "title": "DBridge is a FREE diode-bridge compressor from Analog Obsession",
-    "summary": "You can now download DBridge, Analog Obsession’s new diode-bridge compressor for macOS and Windows, for free from their Patreon. The download links are in the public Patreon post, including a Mac installer and a choice of an installer or ZIP for Windows. I’m always happy to see something new from AO. They’ve been releasing excellent [...] View post: DBridge is a FREE diode-bridge compressor from Analog Obsession",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/",
-    "timestamp": "2026-12-05T11:23:37Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/05/dbridge-analog-obsession/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-05T11:23:37Z",
-    "id": "energy-d465e9139702b3bd"
-  },
-  {
-    "title": "Surging Energy Demand Drives $14.7B In New Power Lines",
-    "summary": "By Jeffrey Tomich The grid operator for much of the central U.S. gave the go-ahead Thursday for high-voltage transmission projects totaling $14.7 billion, with more than half that related to power lines needed by data centers or other large electricity customers. What happened: The board of the Midcontinent Independent System Operator (MISO) approved a portfolio […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/surging-energy-demand-drives-14-7b-in-new-power-lines/",
-    "timestamp": "2026-12-04T15:48:13Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/12/surging-energy-demand-drives-14-7b-in-new-power-lines/"
+      "https://www.espn.com/boxing/story/_/id/50696412/kopylov-shrugs-short-notice-cruise-adesanya"
     ],
     "source_tier": "primary",
     "primary_source": true,
     "entities": [
-      "MISO"
+      "UFC",
+      "MMA"
     ],
-    "data_as_of": "2026-12-04T15:48:13Z",
-    "id": "energy-fb12ece0e2005958"
+    "data_as_of": "2026-12-05T23:16:24Z",
+    "id": "energy-7f62451a1ae9733e"
   },
   {
-    "title": "Consumer Advocates Appeal For Formal Org Status, MISO Monetary Support",
-    "summary": "By Amanda Durish Cook MISO’s consumer advocates proposed the creation of an independent organization funded by MISO to advocate for the 43 million residential customers within the footprint. The Bottom Line MISO’s consumer advocates want to create the MISO Organization of Consumer Advocates, which would function via a tariff rate like the Consumer Advocates of […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/consumer-advocates-appeal-for-formal-org-status-miso-monetary-support/",
-    "timestamp": "2026-12-04T15:47:36Z",
+    "title": "It’s the Climate Policy, Stupid (Not Data Centers)",
+    "summary": "Modeling the real culprit of America’s electricity affordability crisis",
+    "source": "Energy Bad Boys",
+    "url": "https://energybadboys.substack.com/p/its-the-climate-policy-stupid-not",
+    "timestamp": "2026-12-05T10:00:46Z",
     "topic": "Energy",
-    "category": "General",
+    "category": "Grid Impacts",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://misoxenwatch.com/2026/12/consumer-advocates-appeal-for-formal-org-status-miso-monetary-support/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-12-04T15:47:36Z",
-    "id": "energy-7e877a43e8ff3e0f"
-  },
-  {
-    "title": "MISO Issues Severe Weather Alert Due To Thunderstorms; Power Prices Stable",
-    "summary": "By Jared Anderson • Alert in effect until 2 pm Dec. 4 • Over 11,000 customers without power in Texas The Midcontinent Independent System Operator Dec. 3 issued a severe weather alert for its southern region due to thunderstorms and the threat of excessive rainfall that could impact power grid operations. The alert is in […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/miso-issues-severe-weather-alert-due-to-thunderstorms-power-prices-stable/",
-    "timestamp": "2026-12-04T15:47:25Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/12/miso-issues-severe-weather-alert-due-to-thunderstorms-power-prices-stable/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-12-04T15:47:25Z",
-    "id": "energy-98bc7a1f43f81390"
-  },
-  {
-    "title": "Volts is six! And an important message to subscribers",
-    "summary": "Please read this one.",
-    "source": "Volts",
-    "url": "https://www.volts.wtf/p/volts-is-six-and-an-important-message",
-    "timestamp": "2026-12-04T14:02:24Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.volts.wtf/p/volts-is-six-and-an-important-message"
+      "https://energybadboys.substack.com/p/its-the-climate-policy-stupid-not"
     ],
     "source_tier": "opinion",
     "primary_source": false,
-    "data_as_of": "2026-12-04T14:02:24Z",
-    "id": "energy-834acff747a2d90e"
+    "data_as_of": "2026-12-05T10:00:46Z",
+    "id": "energy-6fe5611664fed1d3"
   }
 ]

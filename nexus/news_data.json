@@ -1,16 +1,16 @@
 [
   {
-    "title": "A tale of two cleanups: Politics and policy at Hanford and Savannah River",
-    "summary": "Nuclear News recently reported that the Department of Energy’s Hanford Field Office had submitted two permit modification requests to the state of Washington that could speed the cleanup of Hanford’s liquid waste. The modifications would allow the DOE to start grouting low--activity liquid waste to save time and money. The decision was the culmination of a multi--decade discussion that has involved the DOE, the Government Accountability Office, Washington environmental officials, members of its congressional delegation, and numerous nongovernmental organizations and environmental groups.",
+    "title": "IAEA hosts symposium on nuclear energy R&D",
+    "summary": "Last week, the International Atomic Energy Agency welcomed attendees to its Vienna headquarters to talk research and development in nuclear energy as part of its International Symposium on Nuclear Energy R&D: Advancements and Trends 2026.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-04/article-8604/a-tale-of-two-cleanups-politics-and-policy-at-hanford-and-savannah-river/",
-    "timestamp": "2026-12-04T22:11:17Z",
+    "url": "https://www.ans.org/news/2026-12-07/article-8642/iaea-hosts-symposium-on-nuclear-energy-rd/",
+    "timestamp": "2026-12-07T21:53:55Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-04/article-8604/a-tale-of-two-cleanups-politics-and-policy-at-hanford-and-savannah-river/"
+      "https://www.ans.org/news/2026-12-07/article-8642/iaea-hosts-symposium-on-nuclear-energy-rd/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,21 +18,21 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-04T22:11:17Z",
-    "id": "energy-6f7789301de36c06"
+    "data_as_of": "2026-12-07T21:53:55Z",
+    "id": "energy-486532b15363947b"
   },
   {
-    "title": "China to surpass France in nuclear power capacity",
-    "summary": "If you blinked this year, you may have missed a new reactor entering commercial operation in China. So far in 2026, the country has brought a total of six power reactors on line.",
+    "title": "U.S. Center for Maritime Innovation launches nuclear R&D projects",
+    "summary": "In an effort to advance commercial maritime applications, the U.S. Center for Maritime Innovation (USCMI) has begun four new research and development projects, three of which cover nuclear power–related regulatory, route, and port considerations. The USCMI is operated by the American Bureau of Shipping (ABS), which serves as the secretariat of the center under a cooperative agreement with the U.S. Maritime Administration (MARAD). ABS Global Government Services vice president David Walker said that these projects “address the questions we hear from stakeholders at nearly every USCMI event, including what regulators will need to see, which routes and ports could support nuclear applications, and how ready those ports are. USCMI is working with industry, government, and technical partners to produce findings the industry can use.”",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-04/article-8637/china-to-surpass-france-in-nuclear-power-capacity/",
-    "timestamp": "2026-12-04T21:24:46Z",
+    "url": "https://www.ans.org/news/2026-12-07/article-8641/us-center-for-maritime-innovation-launches-nuclear-rd-projects/",
+    "timestamp": "2026-12-07T20:13:07Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-04/article-8637/china-to-surpass-france-in-nuclear-power-capacity/"
+      "https://www.ans.org/news/2026-12-07/article-8641/us-center-for-maritime-innovation-launches-nuclear-rd-projects/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -40,64 +40,21 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-04T21:24:46Z",
-    "id": "energy-e75d4d9017ec6265"
+    "data_as_of": "2026-12-07T20:13:07Z",
+    "id": "energy-26d6688318861fec"
   },
   {
-    "title": "Zap reaches DOE milestones for plasma pressure and stability",
-    "summary": "Zap Energy announced it achieved stable plasma columns lasting more than 15 microseconds and plasma compression reaching a peak pressure of 2.4 gigapascals, meeting two milestones in the Department of Energy’s Milestone-Based Fusion Development Program.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-04/article-8636/zap-reaches-doe-milestones-for-plasma-pressure-and-stability/",
-    "timestamp": "2026-12-04T18:31:09Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-04/article-8636/zap-reaches-doe-milestones-for-plasma-pressure-and-stability/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-04T18:31:09Z",
-    "id": "energy-4bfb07009f11fdc2"
-  },
-  {
-    "title": "US Microreactor Company Secures Uranium Supply For Ambitious Deployment Programme",
-    "summary": "US-based compact nuclear fission microreactors maker Antares has secured enough natural uranium supply to fuel more than 20 reactors and uranium hexafluoride conversion services, having signed an agreement with uranium hexafluoride supplier ConverDyn. The company deal marks a major step in its efforts to secure material and specialised production services needed to fuel its fleets of reactors. “This natural uranium investment secures a limited US-origin resource that clears the path for commercial and defence deployments of Antares microreactors well before the end of the decade,” said Antares chief executive officer Jordan Bramble.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/us-microreactor-company-secures-uranium-supply-for-ambitious-deployment-programme-12-5-2026",
-    "timestamp": "2026-12-04T13:46:31Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/us-microreactor-company-secures-uranium-supply-for-ambitious-deployment-programme-12-5-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-04T13:46:31Z",
-    "id": "energy-7fe8ba9757352e37"
-  },
-  {
-    "title": "Entergy Arkansas strengthens reliability in southwest Little Rock",
-    "summary": "Entergy Arkansas is strengthening the electric grid in southwest Little Rock through a reliability project designed to reduce power outages and better serve customers as the community continues to grow. Source",
+    "title": "Celebrate the holidays with energy savings",
+    "summary": "Celebrate the season while keeping energy costs in check with simple tips like using light timers, choosing ENERGY STAR® products and reducing unnecessary energy use around the home. Source",
     "source": "Entergy",
-    "url": "https://www.entergy.com/blog/entergy-arkansas-strengthens-reliability-in-southwest-little-rock",
-    "timestamp": "2026-12-03T21:55:00Z",
+    "url": "https://www.entergy.com/blog/celebrate-the-holidays-with-energy-savings-2",
+    "timestamp": "2026-12-07T19:57:28Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/blog/entergy-arkansas-strengthens-reliability-in-southwest-little-rock"
+      "https://www.entergy.com/blog/celebrate-the-holidays-with-energy-savings-2"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -107,31 +64,29 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-03T21:55:00Z",
-    "id": "energy-27f6a4b64b9d17e2"
+    "data_as_of": "2026-12-07T19:57:28Z",
+    "id": "energy-b3de253395e3083a"
   },
   {
-    "title": "Meet the pros: Gina Taylor",
-    "summary": "For Gina Taylor, senior manager of emergency preparedness at our Nuclear Headquarters in Jackson, Mississippi, emergency preparedness is about more than plans, procedures and regulatory requirements. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/meet-the-pros-gina-taylor",
-    "timestamp": "2026-12-03T21:35:19Z",
+    "title": "Supplier Showcase focus: Human factors engineering",
+    "summary": "The American Nuclear Society is hosting a Supplier Showcase webinar, Beyond Compliance: Applying Human Factors Engineering to Modernization, Licensing, and New Nuclear Projects, on Wednesday, December 9, from 12:00 p.m. to 1:00 p.m. CST. The webinar is free for all viewers and requires registration.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-07/article-8640/supplier-showcase-focus-human-factors-engineering/",
+    "timestamp": "2026-12-07T19:34:57Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/blog/meet-the-pros-gina-taylor"
+      "https://www.ans.org/news/2026-12-07/article-8640/supplier-showcase-focus-human-factors-engineering/"
     ],
-    "source_tier": "primary",
-    "primary_source": true,
+    "source_tier": "trade",
+    "primary_source": false,
     "entities": [
-      "Entergy"
+      "American Nuclear Society",
+      "ANS"
     ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-03T21:35:19Z",
-    "id": "energy-a93bb9f53864b90a"
+    "data_as_of": "2026-12-07T19:34:57Z",
+    "id": "energy-808c9ad3e55a0be4"
   }
 ]
