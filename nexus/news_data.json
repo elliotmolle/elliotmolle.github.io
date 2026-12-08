@@ -1,16 +1,16 @@
 [
   {
-    "title": "IAEA hosts symposium on nuclear energy R&D",
-    "summary": "Last week, the International Atomic Energy Agency welcomed attendees to its Vienna headquarters to talk research and development in nuclear energy as part of its International Symposium on Nuclear Energy R&D: Advancements and Trends 2026.",
+    "title": "Missouri S&T, NuScale explore microreactor development partnership",
+    "summary": "The Missouri University of Science and Technology and NuScale Power are exploring the feasibility of jointly developing a 2-MWt demonstration microreactor and fuel handling facility at Missouri S&T.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-07/article-8642/iaea-hosts-symposium-on-nuclear-energy-rd/",
-    "timestamp": "2026-12-07T21:53:55Z",
+    "url": "https://www.ans.org/news/2026-12-08/article-8645/missouri-st-nuscale-explore-microreactor-development-partnership/",
+    "timestamp": "2026-12-08T19:08:53Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-07/article-8642/iaea-hosts-symposium-on-nuclear-energy-rd/"
+      "https://www.ans.org/news/2026-12-08/article-8645/missouri-st-nuscale-explore-microreactor-development-partnership/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,21 +18,21 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-07T21:53:55Z",
-    "id": "energy-486532b15363947b"
+    "data_as_of": "2026-12-08T19:08:53Z",
+    "id": "energy-34c41f3b2b407fba"
   },
   {
-    "title": "U.S. Center for Maritime Innovation launches nuclear R&D projects",
-    "summary": "In an effort to advance commercial maritime applications, the U.S. Center for Maritime Innovation (USCMI) has begun four new research and development projects, three of which cover nuclear power–related regulatory, route, and port considerations. The USCMI is operated by the American Bureau of Shipping (ABS), which serves as the secretariat of the center under a cooperative agreement with the U.S. Maritime Administration (MARAD). ABS Global Government Services vice president David Walker said that these projects “address the questions we hear from stakeholders at nearly every USCMI event, including what regulators will need to see, which routes and ports could support nuclear applications, and how ready those ports are. USCMI is working with industry, government, and technical partners to produce findings the industry can use.”",
+    "title": "New Mexico begins process to revoke, reissue WIPP license",
+    "summary": "On December 4, the New Mexico Environment Department (NMED) issued two enforcement actions against the U.S. Department of Energy for what it describes as a failure of the DOE to comply with a 2023 settlement governing legacy transuranic waste disposal.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-07/article-8641/us-center-for-maritime-innovation-launches-nuclear-rd-projects/",
-    "timestamp": "2026-12-07T20:13:07Z",
+    "url": "https://www.ans.org/news/2026-12-08/article-8644/new-mexico-begins-process-to-revoke-reissue-wipp-license/",
+    "timestamp": "2026-12-08T16:56:44Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-07/article-8641/us-center-for-maritime-innovation-launches-nuclear-rd-projects/"
+      "https://www.ans.org/news/2026-12-08/article-8644/new-mexico-begins-process-to-revoke-reissue-wipp-license/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -40,8 +40,75 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-07T20:13:07Z",
-    "id": "energy-26d6688318861fec"
+    "data_as_of": "2026-12-08T16:56:44Z",
+    "id": "energy-b93b8edea2bd7cbb"
+  },
+  {
+    "title": "Hartlepool project accepted into U.K. Advanced Nuclear Pipeline",
+    "summary": "The United Kingdom’s Advanced Nuclear Pipeline has accepted its first project for consideration. A 12-unit power plant proposed for construction in Hartlepool, England, is the flagship project of U.K.-based Centrica and Maryland-based X-energy. The proposed Hartlepool plant—which would generate 960 MWe and feature X-energy’s Xe-100, a high-temperature gas-cooled reactor—can now undergo the United Kingdom’s generic design assessment (GDA) for safety, security, safeguards, and environmental considerations. The GDA assessment is administered by the U.K. Office for Nuclear Regulation, the Environment Agency, and Natural Resources Wales. It is expected to take about three years and is considered a major step toward commercial licensing in the United Kingdom.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-08/article-8643/hartlepool-project-accepted-into-uk-advanced-nuclear-pipeline/",
+    "timestamp": "2026-12-08T14:44:51Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-08/article-8643/hartlepool-project-accepted-into-uk-advanced-nuclear-pipeline/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-08T14:44:51Z",
+    "id": "energy-5363e0ea9a43ff9b"
+  },
+  {
+    "title": "EIF at 25: Entergy Mississippi powers green pedestrian trail through Jackson",
+    "summary": "Entergy Mississippi provided $250,000 in funding through the Entergy Environmental Initiatives Fund for the Capitol Green Connector phase of the Museum Trail, a multi-use greenway led by the Jackson Heart Foundation. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/eif-at-25-entergy-mississippi-powers-green-pedestrian-trail-through-jackson",
+    "timestamp": "2026-12-08T14:00:43Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/eif-at-25-entergy-mississippi-powers-green-pedestrian-trail-through-jackson"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-08T14:00:43Z",
+    "id": "energy-82b7e4c9c749e45b"
+  },
+  {
+    "title": "Oklo Signs First Major Isotope Supply Contracts With Zeno Power To Fuel Space Nuclear Batteries",
+    "summary": "US advanced nuclear company Oklo has signed agreements to supply Zeno Power with americium-241 (Am-241) to fuel Zeno’s space nuclear batteries, also known as radioisotope power systems (RPSs). The multi-million-dollar project represents Oklo Isotopes’ first set of major commercial isotope offtake agreements. Am-241 is a radioisotope with a half-life of over 400 years, producing steady heat for decades that can be harnessed for space power systems.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries-12-2-2026",
+    "timestamp": "2026-12-08T13:12:25Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries-12-2-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-08T13:12:25Z",
+    "id": "energy-3f6342f9b90d5406"
   },
   {
     "title": "Celebrate the holidays with energy savings",
@@ -66,27 +133,5 @@
     ],
     "data_as_of": "2026-12-07T19:57:28Z",
     "id": "energy-b3de253395e3083a"
-  },
-  {
-    "title": "Supplier Showcase focus: Human factors engineering",
-    "summary": "The American Nuclear Society is hosting a Supplier Showcase webinar, Beyond Compliance: Applying Human Factors Engineering to Modernization, Licensing, and New Nuclear Projects, on Wednesday, December 9, from 12:00 p.m. to 1:00 p.m. CST. The webinar is free for all viewers and requires registration.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-07/article-8640/supplier-showcase-focus-human-factors-engineering/",
-    "timestamp": "2026-12-07T19:34:57Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-07/article-8640/supplier-showcase-focus-human-factors-engineering/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-07T19:34:57Z",
-    "id": "energy-808c9ad3e55a0be4"
   }
 ]

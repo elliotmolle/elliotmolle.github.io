@@ -1,165 +1,282 @@
 [
   {
-    "title": "The Command Zone Podcast Fires One Of Its Hosts After Racist Tirade",
-    "summary": "Jimmy Wong has been let go",
+    "title": "Is It Just Me Or Does The Fallout Shelter Reality Show Look Kinda Scripted?",
+    "summary": "Oh by the way, did you know they made a Fallout Shelter reality competition show?",
     "source": "Kotaku",
-    "url": "https://kotaku.com/the-command-zone-podcast-fires-one-of-its-hosts-after-racist-tirade-2001005634",
-    "timestamp": "2026-12-07T23:20:58Z",
+    "url": "https://kotaku.com/fallout-shelter-reality-tv-competition-amazon-fallout-bethesda-2001006266",
+    "timestamp": "2026-12-08T21:35:20Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/the-command-zone-podcast-fires-one-of-its-hosts-after-racist-tirade-2001005634"
+      "https://kotaku.com/fallout-shelter-reality-tv-competition-amazon-fallout-bethesda-2001006266"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-07T23:20:58Z",
-    "id": "energy-31bb027ebe4bcc8b"
+    "data_as_of": "2026-12-08T21:35:20Z",
+    "id": "energy-2ff3b414b5028c84"
   },
   {
-    "title": "Someone Hid An Anti-AI Speech In Ubisoft’s New Rayman Game: ‘Devs Are People And Without Devs There Are No Games’",
-    "summary": "The message is hidden in Rayman Legends: Retold and is activated with a cheat code",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/someone-hid-an-anti-ai-speech-in-ubisofts-new-rayman-game-devs-are-people-and-without-devs-there-are-no-games-2001005663",
-    "timestamp": "2026-12-07T22:44:05Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/someone-hid-an-anti-ai-speech-in-ubisofts-new-rayman-game-devs-are-people-and-without-devs-there-are-no-games-2001005663"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-07T22:44:05Z",
-    "id": "energy-6ef1fcca94625340"
-  },
-  {
-    "title": "Fable Will Have The Longest Main Story In The Series, But A Short One By Modern RPG Standards",
-    "summary": "Playground Games recently revealed how long the game will take to complete",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/fable-will-have-the-longest-main-story-in-the-series-but-a-short-one-by-modern-rpg-standards-2001005632",
-    "timestamp": "2026-12-07T22:30:50Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/fable-will-have-the-longest-main-story-in-the-series-but-a-short-one-by-modern-rpg-standards-2001005632"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-07T22:30:50Z",
-    "id": "energy-86f9fc6f4bf8265f"
-  },
-  {
-    "title": "The Simpsons Officially Returns to Movie Theaters in 2027 to Battle The Simpsons",
-    "summary": "The Simpsons vs The Future: The Movie gets its first trailer and a new 2027 release date in the style of Avengers: Doomsday.",
+    "title": "Netflix's New Military Thriller Officially Becomes Massive Streaming Hit Against All Odds",
+    "summary": "Jed Mercurio’s Trinity is a Netflix hit, even as critics and audiences tear apart the new military thriller.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/the-simpsons-movie-2-vs-the-future-2027/",
-    "timestamp": "2026-12-07T22:02:52Z",
+    "url": "https://www.polygon.com/trinity-netflix-streaming-success-december-2026/",
+    "timestamp": "2026-12-08T21:08:14Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/the-simpsons-movie-2-vs-the-future-2027/"
+      "https://www.polygon.com/trinity-netflix-streaming-success-december-2026/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-07T22:02:52Z",
-    "id": "energy-132a6aee365fc586"
+    "data_as_of": "2026-12-08T21:08:14Z",
+    "id": "energy-4d188c029b664f86"
   },
   {
-    "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
+    "title": "After the Lead Detonation in Iowa",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-    "timestamp": "2026-12-07T21:20:41Z",
+    "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+    "timestamp": "2026-12-08T20:58:32Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/"
+      "https://www.science.org/content/blog-post/after-lead-detonation-iowa"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-07T21:20:41Z",
-    "id": "energy-5346397a6383c054"
+    "data_as_of": "2026-12-08T20:58:32Z",
+    "id": "energy-52168c363e66ff07"
   },
   {
-    "title": "Clothing store locations and options in GTA 6",
-    "summary": "GTA 6's clothing stores give you dozens of outfit options. Here's where to find GTA 6's clothing stores and what they have for sale",
+    "title": "All facial hair magazine locations for Jason in GTA 6",
+    "summary": "In this guide, we explain how to unlock all the secret facial hairstyles in GTA 6 for Jason and where to find them.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/gta-6-clothing-store-locations-stock/",
-    "timestamp": "2026-12-07T21:13:26Z",
+    "url": "https://www.polygon.com/gta-6-jason-facial-hair-magazine-locations-all/",
+    "timestamp": "2026-12-08T20:50:17Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/gta-6-clothing-store-locations-stock/"
+      "https://www.polygon.com/gta-6-jason-facial-hair-magazine-locations-all/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-07T21:13:26Z",
-    "id": "energy-05257c781cda4f12"
+    "data_as_of": "2026-12-08T20:50:17Z",
+    "id": "energy-faaebc9f2a791e5f"
   },
   {
-    "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-    "timestamp": "2026-12-07T21:06:26Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.openwall.com/lists/oss-security/2026/12/07/3"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-07T21:06:26Z",
-    "id": "energy-c6031de6b497e291"
-  },
-  {
-    "title": "5 Years Later, D&D’s Best Magic: The Gathering Crossover Deserves a Second Look",
-    "summary": "Strixhaven: A Curriculum of Chaos may not work well as a narrative adventure, but the world-building and character options are sublime.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/dnd-mtg-secrets-of-strixhaven-a-curriculum-of-chaos-5th-anniversary/",
-    "timestamp": "2026-12-07T21:04:18Z",
+    "title": "The Dripfeed Of Avengers: Doomsday Footage Continues And I Can Barely See Anything That’s Happening In It",
+    "summary": "Did Zack Snyder do this?",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/the-drip-feed-of-avengers-doomsday-footage-continues-and-i-can-barely-see-anything-thats-happening-in-it-2001006265",
+    "timestamp": "2026-12-08T20:44:34Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/dnd-mtg-secrets-of-strixhaven-a-curriculum-of-chaos-5th-anniversary/"
+      "https://kotaku.com/the-drip-feed-of-avengers-doomsday-footage-continues-and-i-can-barely-see-anything-thats-happening-in-it-2001006265"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-07T21:04:18Z",
-    "id": "energy-90d7df115d42b0f0"
+    "data_as_of": "2026-12-08T20:44:34Z",
+    "id": "energy-dbab7d2e0c2188da"
   },
   {
-    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "title": "What are OnlyFans creators really selling?",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://cohere.com/blog/transcribe-2",
-    "timestamp": "2026-12-07T19:49:54Z",
+    "url": "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling",
+    "timestamp": "2026-12-08T20:38:55Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://cohere.com/blog/transcribe-2"
+      "https://www.theguardian.com/news/2026/dec/08/what-are-onlyfans-creators-really-selling"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-07T19:49:54Z",
-    "id": "energy-5bfd95be1eb11ff1"
+    "data_as_of": "2026-12-08T20:38:55Z",
+    "id": "energy-b5e4671199cdba4c"
+  },
+  {
+    "title": "Star Trek vs. Star Wars Is About To Become a Reality in Magic: The Gathering",
+    "summary": "Vader vs. Picard, Luke vs. Khan, and... Ewoks vs. Tribbles?",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/magic-the-gathering-star-trek-vs-star-wars/",
+    "timestamp": "2026-12-08T20:15:18Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/magic-the-gathering-star-trek-vs-star-wars/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-08T20:15:18Z",
+    "id": "energy-5342b19dec96b193"
+  },
+  {
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+    "timestamp": "2026-12-08T19:57:30Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-08T19:57:30Z",
+    "id": "energy-cbb512a880306350"
+  },
+  {
+    "title": "I’m So Stoked Metro 2039 Is Going Back To The Dirty, Cramped Tunnels Of The Past",
+    "summary": "After going open world in Exodus, 4A Games is going back to a more linear and darker Metro experience",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/im-so-stoked-metro-2039-is-going-back-to-the-dirty-cramped-tunnels-of-the-past-2001006228",
+    "timestamp": "2026-12-08T19:30:02Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/im-so-stoked-metro-2039-is-going-back-to-the-dirty-cramped-tunnels-of-the-past-2001006228"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-08T19:30:02Z",
+    "id": "energy-6270b54b54cfb585"
+  },
+  {
+    "title": "Elektron’s FREE Stretchy pack gives you 50 loops to chop up, no Tonverk required",
+    "summary": "Stretchy gives you 50 drum and melodic loops to stretch, slice, and rearrange, and Elektron is offering the pack as a free download. It was made to get Tonverk owners started with the instrument’s Stretcher machine, but the sounds are WAV files that work with other samplers and time-stretching tools too. You don’t need Elektron [...] View post: Elektron’s FREE Stretchy pack gives you 50 loops to chop up, no Tonverk required",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/08/elektron-stretchy-sample-pack/",
+    "timestamp": "2026-12-08T18:04:14Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/08/elektron-stretchy-sample-pack/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-08T18:04:14Z",
+    "id": "energy-0864ed37d53dab99"
+  },
+  {
+    "title": "ML Sound Lab releases Amped Omni Free guitar amp for Windows and macOS",
+    "summary": "Amped Omni Free puts three guitar amps, cabinet simulation, and a pedalboard into one free plugin for Windows and macOS. It’s the free edition of ML Sound Lab’s new Amped Omni suite, which launched with twelve amp models. The three included amps are Mars 800, 5153 White, and F Deluxe. The first two deliver crunchy [...] View post: ML Sound Lab releases Amped Omni Free guitar amp for Windows and macOS",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/08/amped-omni-guitar-amp/",
+    "timestamp": "2026-12-08T17:55:51Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/08/amped-omni-guitar-amp/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-08T17:55:51Z",
+    "id": "energy-51606306a3cbb930"
+  },
+  {
+    "title": "AudioDeluxe offers six FREE gift choices when you spend $10 or more",
+    "summary": "I often find deals at AudioDeluxe that I don’t see in other plugin stores, so it’s definitely worth checking once in a while. This month, they are letting customers pick one of six free instruments and effects with any purchase of $10 or more, until December 31, 2026. You can browse the current discounts on [...] View post: AudioDeluxe offers six FREE gift choices when you spend $10 or more",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/08/audiodeluxe-gifts-december/",
+    "timestamp": "2026-12-08T16:50:47Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/08/audiodeluxe-gifts-december/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-08T16:50:47Z",
+    "id": "energy-6e4b08148eb383b8"
+  },
+  {
+    "title": "US Data Center Builders Lured By Midwest Land And Speed To Power",
+    "summary": "By Neil Ford Big Tech companies are increasingly building data centers in the U.S. Midwest and South, fuelling investments in power generation and transmission. U.S. data center developers are looking beyond the established PJM and ERCOT transmission networks as competition for grid connections intensifies. Many developers are choosing to build in the MISO network, which […]",
+    "source": "MISO XenWatch",
+    "url": "https://misoxenwatch.com/2026/12/us-data-center-builders-lured-by-midwest-land-and-speed-to-power/",
+    "timestamp": "2026-12-08T15:52:34Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://misoxenwatch.com/2026/12/us-data-center-builders-lured-by-midwest-land-and-speed-to-power/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "MISO"
+    ],
+    "data_as_of": "2026-12-08T15:52:34Z",
+    "id": "energy-d8fe2b0db2e89dee"
+  },
+  {
+    "title": "MISO Markets Get Complicated Over Fall 2026",
+    "summary": "By Amanda Durish Cook MISO managed its highest-ever September demand peak in 2026 while contending with an increasingly complex operating environment that sent prices spiking and overtaxed pricing systems on multiple occasions. MISO reflected on the fall season and its all-time September peak of 123 GW on Sept. 2, 2026, on par with recent summer […]",
+    "source": "MISO XenWatch",
+    "url": "https://misoxenwatch.com/2026/12/miso-markets-get-complicated-over-fall-2026/",
+    "timestamp": "2026-12-08T15:51:02Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://misoxenwatch.com/2026/12/miso-markets-get-complicated-over-fall-2026/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "MISO"
+    ],
+    "data_as_of": "2026-12-08T15:51:02Z",
+    "id": "energy-55b09961987fe742"
+  },
+  {
+    "title": "Energy Bill Divides Environmental And Industry Groups",
+    "summary": "By Clara Hudson Energy and infrastructure companies are applauding a new U.S. energy bill, which they say will jump-start projects—including many renewable initiatives—and help the country meet rising energy demands. But several environmental groups worry it will unleash more projects that could harm the environment. The Bipartisan American Affordability and Jobs Act was signed into […]",
+    "source": "MISO XenWatch",
+    "url": "https://misoxenwatch.com/2026/12/energy-bill-divides-environmental-and-industry-groups/",
+    "timestamp": "2026-12-08T15:50:11Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://misoxenwatch.com/2026/12/energy-bill-divides-environmental-and-industry-groups/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "MISO"
+    ],
+    "data_as_of": "2026-12-08T15:50:11Z",
+    "id": "energy-d559b304c1245daf"
   },
   {
     "title": "Sports betting scandal timeline: From the repeal of PASPA to Emmanuel Clase",
@@ -206,60 +323,6 @@
     "id": "energy-f4057393ffdbc684"
   },
   {
-    "title": "PitchNet 1.0 adds polyphonic editing to the FREE pitch correction plugin",
-    "summary": "With version 1.0, PitchNet expands its pitch correction capabilities with polyphonic editing, which lets you change individual notes within recorded chords. The open-source pitch editor from Session Loops is available both as a standalone application and a plugin for Windows, macOS, and Linux. We wrote about PitchNet back in October, when we covered it as [...] View post: PitchNet 1.0 adds polyphonic editing to the FREE pitch correction plugin",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/07/pitchnet-polyphonic-pitch-correction/",
-    "timestamp": "2026-12-07T13:57:50Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/07/pitchnet-polyphonic-pitch-correction/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-07T13:57:50Z",
-    "id": "energy-58c8a50b8f36d4a6"
-  },
-  {
-    "title": "The full SynthMaster 2 synth plugin is FREE for Windows, macOS, and iPad",
-    "summary": "The full version of SynthMaster 2, KV331 Audio’s hybrid synthesizer plugin for Windows and macOS, is now available for free instead of $49. The offer ends on December 14. We’ve previously covered the SynthMaster 2 Player giveaway, but this time we get the complete synth for free, including its full synthesis engine controls. So even [...] View post: The full SynthMaster 2 synth plugin is FREE for Windows, macOS, and iPad",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/",
-    "timestamp": "2026-12-07T11:41:51Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/07/synthmaster-free-december-14/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-07T11:41:51Z",
-    "id": "energy-4f8d9cecfc022f1f"
-  },
-  {
-    "title": "Tom Wolfe’s Synth Vault Advent offers FREE presets for Omnisphere, Pigments, and Diva",
-    "summary": "I love Tom Wolfe’s patches, and I’d easily rate them among the best around, alongside Luftrum’s. The great news is that his Synth Vault Advent calendar is back for 2026, with a free synth preset every day until Christmas and three complete soundbanks coming on Christmas Day. The daily downloads cover Spectrasonics Omnisphere, Arturia Pigments, [...] View post: Tom Wolfe’s Synth Vault Advent offers FREE presets for Omnisphere, Pigments, and Diva",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/",
-    "timestamp": "2026-12-06T16:14:41Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/06/tom-wolfesynth-vault-advent-2026/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-06T16:14:41Z",
-    "id": "energy-1b46e9fb7766bc5e"
-  },
-  {
     "title": "Kopylov shrugs off short notice to cruise past Adesanya in Riyadh",
     "summary": "Roman Kopylov made the most of a short-notice opportunity, cruising to a decision win over former middleweight champion Israel Adesanya.",
     "source": "www.espn.com - MMA",
@@ -280,23 +343,5 @@
     ],
     "data_as_of": "2026-12-05T23:16:24Z",
     "id": "energy-7f62451a1ae9733e"
-  },
-  {
-    "title": "It’s the Climate Policy, Stupid (Not Data Centers)",
-    "summary": "Modeling the real culprit of America’s electricity affordability crisis",
-    "source": "Energy Bad Boys",
-    "url": "https://energybadboys.substack.com/p/its-the-climate-policy-stupid-not",
-    "timestamp": "2026-12-05T10:00:46Z",
-    "topic": "Energy",
-    "category": "Grid Impacts",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://energybadboys.substack.com/p/its-the-climate-policy-stupid-not"
-    ],
-    "source_tier": "opinion",
-    "primary_source": false,
-    "data_as_of": "2026-12-05T10:00:46Z",
-    "id": "energy-6fe5611664fed1d3"
   }
 ]
