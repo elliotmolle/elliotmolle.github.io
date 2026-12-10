@@ -1,38 +1,40 @@
 [
   {
-    "title": "Missouri S&T, NuScale explore microreactor development partnership",
-    "summary": "The Missouri University of Science and Technology and NuScale Power are exploring the feasibility of jointly developing a 2-MWt demonstration microreactor and fuel handling facility at Missouri S&T.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-08/article-8645/missouri-st-nuscale-explore-microreactor-development-partnership/",
-    "timestamp": "2026-12-08T19:08:53Z",
+    "title": "Meet the pros: Brandon Lewis",
+    "summary": "Meet Brandon Lewis, fuel supply representative in the system planning and operations organization, based in The Woodlands, Texas. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/meet-the-pros-brandon-lewis",
+    "timestamp": "2026-12-09T23:07:18Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-08/article-8645/missouri-st-nuscale-explore-microreactor-development-partnership/"
+      "https://www.entergy.com/blog/meet-the-pros-brandon-lewis"
     ],
-    "source_tier": "trade",
-    "primary_source": false,
+    "source_tier": "primary",
+    "primary_source": true,
     "entities": [
-      "American Nuclear Society",
-      "ANS"
+      "Entergy"
     ],
-    "data_as_of": "2026-12-08T19:08:53Z",
-    "id": "energy-34c41f3b2b407fba"
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-09T23:07:18Z",
+    "id": "energy-83912cf1fcff86dc"
   },
   {
-    "title": "New Mexico begins process to revoke, reissue WIPP license",
-    "summary": "On December 4, the New Mexico Environment Department (NMED) issued two enforcement actions against the U.S. Department of Energy for what it describes as a failure of the DOE to comply with a 2023 settlement governing legacy transuranic waste disposal.",
+    "title": "Action on U.S.-Saudi nuclear deal; Westinghouse proposes AP1000s for Saudi Arabia",
+    "summary": "Senators narrowly rejected a Joint Resolution of Disapproval that would have blocked a civil nuclear cooperation agreement between the United States and Saudi Arabia, paving the way for Westinghouse and others to invest in the kingdom’s burgeoning civil nuclear plans.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-08/article-8644/new-mexico-begins-process-to-revoke-reissue-wipp-license/",
-    "timestamp": "2026-12-08T16:56:44Z",
+    "url": "https://www.ans.org/news/2026-12-09/article-8650/action-on-ussaudi-nuclear-deal-westinghouse-proposes-ap1000s-for-saudi-arabia/",
+    "timestamp": "2026-12-09T22:09:00Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-08/article-8644/new-mexico-begins-process-to-revoke-reissue-wipp-license/"
+      "https://www.ans.org/news/2026-12-09/article-8650/action-on-ussaudi-nuclear-deal-westinghouse-proposes-ap1000s-for-saudi-arabia/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -40,21 +42,21 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-08T16:56:44Z",
-    "id": "energy-b93b8edea2bd7cbb"
+    "data_as_of": "2026-12-09T22:09:00Z",
+    "id": "energy-93e175a9715e1097"
   },
   {
-    "title": "Hartlepool project accepted into U.K. Advanced Nuclear Pipeline",
-    "summary": "The United Kingdom’s Advanced Nuclear Pipeline has accepted its first project for consideration. A 12-unit power plant proposed for construction in Hartlepool, England, is the flagship project of U.K.-based Centrica and Maryland-based X-energy. The proposed Hartlepool plant—which would generate 960 MWe and feature X-energy’s Xe-100, a high-temperature gas-cooled reactor—can now undergo the United Kingdom’s generic design assessment (GDA) for safety, security, safeguards, and environmental considerations. The GDA assessment is administered by the U.K. Office for Nuclear Regulation, the Environment Agency, and Natural Resources Wales. It is expected to take about three years and is considered a major step toward commercial licensing in the United Kingdom.",
+    "title": "Qualification testing advances NEA fuel melting project",
+    "summary": "The OECD Nuclear Energy Agency’s Power to Melt and Maneuverability (P2M) project has irradiated an instrumented fuel rod (P2M-Q1) in Belgian Reactor 2 (BR2), progressing preparations for future fuel melting tests. P2M will include in-pile tests and postirradiation examinations (PIE) to assess the operational margins at high power. The project aims to improve understanding of fuel behavior during slow, long-duration, high-power transients by reaching partial fuel melting conditions, an area where experimental data remain limited.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-08/article-8643/hartlepool-project-accepted-into-uk-advanced-nuclear-pipeline/",
-    "timestamp": "2026-12-08T14:44:51Z",
+    "url": "https://www.ans.org/news/2026-12-09/article-8649/qualification-testing-advances-nea-fuel-melting-project/",
+    "timestamp": "2026-12-09T18:32:53Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-08/article-8643/hartlepool-project-accepted-into-uk-advanced-nuclear-pipeline/"
+      "https://www.ans.org/news/2026-12-09/article-8649/qualification-testing-advances-nea-fuel-melting-project/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -62,8 +64,75 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-08T14:44:51Z",
-    "id": "energy-5363e0ea9a43ff9b"
+    "data_as_of": "2026-12-09T18:32:53Z",
+    "id": "energy-3d77fc10ee7f39e3"
+  },
+  {
+    "title": "DNFSB releases report on October fire at Savannah River",
+    "summary": "The Defense Nuclear Facilities Safety Board has released an inspection report summarizing its findings regarding a fire at Savannah River National Laboratory near Aiken, S.C., on October 28. According to the DNFSB’s report for the week of the fire—the latest to be published in a series of weekly inspection reports from the Savannah River Site—the incident began when a technician attempted a procedure inside a shielded cell that created an unexpected chemical reaction, leading to a fire. The facility’s fire control system malfunctioned when the technician activated it, causing the site’s operations managers to activate emergency procedures.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-09/article-8648/dnfsb-releases-report-on-october-fire-at-savannah-river/",
+    "timestamp": "2026-12-09T16:03:41Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-09/article-8648/dnfsb-releases-report-on-october-fire-at-savannah-river/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-09T16:03:41Z",
+    "id": "energy-8c426edd2f6df842"
+  },
+  {
+    "title": "Site Preparation Begins For First Large-Scale Nuclear Station In Russia’s Far East",
+    "summary": "Site preparation has begun for the construction of the Primorskaya nuclear power station – the first large-scale nuclear facility in the country’s Far East, state nuclear corporation Rosatom said. Rosatom said all the necessary permits have been issued to carry out work. Specialists have begun clearing the area, removing trees, building access for vehicles and installing power pylons for the site. Rosatom said the “active phase” of preparatory work is scheduled for 2027. This will include the construction of administrative and production buildings, warehouses, workshops, concrete and mortar facilities.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/site-preparation-begins-for-first-large-scale-nuclear-station-in-russia-s-far-east-12-3-2026",
+    "timestamp": "2026-12-09T14:06:14Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/site-preparation-begins-for-first-large-scale-nuclear-station-in-russia-s-far-east-12-3-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-09T14:06:14Z",
+    "id": "energy-2fce845996532a20"
+  },
+  {
+    "title": "Garrett Granger recognized as Lineman of the Game",
+    "summary": "Entergy Louisiana lineworker Garrett Granger was recognized as Lineman of the Game on Sunday, Dec. 6, when the New Orleans Saints host the Green Bay Packers at the Caesars Superdome. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/garrett-granger-to-be-recognized-as-lineman-of-the-game",
+    "timestamp": "2026-12-08T15:58:37Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/garrett-granger-to-be-recognized-as-lineman-of-the-game"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-08T15:58:37Z",
+    "id": "energy-cec4d63aebdba0f6"
   },
   {
     "title": "EIF at 25: Entergy Mississippi powers green pedestrian trail through Jackson",
@@ -109,29 +178,5 @@
     ],
     "data_as_of": "2026-12-08T13:12:25Z",
     "id": "energy-3f6342f9b90d5406"
-  },
-  {
-    "title": "Celebrate the holidays with energy savings",
-    "summary": "Celebrate the season while keeping energy costs in check with simple tips like using light timers, choosing ENERGY STAR® products and reducing unnecessary energy use around the home. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/celebrate-the-holidays-with-energy-savings-2",
-    "timestamp": "2026-12-07T19:57:28Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/celebrate-the-holidays-with-energy-savings-2"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-07T19:57:28Z",
-    "id": "energy-b3de253395e3083a"
   }
 ]
