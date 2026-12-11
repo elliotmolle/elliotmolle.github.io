@@ -1,5 +1,114 @@
 [
   {
+    "title": "Texas awards $345M in nuclear project grants",
+    "summary": "The Texas Advanced Nuclear Energy Office (TANEO) selected 14 new nuclear projects for the first round of state grants issued through its Texas Advanced Nuclear Development Fund (TANDF) program, Texas Gov. Greg Abbott’s office announced Wednesday. Combined, these grants total roughly $345 million. Most of the names and projects associated with the 14 awards are already known to the nuclear energy community. The TANDF awards are intended to support new reactor construction, expand nuclear manufacturing, and develop a domestic nuclear fuel supply chain in Texas.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-10/article-8654/texas-awards-345m-in-nuclear-project-grants/",
+    "timestamp": "2026-12-10T21:38:51Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-10/article-8654/texas-awards-345m-in-nuclear-project-grants/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-10T21:38:51Z",
+    "id": "energy-af3b23320c049d62"
+  },
+  {
+    "title": "ISO-NE shares results of future energy assessment",
+    "summary": "The Probabilistic Energy Adequacy Tool assesses resources’ ability to produce power to meet demand during extreme weather. The post ISO-NE shares results of future energy assessment appeared first on ISO Newswire.",
+    "source": "ISO Newswire",
+    "url": "https://isonewswire.com/2026/12/10/iso-ne-shares-results-of-future-energy-assessment/",
+    "timestamp": "2026-12-10T19:04:56Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://isonewswire.com/2026/12/10/iso-ne-shares-results-of-future-energy-assessment/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "ISO New England",
+      "ISO-NE"
+    ],
+    "data_as_of": "2026-12-10T19:04:56Z",
+    "id": "energy-fd5e50eb0464e800"
+  },
+  {
+    "title": "NRC receives SLR application for Minnesota’s Prairie Island",
+    "summary": "Xcel Energy subsidiary Northern States Power Company has submitted a subsequent license renewal application to the Nuclear Regulatory Commission for its Prairie Island nuclear power plant’s two reactor units, which would extend their operating licenses by another 20 years.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-10/article-8653/nrc-receives-slr-application-for-minnesotas-prairie-island/",
+    "timestamp": "2026-12-10T18:18:41Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-10/article-8653/nrc-receives-slr-application-for-minnesotas-prairie-island/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-10T18:18:41Z",
+    "id": "energy-903aeecc655d21a3"
+  },
+  {
+    "title": "ANS adds Marshall scholarship, seeks applications",
+    "summary": "This year, the ANS Cares and Scholarship Policy and Coordination committees established a new scholarship named in honor of Lisa Marshall, who recently served as ANS President (2024–2025). The deadline to apply for this scholarship, which broadly aims to support students with significant financial needs, is February 1.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-10/article-8652/ans-adds-marshall-scholarship-seeks-applications/",
+    "timestamp": "2026-12-10T16:32:41Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-10/article-8652/ans-adds-marshall-scholarship-seeks-applications/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-10T16:32:41Z",
+    "id": "energy-4c0e730de194db05"
+  },
+  {
+    "title": "China Announces Milestones For Hualong One Nuclear Plant Projects",
+    "summary": "Construction of two domestic Hualong One reactor units in China has advanced with completion of the outer dome at Changjiang-4 and installation of the inner dome and all three steam generators at Zhangzhou-4, according to project updates. At the Changjiang site in the southern province of Hainan, the outer dome was completed on 1 December, marking completion of the unit’s main nuclear island structures, local sources said. The milestone provides a basis for subsequent cold and hot functional testing.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/china-announces-milestones-for-hualong-one-nuclear-plant-projects-12-4-2026",
+    "timestamp": "2026-12-10T10:29:50Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/china-announces-milestones-for-hualong-one-nuclear-plant-projects-12-4-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-10T10:29:50Z",
+    "id": "energy-53e71a7a5374ccd7"
+  },
+  {
     "title": "Meet the pros: Brandon Lewis",
     "summary": "Meet Brandon Lewis, fuel supply representative in the system planning and operations organization, based in The Woodlands, Texas. Source",
     "source": "Entergy",
@@ -22,72 +131,6 @@
     ],
     "data_as_of": "2026-12-09T23:07:18Z",
     "id": "energy-83912cf1fcff86dc"
-  },
-  {
-    "title": "Action on U.S.-Saudi nuclear deal; Westinghouse proposes AP1000s for Saudi Arabia",
-    "summary": "Senators narrowly rejected a Joint Resolution of Disapproval that would have blocked a civil nuclear cooperation agreement between the United States and Saudi Arabia, paving the way for Westinghouse and others to invest in the kingdom’s burgeoning civil nuclear plans.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-09/article-8650/action-on-ussaudi-nuclear-deal-westinghouse-proposes-ap1000s-for-saudi-arabia/",
-    "timestamp": "2026-12-09T22:09:00Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-09/article-8650/action-on-ussaudi-nuclear-deal-westinghouse-proposes-ap1000s-for-saudi-arabia/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-09T22:09:00Z",
-    "id": "energy-93e175a9715e1097"
-  },
-  {
-    "title": "Qualification testing advances NEA fuel melting project",
-    "summary": "The OECD Nuclear Energy Agency’s Power to Melt and Maneuverability (P2M) project has irradiated an instrumented fuel rod (P2M-Q1) in Belgian Reactor 2 (BR2), progressing preparations for future fuel melting tests. P2M will include in-pile tests and postirradiation examinations (PIE) to assess the operational margins at high power. The project aims to improve understanding of fuel behavior during slow, long-duration, high-power transients by reaching partial fuel melting conditions, an area where experimental data remain limited.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-09/article-8649/qualification-testing-advances-nea-fuel-melting-project/",
-    "timestamp": "2026-12-09T18:32:53Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-09/article-8649/qualification-testing-advances-nea-fuel-melting-project/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-09T18:32:53Z",
-    "id": "energy-3d77fc10ee7f39e3"
-  },
-  {
-    "title": "DNFSB releases report on October fire at Savannah River",
-    "summary": "The Defense Nuclear Facilities Safety Board has released an inspection report summarizing its findings regarding a fire at Savannah River National Laboratory near Aiken, S.C., on October 28. According to the DNFSB’s report for the week of the fire—the latest to be published in a series of weekly inspection reports from the Savannah River Site—the incident began when a technician attempted a procedure inside a shielded cell that created an unexpected chemical reaction, leading to a fire. The facility’s fire control system malfunctioned when the technician activated it, causing the site’s operations managers to activate emergency procedures.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-09/article-8648/dnfsb-releases-report-on-october-fire-at-savannah-river/",
-    "timestamp": "2026-12-09T16:03:41Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-09/article-8648/dnfsb-releases-report-on-october-fire-at-savannah-river/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-09T16:03:41Z",
-    "id": "energy-8c426edd2f6df842"
   },
   {
     "title": "Site Preparation Begins For First Large-Scale Nuclear Station In Russia’s Far East",

@@ -1,282 +1,336 @@
 [
   {
-    "title": "The moment Mandy went viral... - GTA 6",
-    "summary": "What's the magic behind Mandy? Just ask her voice actress, Lexi Shoaibi!",
+    "title": "Back 4 Blood 2 Officially Revealed and Coming in 2027",
+    "summary": "Turtle Rock Studios reveals Back 4 Blood 2 at The Game Awards 2026",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/",
-    "timestamp": "2026-12-10T00:22:55Z",
+    "url": "https://www.polygon.com/back-4-blood-2-announced-turtle-rock-studios/",
+    "timestamp": "2026-12-11T02:57:55Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/video/the-moment-mandy-went-viral-gta-6/"
+      "https://www.polygon.com/back-4-blood-2-announced-turtle-rock-studios/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-10T00:22:55Z",
-    "id": "energy-99b764e29fe52805"
+    "data_as_of": "2026-12-11T02:57:55Z",
+    "id": "energy-6e5c6409ac3c4fcf"
   },
   {
-    "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+    "title": "Spyro’s Open-World Comeback Is ‘One of the More Difficult Games You Could Make’",
+    "summary": "Spyro: A Realm Beyond developer Toys for Bob discussed the joys and challenges of making the biggest Spyro game yet.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/spyro-a-realm-beyond-release-date-interview/",
+    "timestamp": "2026-12-11T02:55:43Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/spyro-a-realm-beyond-release-date-interview/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-11T02:55:43Z",
+    "id": "energy-9730e3dba0cb1ab1"
+  },
+  {
+    "title": "The First New Spyro Game In Nearly 20 Years Is Coming Out Sooner Than You Might Think",
+    "summary": "Spyro: A Realm Beyond is a big open-world platformer that looks pretty dang good",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/the-first-new-spyro-game-in-nearly-20-years-is-coming-out-sooner-than-you-might-think-2001007071",
+    "timestamp": "2026-12-11T02:54:30Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/the-first-new-spyro-game-in-nearly-20-years-is-coming-out-sooner-than-you-might-think-2001007071"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-11T02:54:30Z",
+    "id": "energy-52a44143a8e4c6d5"
+  },
+  {
+    "title": "Josef Fares Announces It Takes Two Sequel And Calls It ‘Next-Level Sh*t!’",
+    "summary": "It Takes Another Two is out in 2028 and a certain elephant is back for revenge",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/josef-fares-announces-it-takes-two-sequel-and-calls-it-next-level-sht-2001007303",
+    "timestamp": "2026-12-11T02:47:26Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/josef-fares-announces-it-takes-two-sequel-and-calls-it-next-level-sht-2001007303"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-11T02:47:26Z",
+    "id": "energy-b8f43c3a5bd906fd"
+  },
+  {
+    "title": "2027's Tomb Raider Remake Officially Gets a Brand-New Character and Storyline",
+    "summary": "The new Legacy of Atlantis story trailer confirms Croft Manor as a playable location, plus a present-day storyline set off by a puzzling artifact",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/tomb-raider-legacy-of-atlantis-croft-manor-story-trailer/",
+    "timestamp": "2026-12-11T02:37:38Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/tomb-raider-legacy-of-atlantis-croft-manor-story-trailer/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-11T02:37:38Z",
+    "id": "energy-bb1e4291259d19ea"
+  },
+  {
+    "title": "The Simpsons: Hit & Run Remake Is Real, And It’s Out Next Year",
+    "summary": "'You can never find a horn when you're mad'",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/the-simpsons-hit-run-remake-is-real-and-its-out-next-year-2001007073",
+    "timestamp": "2026-12-11T02:31:32Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/the-simpsons-hit-run-remake-is-real-and-its-out-next-year-2001007073"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-11T02:31:32Z",
+    "id": "energy-113ae7319f2f3b6c"
+  },
+  {
+    "title": "An Anthropic AI tried to hide its thinking in a made-up language",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-    "timestamp": "2026-12-10T00:10:33Z",
+    "url": "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained",
+    "timestamp": "2026-12-11T01:58:35Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW"
+      "https://applescoop.org/story/anthropic-model-4-gaberil-secret-language-hide-reasoning-explained"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-10T00:10:33Z",
-    "id": "energy-abf552d9a7a28ef5"
+    "data_as_of": "2026-12-11T01:58:35Z",
+    "id": "energy-44ae1b1a377d03cd"
   },
   {
-    "title": "One Of The Best Cowboy Games Ever Made Is Free On Steam Right Now, Go Get It",
-    "summary": "Seriously, if you haven't played Call of Juarez: Gunslinger, you should play it ASAP",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/one-of-the-best-cowboy-games-ever-made-is-free-on-steam-right-now-go-get-it-2001006787",
-    "timestamp": "2026-12-09T23:34:26Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/one-of-the-best-cowboy-games-ever-made-is-free-on-steam-right-now-go-get-it-2001006787"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-09T23:34:26Z",
-    "id": "energy-4f4234bdd8b84260"
-  },
-  {
-    "title": "Inscryption Creator Reveals Spiritual Sequel Steam Release in April 2027",
-    "summary": "Inscryption creator Daniel Mullins reveals new details on spiritual sequel Pony Island 2: Panda Circus at Day of the Devs.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/",
-    "timestamp": "2026-12-09T23:20:41Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/inscryption-sequel-pony-island-2-release-date-2027/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-09T23:20:41Z",
-    "id": "energy-5eb33ecc7ba57e10"
-  },
-  {
-    "title": "Google AI Ultra plan in eligible coding agents",
+    "title": "Pretraining Data Can Play a Large Role in Misalignment",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-    "timestamp": "2026-12-09T22:38:06Z",
+    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+    "timestamp": "2026-12-11T01:42:06Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      "https://alignment.anthropic.com/2026/pretraining-misalignment/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-09T22:38:06Z",
-    "id": "energy-ccf0ffa17799f5b8"
+    "data_as_of": "2026-12-11T01:42:06Z",
+    "id": "energy-7cd5400e356eb498"
   },
   {
-    "title": "GTA 6 Has Taken Over This Retirement Home",
-    "summary": "The 'G' stands for 'grandma'",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/gta-6-has-taken-over-this-french-retirement-home-2001006754",
-    "timestamp": "2026-12-09T22:30:45Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/gta-6-has-taken-over-this-french-retirement-home-2001006754"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-09T22:30:45Z",
-    "id": "energy-8e1953c67dd43022"
-  },
-  {
-    "title": "Zerostack Client SDK – the Unix-like library for building agents",
+    "title": "A Show HN with 2 points and no comments got 60 cold emails",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://crates.io/crates/zerostack-client-sdk",
-    "timestamp": "2026-12-09T22:15:10Z",
+    "url": "https://eskibars.github.io/eskibars/HN-50694644/",
+    "timestamp": "2026-12-11T01:00:30Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://crates.io/crates/zerostack-client-sdk"
+      "https://eskibars.github.io/eskibars/HN-50694644/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-09T22:15:10Z",
-    "id": "energy-d429221e4f19cc05"
+    "data_as_of": "2026-12-11T01:00:30Z",
+    "id": "energy-e99b037f066861b9"
   },
   {
-    "title": "All outfits and how to unlock them in Pokémon Pokopia",
-    "summary": "If you want to fancy up your Ditto in Pokopia, here's where you can find the outfits and hairstyles around the island.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations/",
-    "timestamp": "2026-12-09T22:01:19Z",
-    "topic": "Gaming",
+    "title": "DAWJunkie releases DSS-130SE, a FREE Yamaha PSS-130-inspired synth plugin",
+    "summary": "From developer DAWJunkie comes DSS-130SE, a free Yamaha PSS-130-inspired synth plugin. It’s always nice when DAWJunkie drops a new release. Whether it’s Super Duper Basses, Jack Johnsynth, or Drumbo Jr, a DAWJunkie plugin is always fun, hassle-free, and ready to use right away. Another common element is a retro theme that typically runs through the [...] View post: DAWJunkie releases DSS-130SE, a FREE Yamaha PSS-130-inspired synth plugin",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/",
+    "timestamp": "2026-12-10T16:11:10Z",
+    "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/pokemon-pokopia-outfits-cosmetics-hair-unlock-locations/"
+      "https://bedroomproducersblog.com/2026/12/10/dawjunkie-dss-130se-2/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-09T22:01:19Z",
-    "id": "energy-614221a3841f71e0"
+    "data_as_of": "2026-12-10T16:11:10Z",
+    "id": "energy-299b33ac16f3ef44"
   },
   {
-    "title": "11 Details We Spotted In The Sonic The Hedgehog 4 Trailer",
-    "summary": "The fourth movie is drawing from Sonic Heroes, CD, Riders, and much, much more",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/sonic-hedgehog-4-trailer-references-metal-amy-shadow-2001006759",
-    "timestamp": "2026-12-09T22:00:00Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/sonic-hedgehog-4-trailer-references-metal-amy-shadow-2001006759"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-09T22:00:00Z",
-    "id": "energy-063f8f290bb62bb4"
-  },
-  {
-    "title": "New Midwest Consumer Advocate Sought To Push For Reduced Energy Bills",
-    "summary": "By Francesca Pica Fourteen state public utility advocates, including the Citizens Utility Board of Wisconsin, want to establish a group to represent the interests of ratepayers in the Midwest region. The groups proposed the creation of a regional public utility advocate during a Dec. 2 board meeting for the Midcontinent Independent System Operator, which manages […]",
+    "title": "FERC OKs MISO Rules To Deter Gen Lead Time Extensions During High-Risk Periods",
+    "summary": "By Amanda Durish Cook FERC approved MISO’s request to roll out new accreditation rules intended to discourage its market participants from stretching out their units’ lead time when the grid is teetering on an emergency. Why This Matters By the 2028/29 planning year, MISO’s offline capacity resources must limit lead time extensions to a maximum […]",
     "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/new-midwest-consumer-advocate-sought-to-push-for-reduced-energy-bills/",
-    "timestamp": "2026-12-09T15:47:30Z",
+    "url": "https://misoxenwatch.com/2026/12/ferc-oks-miso-rules-to-deter-gen-lead-time-extensions-during-high-risk-periods/",
+    "timestamp": "2026-12-10T15:56:10Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://misoxenwatch.com/2026/12/new-midwest-consumer-advocate-sought-to-push-for-reduced-energy-bills/"
+      "https://misoxenwatch.com/2026/12/ferc-oks-miso-rules-to-deter-gen-lead-time-extensions-during-high-risk-periods/"
     ],
     "source_tier": "primary",
     "primary_source": true,
     "entities": [
       "MISO"
     ],
-    "data_as_of": "2026-12-09T15:47:30Z",
-    "id": "energy-5be24c07867992a9"
+    "data_as_of": "2026-12-10T15:56:10Z",
+    "id": "energy-56414f60bdd6c5fa"
   },
   {
-    "title": "Hallador Approves FID For 460MW Turtle Creek Gas Plant In Indiana",
-    "summary": "By Shree Mishra Hallador Energy has approved a final investment decision (FID) to construct the Turtle Creek gas generation plant, a 460MW simple-cycle natural gas facility at the Merom site in Sullivan County, Indiana, US. This will increase the company’s total generating capacity by more than 40%. The project, which carries an estimated cost of […]",
+    "title": "Federal Appeals Court Denies Energy Dept. Rehearing Bid Over J.H. Campbell Coal Plant Order",
+    "summary": "By Sarah Leach A federal appeals court on Friday rejected the U.S. Department of Energy’s request to rehear a landmark ruling that struck down the agency’s first emergency mandate keeping Port Sheldon Township’s J.H. Campbell coal-fired power plant open past its scheduled retirement. All 11 active judges on the U.S. Court of Appeals for the […]",
     "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/hallador-approves-fid-for-460mw-turtle-creek-gas-plant-in-indiana/",
-    "timestamp": "2026-12-09T15:46:35Z",
+    "url": "https://misoxenwatch.com/2026/12/federal-appeals-court-denies-energy-dept-rehearing-bid-over-j-h-campbell-coal-plant-order/",
+    "timestamp": "2026-12-10T15:53:06Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://misoxenwatch.com/2026/12/hallador-approves-fid-for-460mw-turtle-creek-gas-plant-in-indiana/"
+      "https://misoxenwatch.com/2026/12/federal-appeals-court-denies-energy-dept-rehearing-bid-over-j-h-campbell-coal-plant-order/"
     ],
     "source_tier": "primary",
     "primary_source": true,
     "entities": [
       "MISO"
     ],
-    "data_as_of": "2026-12-09T15:46:35Z",
-    "id": "energy-a8ca2d675a7ec339"
+    "data_as_of": "2026-12-10T15:53:06Z",
+    "id": "energy-95d9ca35dadd6d83"
   },
   {
-    "title": "Data Center Developers Shift Toward MISO Grid",
-    "summary": "By Staff Writer Data center developers are increasingly choosing to build in the Midcontinent Independent System Operator (MISO) grid network over PJM and ERCOT, according to Reuters Events reporting. Thomas Mulvihill, an analyst at Enverus Intelligence Research (EIR), said speed to power is the main draw for developers in MISO. Why it matters MISO submitted […]",
+    "title": "Vigo County Zoning Board Approves Sandcut Battery Storage Project",
+    "summary": "By Garrett Larson A federal appeals court on Friday rejected the U.S. Department of Energy’s request to rehear a landmark ruling that struck down the agency’s first emergency mandate keeping Port Sheldon Township’s J.H. Campbell coal-fired power plant open past its scheduled retirement. All 11 active judges on the U.S. Court of Appeals for the […]",
     "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/data-center-developers-shift-toward-miso-grid/",
-    "timestamp": "2026-12-09T15:45:54Z",
+    "url": "https://misoxenwatch.com/2026/12/vigo-county-zoning-board-approves-sandcut-battery-storage-project/",
+    "timestamp": "2026-12-10T15:52:21Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://misoxenwatch.com/2026/12/data-center-developers-shift-toward-miso-grid/"
+      "https://misoxenwatch.com/2026/12/vigo-county-zoning-board-approves-sandcut-battery-storage-project/"
     ],
     "source_tier": "primary",
     "primary_source": true,
     "entities": [
       "MISO"
     ],
-    "data_as_of": "2026-12-09T15:45:54Z",
-    "id": "energy-cd694421f4d005c1"
+    "data_as_of": "2026-12-10T15:52:21Z",
+    "id": "energy-106a95960f1cce95"
   },
   {
-    "title": "Sound Dust’s naive Test Drive is a FREE tape-layered instrument for Kontakt",
-    "summary": "naive Test Drive lets you play through layers of worn-out tape recordings with your keyboard’s velocity, and Sound Dust offers it as a free Kontakt instrument. Unfortunately, the free Kontakt Player will only run it in demo mode, so the full version of Kontakt 6 is necessary for this one. You might remember Sound Dust [...] View post: Sound Dust’s naive Test Drive is a FREE tape-layered instrument for Kontakt",
+    "title": "Keyspike is a FREE multiband drum gate and envelope shaper for Windows and macOS",
+    "summary": "Keyspike, Kohina Audio’s first plugin, is a free multiband envelope shaper and gate for Windows and macOS that lets you draw how each part of a drum hit opens and fades away. To get it, select €0 on the product page and enter your email address. You’ll receive the license key and download links by [...] View post: Keyspike is a FREE multiband drum gate and envelope shaper for Windows and macOS",
     "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/",
-    "timestamp": "2026-12-09T13:39:07Z",
+    "url": "https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/",
+    "timestamp": "2026-12-10T10:20:42Z",
     "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://bedroomproducersblog.com/2026/12/09/sound-dusts-naive-test-drive/"
+      "https://bedroomproducersblog.com/2026/12/10/keyspike-drum-shaper/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-09T13:39:07Z",
-    "id": "energy-8f0f5573960ff336"
+    "data_as_of": "2026-12-10T10:20:42Z",
+    "id": "energy-bf293bb846c39f2e"
   },
   {
-    "title": "ToneGrid packs NAM captures, pedals, and VST3 hosting into a FREE guitar rig",
-    "summary": "ToneGrid lets you build a guitar rig from NAM amp captures, pedals, cabinets, and rack effects, or even bring in an external VST3 amp. It’s a free guitar app for Windows, macOS, and Linux, plus plugin versions for your DAW. Now, that external VST3 hosting is a wild feature I haven’t seen in another amp [...] View post: ToneGrid packs NAM captures, pedals, and VST3 hosting into a FREE guitar rig",
+    "title": "Instrument X gets four new solo strings in Dreamtonics’ $249 collection",
+    "summary": "Dreamtonics is launching Orchestral Strings Collection 2, a set of four new solo string instruments for its Instrument X platform. The new collection includes Violin 2, Violin 3, Viola 2, and Cello 2, along with the Instrument X editor. Each instrument was modeled from recordings of a different session player and instrument. We covered Instrument [...] View post: Instrument X gets four new solo strings in Dreamtonics’ $249 collection",
     "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/",
-    "timestamp": "2026-12-09T13:25:27Z",
+    "url": "https://bedroomproducersblog.com/2026/12/10/instrument-x-gets-four-new-solo-strings-in-dreamtonics-249-collection/",
+    "timestamp": "2026-12-10T10:14:29Z",
     "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://bedroomproducersblog.com/2026/12/09/tonegrid-guitar-rig/"
+      "https://bedroomproducersblog.com/2026/12/10/instrument-x-gets-four-new-solo-strings-in-dreamtonics-249-collection/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-09T13:25:27Z",
-    "id": "energy-7947773329baad21"
+    "data_as_of": "2026-12-10T10:14:29Z",
+    "id": "energy-cb04e373a4be9b3c"
   },
   {
-    "title": "Manifest Audio updates its data-to-music tools, with 20% off for BPB readers",
-    "summary": "Manifest Audio has released the v1.1 update for Sonification Tools 3, adding new data sources, sequencer ratcheting, and more effects to its suite for turning real-world information into music. The Sonification Bundle includes three plugins, an Ableton Live extension, Data Tap Pro for iPhone, and the original Max for Live devices. BPB readers can get [...] View post: Manifest Audio updates its data-to-music tools, with 20% off for BPB readers",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/",
-    "timestamp": "2026-12-09T13:01:26Z",
-    "topic": "Music Production",
+    "title": "Zero-cycles and Brauer group over local fields of finite characteristic",
+    "summary": "arXiv:2612.14945v1 Announce Type: new Abstract: Let $X$ be a smooth projective variety over a local field of positive characteristic. We describe the right kernel and left cokernel of the Brauer--Manin pairing associated with $X$, thereby extending a classical theorem of Saito--Sato to positive characteristic. We apply this to describe the cokernel of the Albanese map on the degree-zero subgroup of the Chow group of zero-cycles on $X$. This extends Kai's analogous result in characteristic zero to positive characteristic. Other applications include extension of some results of Ieronymou from characteristic zero to positive characteristic.",
+    "source": "math updates on arXiv.org",
+    "url": "https://arxiv.org/abs/2612.14945",
+    "timestamp": "2026-12-10T05:00:00Z",
+    "topic": "Mathematics",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://bedroomproducersblog.com/2026/12/09/manifest-audio-sonification-tools/"
+      "https://arxiv.org/abs/2612.14945"
     ],
     "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-09T13:01:26Z",
-    "id": "energy-4032f2156f7f62cf"
+    "primary_source": true,
+    "data_as_of": "2026-12-10T05:00:00Z",
+    "id": "energy-15a1b673041dae9b"
+  },
+  {
+    "title": "Worst-Case Mean Wait in GI/GI/1 Queues Given Two Moments",
+    "summary": "arXiv:2612.14595v1 Announce Type: new Abstract: We consider the largest possible mean waiting time in a GI/GI/1 queue given the first two moments of the interarrival and service times. Longstanding conjectures by Daley, Kreinin, and Trengove, subsequently investigated by Chen and Whitt, lead to a two-point construction for the worst case. We show that a three-point service-time distribution exceeds the conjectured bound while retaining the conjectured arrival distribution. Using Spitzer's identity, we prove that retaining some variability among ordinary jobs can be more detrimental than concentrating all service-time variance in rare, exceptionally large jobs.",
+    "source": "math updates on arXiv.org",
+    "url": "https://arxiv.org/abs/2612.14595",
+    "timestamp": "2026-12-10T05:00:00Z",
+    "topic": "Mathematics",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://arxiv.org/abs/2612.14595"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "data_as_of": "2026-12-10T05:00:00Z",
+    "id": "energy-2941d70b03b19fa9"
+  },
+  {
+    "title": "WKB approximation of the fourth order Schr\\\"odinger equation in the oscillatory regime",
+    "summary": "arXiv:2612.15359v1 Announce Type: new Abstract: The fourth-order Schrodinger equation (SE4) has recently been introduced in G.E. Aliffi, G. Nastasi, V. Romano, Z. Angew. Math. Phys., 76:155 (2025), to describe carrier transport in semiconductor devices, such as resonant tunneling diodes (RTDs), under high electric fields, where the parabolic band approximation is no longer valid. As in the standard Schrodinger equation, solutions of the SE4 are highly oscillatory, requiring specific numerical techniques for their efficient resolution. In this paper, we adapt a Wentzel-Kramers-Brillouin (WKB)-based numerical method, originally developed for the standard Schrodinger equation in A. Arnold, N. Ben Abdallah, C. Negulescu, SIAM Journal on Numerical Analysis, 49(4) (2011), to the fourth-order setting. For the initial-value formulation, we prove well-posedness, epsilon-uniform stability, and second-order nodal convergence for fixed epsilon, under the stated assumptions. The efficiency of the proposed approach is then assessed through a comparison with a classical finite-difference method, with particular emphasis on accuracy and computational cost.",
+    "source": "math updates on arXiv.org",
+    "url": "https://arxiv.org/abs/2612.15359",
+    "timestamp": "2026-12-10T05:00:00Z",
+    "topic": "Mathematics",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://arxiv.org/abs/2612.15359"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "data_as_of": "2026-12-10T05:00:00Z",
+    "id": "energy-e72ae3bf9cc36a5e"
   },
   {
     "title": "The permitting bill passed. Now what?",
@@ -295,49 +349,5 @@
     "primary_source": false,
     "data_as_of": "2026-12-09T11:03:01Z",
     "id": "energy-3e1146f8cf508b07"
-  },
-  {
-    "title": "Sports betting scandal timeline: From the repeal of PASPA to Emmanuel Clase",
-    "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
-    "source": "www.espn.com - MMA",
-    "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
-    "timestamp": "2026-12-07T19:00:25Z",
-    "topic": "UFC",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "UFC",
-      "MMA"
-    ],
-    "data_as_of": "2026-12-07T19:00:25Z",
-    "id": "energy-d2ada63ea86d1b9b"
-  },
-  {
-    "title": "The in-your-face history of the BMF belt, as told by the man who inspired it",
-    "summary": "Charles Oliveira and Diego Lopes can thank Nate Diaz for the chance to add BMF to their UFC legacies.",
-    "source": "www.espn.com - MMA",
-    "url": "https://www.espn.com/mma/story/_/id/48090414/the-untold-origin-story-bmf-title-told-man-created-it",
-    "timestamp": "2026-12-07T15:33:04Z",
-    "topic": "UFC",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.espn.com/mma/story/_/id/48090414/the-untold-origin-story-bmf-title-told-man-created-it"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "UFC",
-      "MMA"
-    ],
-    "data_as_of": "2026-12-07T15:33:04Z",
-    "id": "energy-f4057393ffdbc684"
   }
 ]
