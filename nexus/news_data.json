@@ -1,16 +1,16 @@
 [
   {
-    "title": "Texas awards $345M in nuclear project grants",
-    "summary": "The Texas Advanced Nuclear Energy Office (TANEO) selected 14 new nuclear projects for the first round of state grants issued through its Texas Advanced Nuclear Development Fund (TANDF) program, Texas Gov. Greg Abbott’s office announced Wednesday. Combined, these grants total roughly $345 million. Most of the names and projects associated with the 14 awards are already known to the nuclear energy community. The TANDF awards are intended to support new reactor construction, expand nuclear manufacturing, and develop a domestic nuclear fuel supply chain in Texas.",
+    "title": "What the mines left behind: Understanding the past to protect the future",
+    "summary": "You’re standing in the desert somewhere in southwest Colorado. All around you are canyons of red rock, dotted with silver-green sagebrush. The sky is unfathomably blue. The distinct quavering caw of a pinyon jay echoes in the background. Ahead of you is an old uranium mine, abandoned decades ago, and you’re there to conduct a verification and validation (V&V) process as part of the Department of Energy Office of Legacy Management’s Defense-Related Uranium Mines (DRUM) program.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-10/article-8654/texas-awards-345m-in-nuclear-project-grants/",
-    "timestamp": "2026-12-10T21:38:51Z",
+    "url": "https://www.ans.org/news/2026-12-11/article-8605/what-the-mines-left-behind-understanding-the-past-to-protect-the-future/",
+    "timestamp": "2026-12-11T22:54:13Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-10/article-8654/texas-awards-345m-in-nuclear-project-grants/"
+      "https://www.ans.org/news/2026-12-11/article-8605/what-the-mines-left-behind-understanding-the-past-to-protect-the-future/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,8 +18,119 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-10T21:38:51Z",
-    "id": "energy-af3b23320c049d62"
+    "data_as_of": "2026-12-11T22:54:13Z",
+    "id": "energy-f041eadfff722baa"
+  },
+  {
+    "title": "Ukraine signs MOU with German mining company Hades",
+    "summary": "Ukraine’s state-owned Eastern Mining and Processing Plant (SkhidGZK) has entered into a memorandum of understanding with Hades Resources to develop and extract uranium from Ukraine’s reserves. Although Hades has been developing proprietary laser drilling technology—called ISL Cerberus—for extracting critical minerals, the company intends to use in situ recovery (ISR) initially to mine uranium from sandstone deposits in Ukraine and then to implement the Cerberus drilling technology at Ukrainian sites at a later date.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-11/article-8659/ukraine-signs-mou-with-german-mining-company-hades/",
+    "timestamp": "2026-12-11T20:52:11Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-11/article-8659/ukraine-signs-mou-with-german-mining-company-hades/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-11T20:52:11Z",
+    "id": "energy-069c5c57336c9669"
+  },
+  {
+    "title": "Nuclearelectrica cuts ties with NuScale for Romanian reactor project",
+    "summary": "Romanian nuclear plant operator SN Nuclearelectrica S.A. (SNN) said its small modular reactor project at the site of a former coal-fired plant in Doicești will continue with American technology and American partners. However, it won’t proceed with original partner NuScale after the state-owned utility said NuScale failed to meet “essential conditions agreed upon for the project’s implementation.” The planned construction of a VOYGR-6 power plant at Doicești comprising six 77-MWe NuScale Power Modules (NPMs) generating a total of 462 MWe received conditional approval in early 2026 through an implementation strategy and a final investment decision (FID). On December 9, SNN issued an update saying the partnership with NuScale needed to be reassessed in the wake of “obstacles and difficulties” encountered as the project moved along.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-11/article-8658/nuclearelectrica-cuts-ties-with-nuscale-for-romanian-reactor-project/",
+    "timestamp": "2026-12-11T20:03:45Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-11/article-8658/nuclearelectrica-cuts-ties-with-nuscale-for-romanian-reactor-project/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-11T20:03:45Z",
+    "id": "energy-770157552006b7a4"
+  },
+  {
+    "title": "Entergy Arkansas brings energy-saving resources directly to communities",
+    "summary": "From neighborhood block parties to community resource events, the Entergy Arkansas Entergy Solutions team is connecting with customers across the state to raise awareness of programs that can help them lower their energy usage, improve the comfort of their homes and manage their energy costs. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/entergy-arkansas-brings-energy-saving-resources-directly-to-communities",
+    "timestamp": "2026-12-11T16:56:59Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/entergy-arkansas-brings-energy-saving-resources-directly-to-communities"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-11T16:56:59Z",
+    "id": "energy-01654ab6d9fdc4b7"
+  },
+  {
+    "title": "ISO-NE leaders discuss reliability, affordability, and the region’s energy future",
+    "summary": "A roundup of ISO-NE staff speaking engagements in December 2026. The post ISO-NE leaders discuss reliability, affordability, and the region’s energy future appeared first on ISO Newswire.",
+    "source": "ISO Newswire",
+    "url": "https://isonewswire.com/2026/12/11/iso-ne-leaders-discuss-reliability-affordability-and-the-regions-energy-future/",
+    "timestamp": "2026-12-11T13:14:36Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://isonewswire.com/2026/12/11/iso-ne-leaders-discuss-reliability-affordability-and-the-regions-energy-future/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "ISO New England",
+      "ISO-NE"
+    ],
+    "data_as_of": "2026-12-11T13:14:36Z",
+    "id": "energy-0cdf52efd6cd421b"
+  },
+  {
+    "title": "EDF Board Backs Investment In France’s First Six EPR2 Reactors",
+    "summary": "EDF’s board has unanimously authorised the final investment decision for France’s first six EPR2 reactors, based on an estimated cost of €72.8bn ($78.9bn) in 2020 prices and subject to European Commission approval of state support. An EDF statement said that the decision covers two new reactor units at each of the Penly, Gravelines and Bugey nuclear sites.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/edf-board-backs-investment-in-france-s-first-six-epr2-reactors-12-5-2026",
+    "timestamp": "2026-12-11T10:25:46Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/edf-board-backs-investment-in-france-s-first-six-epr2-reactors-12-5-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-11T10:25:46Z",
+    "id": "energy-e40b0645b7535501"
   },
   {
     "title": "ISO-NE shares results of future energy assessment",
@@ -42,50 +153,6 @@
     ],
     "data_as_of": "2026-12-10T19:04:56Z",
     "id": "energy-fd5e50eb0464e800"
-  },
-  {
-    "title": "NRC receives SLR application for Minnesota’s Prairie Island",
-    "summary": "Xcel Energy subsidiary Northern States Power Company has submitted a subsequent license renewal application to the Nuclear Regulatory Commission for its Prairie Island nuclear power plant’s two reactor units, which would extend their operating licenses by another 20 years.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-10/article-8653/nrc-receives-slr-application-for-minnesotas-prairie-island/",
-    "timestamp": "2026-12-10T18:18:41Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-10/article-8653/nrc-receives-slr-application-for-minnesotas-prairie-island/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-10T18:18:41Z",
-    "id": "energy-903aeecc655d21a3"
-  },
-  {
-    "title": "ANS adds Marshall scholarship, seeks applications",
-    "summary": "This year, the ANS Cares and Scholarship Policy and Coordination committees established a new scholarship named in honor of Lisa Marshall, who recently served as ANS President (2024–2025). The deadline to apply for this scholarship, which broadly aims to support students with significant financial needs, is February 1.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-10/article-8652/ans-adds-marshall-scholarship-seeks-applications/",
-    "timestamp": "2026-12-10T16:32:41Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-10/article-8652/ans-adds-marshall-scholarship-seeks-applications/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-10T16:32:41Z",
-    "id": "energy-4c0e730de194db05"
   },
   {
     "title": "China Announces Milestones For Hualong One Nuclear Plant Projects",
@@ -152,74 +219,5 @@
     ],
     "data_as_of": "2026-12-09T14:06:14Z",
     "id": "energy-2fce845996532a20"
-  },
-  {
-    "title": "Garrett Granger recognized as Lineman of the Game",
-    "summary": "Entergy Louisiana lineworker Garrett Granger was recognized as Lineman of the Game on Sunday, Dec. 6, when the New Orleans Saints host the Green Bay Packers at the Caesars Superdome. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/garrett-granger-to-be-recognized-as-lineman-of-the-game",
-    "timestamp": "2026-12-08T15:58:37Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/garrett-granger-to-be-recognized-as-lineman-of-the-game"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-08T15:58:37Z",
-    "id": "energy-cec4d63aebdba0f6"
-  },
-  {
-    "title": "EIF at 25: Entergy Mississippi powers green pedestrian trail through Jackson",
-    "summary": "Entergy Mississippi provided $250,000 in funding through the Entergy Environmental Initiatives Fund for the Capitol Green Connector phase of the Museum Trail, a multi-use greenway led by the Jackson Heart Foundation. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/eif-at-25-entergy-mississippi-powers-green-pedestrian-trail-through-jackson",
-    "timestamp": "2026-12-08T14:00:43Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/eif-at-25-entergy-mississippi-powers-green-pedestrian-trail-through-jackson"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-08T14:00:43Z",
-    "id": "energy-82b7e4c9c749e45b"
-  },
-  {
-    "title": "Oklo Signs First Major Isotope Supply Contracts With Zeno Power To Fuel Space Nuclear Batteries",
-    "summary": "US advanced nuclear company Oklo has signed agreements to supply Zeno Power with americium-241 (Am-241) to fuel Zeno’s space nuclear batteries, also known as radioisotope power systems (RPSs). The multi-million-dollar project represents Oklo Isotopes’ first set of major commercial isotope offtake agreements. Am-241 is a radioisotope with a half-life of over 400 years, producing steady heat for decades that can be harnessed for space power systems.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries-12-2-2026",
-    "timestamp": "2026-12-08T13:12:25Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/oklo-signs-first-major-isotope-supply-contracts-with-zeno-power-to-fuel-space-nuclear-batteries-12-2-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-08T13:12:25Z",
-    "id": "energy-3f6342f9b90d5406"
   }
 ]
