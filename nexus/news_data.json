@@ -174,50 +174,5 @@
     ],
     "data_as_of": "2026-12-10T10:29:50Z",
     "id": "energy-53e71a7a5374ccd7"
-  },
-  {
-    "title": "Meet the pros: Brandon Lewis",
-    "summary": "Meet Brandon Lewis, fuel supply representative in the system planning and operations organization, based in The Woodlands, Texas. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/meet-the-pros-brandon-lewis",
-    "timestamp": "2026-12-09T23:07:18Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/meet-the-pros-brandon-lewis"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-09T23:07:18Z",
-    "id": "energy-83912cf1fcff86dc"
-  },
-  {
-    "title": "Site Preparation Begins For First Large-Scale Nuclear Station In Russia’s Far East",
-    "summary": "Site preparation has begun for the construction of the Primorskaya nuclear power station – the first large-scale nuclear facility in the country’s Far East, state nuclear corporation Rosatom said. Rosatom said all the necessary permits have been issued to carry out work. Specialists have begun clearing the area, removing trees, building access for vehicles and installing power pylons for the site. Rosatom said the “active phase” of preparatory work is scheduled for 2027. This will include the construction of administrative and production buildings, warehouses, workshops, concrete and mortar facilities.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/site-preparation-begins-for-first-large-scale-nuclear-station-in-russia-s-far-east-12-3-2026",
-    "timestamp": "2026-12-09T14:06:14Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/site-preparation-begins-for-first-large-scale-nuclear-station-in-russia-s-far-east-12-3-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-09T14:06:14Z",
-    "id": "energy-2fce845996532a20"
   }
 ]
