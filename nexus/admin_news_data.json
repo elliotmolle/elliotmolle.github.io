@@ -1,165 +1,201 @@
 [
   {
-    "title": "5 Sci-Fi Sequels That Are 10/10 Masterpieces",
-    "summary": "These classic, time-tested picks never disappoint.",
+    "title": "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect",
+    "summary": "Not all sci-fi trilogies are made equal, as some are impeccable from start to finish.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/",
-    "timestamp": "2026-12-13T01:00:17Z",
+    "url": "https://www.polygon.com/sci-fi-book-perfect-trilogies/",
+    "timestamp": "2026-12-14T01:08:17Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/best-sci-fi-movie-sequels-perfect-masterpieces/"
+      "https://www.polygon.com/sci-fi-book-perfect-trilogies/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-13T01:00:17Z",
-    "id": "energy-a7101b389abe3bbc"
+    "data_as_of": "2026-12-14T01:08:17Z",
+    "id": "energy-1ec4d56cbb7427bb"
   },
   {
-    "title": "Installing PWA just became way easier",
+    "title": "10 X-Men Movie Scenes That Are 10/10 Masterpieces",
+    "summary": "From Quicksilver's incredible rescues to Magneto's brutal revenge, these X-Men movie scenes are superhero cinema at its best.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/best-x-men-franchise-movie-scenes/",
+    "timestamp": "2026-12-14T01:01:17Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/best-x-men-franchise-movie-scenes/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-14T01:01:17Z",
+    "id": "energy-87986b76d498eaf0"
+  },
+  {
+    "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
-    "timestamp": "2026-12-13T00:21:40Z",
+    "url": "https://colo.to/vtv.html",
+    "timestamp": "2026-12-14T00:45:48Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/"
+      "https://colo.to/vtv.html"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-13T00:21:40Z",
-    "id": "energy-f370e49f740336e0"
+    "data_as_of": "2026-12-14T00:45:48Z",
+    "id": "energy-65eba5b2a8b85e5d"
   },
   {
-    "title": "5 Years Later, Oscar Isaac’s Best Dune Line Is Still the Greatest Quote About Power in Sci-Fi History",
-    "summary": "There are numerous quotes about power in sci-fi, but none capture what power means so perfectly as Oscar Isaac in 'Dune.'",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/dune-oscar-isaac-best-sci-fi-quote-about-power/",
-    "timestamp": "2026-12-12T23:00:17Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/dune-oscar-isaac-best-sci-fi-quote-about-power/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-12T23:00:17Z",
-    "id": "energy-d28d210c5f8438af"
-  },
-  {
-    "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
+    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://math.mit.edu/~drew/erh/",
-    "timestamp": "2026-12-12T22:48:46Z",
+    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+    "timestamp": "2026-12-14T00:31:21Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://math.mit.edu/~drew/erh/"
+      "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-12T22:48:46Z",
-    "id": "energy-c1f46c04366b189a"
+    "data_as_of": "2026-12-14T00:31:21Z",
+    "id": "energy-9c140b5f178761eb"
   },
   {
-    "title": "Algebraic Independence of Odd Zeta Values [pdf]",
+    "title": "MIT CADR Lisp Machine Emulator in the Browser",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
-    "timestamp": "2026-12-12T22:26:36Z",
+    "url": "https://stass.github.io/webcadr/",
+    "timestamp": "2026-12-14T00:25:12Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf"
+      "https://stass.github.io/webcadr/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-12T22:26:36Z",
-    "id": "energy-5df6b492df0f8ee4"
+    "data_as_of": "2026-12-14T00:25:12Z",
+    "id": "energy-b101214c0f68bffc"
   },
   {
-    "title": "Doomsday Cast Caps Off Kai Cenat’s Avengers Marathon Despite The Streamer Dozing Off Halfway Through",
-    "summary": "Never let the land of nod get in the way of rubbing shoulders with Kelsey Grammer",
+    "title": "Microsoft Solitaire, Formerly Free Card Game, Has Doubled Annual Subscription Price To $20",
+    "summary": "Once upon a time you got UNO for free",
     "source": "Kotaku",
-    "url": "https://kotaku.com/doomsday-cast-caps-off-kai-cenats-avengers-marathon-despite-the-streamer-dozing-off-halfway-through-2001008171",
-    "timestamp": "2026-12-12T22:18:10Z",
+    "url": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328",
+    "timestamp": "2026-12-13T23:27:56Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/doomsday-cast-caps-off-kai-cenats-avengers-marathon-despite-the-streamer-dozing-off-halfway-through-2001008171"
+      "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-12T22:18:10Z",
-    "id": "energy-d1819c506dbd6177"
+    "data_as_of": "2026-12-13T23:27:56Z",
+    "id": "energy-a5f8f20921650415"
   },
   {
-    "title": "GTA 6’s Boat Chases Do Not Need to Be So Annoying",
-    "summary": "The thrilling boat chases in Rockstar's latest lose just a bit of their shine thanks to some button-mapping shenanigans",
+    "title": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
+    "summary": "Fortnite reveals exclusive sneak peek at Avengers: Doomsday ahead of new in-game crossover event with Marvel.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/gta-6-boat-chases/",
-    "timestamp": "2026-12-12T22:00:17Z",
+    "url": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
+    "timestamp": "2026-12-13T22:07:36Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/gta-6-boat-chases/"
+      "https://www.polygon.com/fortnite-avengers-doomsday-trailer/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-12T22:00:17Z",
-    "id": "energy-6f88382cc11c275c"
+    "data_as_of": "2026-12-13T22:07:36Z",
+    "id": "energy-a25ca291ff33eac3"
   },
   {
-    "title": "Leaked Internal Survey Suggests Xbox Staff Are Losing Confidence With Leadership",
-    "summary": "While confidence in the brand remains strong, employee optimism with the higher ups is sinking and their sense of belonging at the company has tanked",
+    "title": "EVE Online Suffers Major Data Breach, Potentially Exposing Real-World Identities Of Players",
+    "summary": "Developers Fenris Creations say they have fixed the vulnerability, but warn players that their personal information may have been compromised, especially accounts predating 2019",
     "source": "Kotaku",
-    "url": "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168",
-    "timestamp": "2026-12-12T21:09:26Z",
+    "url": "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326",
+    "timestamp": "2026-12-13T21:04:57Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/leaked-internal-survey-suggests-xbox-staff-are-losing-confidence-with-leadership-2001008168"
+      "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-12T21:09:26Z",
-    "id": "energy-c4966c5727c634cb"
+    "data_as_of": "2026-12-13T21:04:57Z",
+    "id": "energy-9813c00895f6ce3e"
   },
   {
-    "title": "Steph Curry Will Produce A ToeJam & Earl Movie For Amazon",
-    "summary": "Música director Rudy Mancuso is attached to helm the space case based on Sega’s funky classic",
+    "title": "YouTuber Determined To Solve ’80s Puzzle Book Denied Permit To Dig Up Montreal Park: ‘I Should Be Digging A Hole Right Now’",
+    "summary": "Oh you better believe we have some 1980s treasure hunt fantasy riddle book drama",
     "source": "Kotaku",
-    "url": "https://kotaku.com/steph-curry-to-produce-movie-based-on-toejam-earl-for-amazon-2001008160",
-    "timestamp": "2026-12-12T18:15:11Z",
+    "url": "https://kotaku.com/youtuber-determined-to-solve-80s-puzzle-book-denied-permit-to-dig-up-montreal-park-i-should-be-digging-a-hole-right-now-2001008322",
+    "timestamp": "2026-12-13T20:16:01Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/steph-curry-to-produce-movie-based-on-toejam-earl-for-amazon-2001008160"
+      "https://kotaku.com/youtuber-determined-to-solve-80s-puzzle-book-denied-permit-to-dig-up-montreal-park-i-should-be-digging-a-hole-right-now-2001008322"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-12T18:15:11Z",
-    "id": "energy-43b963fd95aef655"
+    "data_as_of": "2026-12-13T20:16:01Z",
+    "id": "energy-523fee0ee2457f1d"
+  },
+  {
+    "title": "Relic grows to 22 FREE effects with a new tape machine and leveling amp",
+    "summary": "Tube saturation and echoes are the latest additions to Relic, RiverFlux Audio’s growing collection of free effects. Version 0.5.5 adds the RF-37 tape machine and RF-3A leveling amplifier, bringing the bundle to 22 plugins. We covered the original Relic bundle when it contained twelve effects in October. It keeps growing, and it’s also nominated in [...] View post: Relic grows to 22 FREE effects with a new tape machine and leveling amp",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/",
+    "timestamp": "2026-12-13T10:15:44Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-13T10:15:44Z",
+    "id": "energy-d9876e6419db6c30"
+  },
+  {
+    "title": "Universal Audio launches UA Universe public beta for LUNA",
+    "summary": "Developer Universal Audio has launched the UA Universe public beta for LUNA. Universal Audio has launched the public beta of UA Universe, a new platform for creating, sharing, and discovering custom tools for LUNA. This move officially opens LUNA to community-built tools, which users typically welcome with open arms. The move also brings Universal Audio [...] View post: Universal Audio launches UA Universe public beta for LUNA",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/13/universal-audio-universe-luna/",
+    "timestamp": "2026-12-13T10:09:01Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/13/universal-audio-universe-luna/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-13T10:09:01Z",
+    "id": "energy-972dac4296944dd2"
   },
   {
     "title": "Best Free Plugins of 2026: vote and win IK Multimedia iLoud Micro Monitor 2",
@@ -178,24 +214,6 @@
     "primary_source": false,
     "data_as_of": "2026-12-11T19:00:02Z",
     "id": "energy-f40fe60a454fc65d"
-  },
-  {
-    "title": "LUME is a FREE visualizer for whatever your computer is playing",
-    "summary": "Looking at LUME, I can’t help but remember my teenage years, back when Windows Media Player was still a thing. Imaginando’s new free visualizer brings that idea to whatever music your Mac or PC is playing. I remember listening to nu metal and watching those visualizations on Windows XP, thinking they were the coolest visuals [...] View post: LUME is a FREE visualizer for whatever your computer is playing",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/11/imaginando-lume/",
-    "timestamp": "2026-12-11T18:52:34Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/11/imaginando-lume/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-11T18:52:34Z",
-    "id": "energy-172740c6aacdad5f"
   },
   {
     "title": "Hallador Energy Approves $800M Expansion For 460-MW Gas-Fired Plant In Indiana To Meet AI Demand In MISO Market",
@@ -261,24 +279,6 @@
     "id": "energy-019108c480cda715"
   },
   {
-    "title": "The Crow Hill Company releases Bell Drifts, a FREE Christmas-inspired addition to Vaults",
-    "summary": "The Crow Hill Company has released Bell Drifts, a free Christmas-inspired addition to Vaults. The Vaults series has been around for a while now, and we have a fairly good idea of what to expect from any new release. The instruments may change, but whether it’s Pedal Bass, Harmonic Piano, or Vintage String Synth, we [...] View post: The Crow Hill Company releases Bell Drifts, a FREE Christmas-inspired addition to Vaults",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/",
-    "timestamp": "2026-12-11T13:36:46Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/11/crow-hill-bell-drifts/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-11T13:36:46Z",
-    "id": "energy-48799f6b373f7a24"
-  },
-  {
     "title": "The converging revolutions in energy and information",
     "summary": "A conversation with Daan Walter of Ember.",
     "source": "Volts",
@@ -295,59 +295,5 @@
     "primary_source": false,
     "data_as_of": "2026-12-11T11:04:51Z",
     "id": "energy-8b43c3225cd2216a"
-  },
-  {
-    "title": "Zero-cycles and Brauer group over local fields of finite characteristic",
-    "summary": "arXiv:2612.14945v1 Announce Type: new Abstract: Let $X$ be a smooth projective variety over a local field of positive characteristic. We describe the right kernel and left cokernel of the Brauer--Manin pairing associated with $X$, thereby extending a classical theorem of Saito--Sato to positive characteristic. We apply this to describe the cokernel of the Albanese map on the degree-zero subgroup of the Chow group of zero-cycles on $X$. This extends Kai's analogous result in characteristic zero to positive characteristic. Other applications include extension of some results of Ieronymou from characteristic zero to positive characteristic.",
-    "source": "math updates on arXiv.org",
-    "url": "https://arxiv.org/abs/2612.14945",
-    "timestamp": "2026-12-10T05:00:00Z",
-    "topic": "Mathematics",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://arxiv.org/abs/2612.14945"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "data_as_of": "2026-12-10T05:00:00Z",
-    "id": "energy-15a1b673041dae9b"
-  },
-  {
-    "title": "Worst-Case Mean Wait in GI/GI/1 Queues Given Two Moments",
-    "summary": "arXiv:2612.14595v1 Announce Type: new Abstract: We consider the largest possible mean waiting time in a GI/GI/1 queue given the first two moments of the interarrival and service times. Longstanding conjectures by Daley, Kreinin, and Trengove, subsequently investigated by Chen and Whitt, lead to a two-point construction for the worst case. We show that a three-point service-time distribution exceeds the conjectured bound while retaining the conjectured arrival distribution. Using Spitzer's identity, we prove that retaining some variability among ordinary jobs can be more detrimental than concentrating all service-time variance in rare, exceptionally large jobs.",
-    "source": "math updates on arXiv.org",
-    "url": "https://arxiv.org/abs/2612.14595",
-    "timestamp": "2026-12-10T05:00:00Z",
-    "topic": "Mathematics",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://arxiv.org/abs/2612.14595"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "data_as_of": "2026-12-10T05:00:00Z",
-    "id": "energy-2941d70b03b19fa9"
-  },
-  {
-    "title": "WKB approximation of the fourth order Schr\\\"odinger equation in the oscillatory regime",
-    "summary": "arXiv:2612.15359v1 Announce Type: new Abstract: The fourth-order Schrodinger equation (SE4) has recently been introduced in G.E. Aliffi, G. Nastasi, V. Romano, Z. Angew. Math. Phys., 76:155 (2025), to describe carrier transport in semiconductor devices, such as resonant tunneling diodes (RTDs), under high electric fields, where the parabolic band approximation is no longer valid. As in the standard Schrodinger equation, solutions of the SE4 are highly oscillatory, requiring specific numerical techniques for their efficient resolution. In this paper, we adapt a Wentzel-Kramers-Brillouin (WKB)-based numerical method, originally developed for the standard Schrodinger equation in A. Arnold, N. Ben Abdallah, C. Negulescu, SIAM Journal on Numerical Analysis, 49(4) (2011), to the fourth-order setting. For the initial-value formulation, we prove well-posedness, epsilon-uniform stability, and second-order nodal convergence for fixed epsilon, under the stated assumptions. The efficiency of the proposed approach is then assessed through a comparison with a classical finite-difference method, with particular emphasis on accuracy and computational cost.",
-    "source": "math updates on arXiv.org",
-    "url": "https://arxiv.org/abs/2612.15359",
-    "timestamp": "2026-12-10T05:00:00Z",
-    "topic": "Mathematics",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://arxiv.org/abs/2612.15359"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "data_as_of": "2026-12-10T05:00:00Z",
-    "id": "energy-e72ae3bf9cc36a5e"
   }
 ]

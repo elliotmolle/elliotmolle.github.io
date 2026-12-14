@@ -131,48 +131,5 @@
     ],
     "data_as_of": "2026-12-11T10:25:46Z",
     "id": "energy-e40b0645b7535501"
-  },
-  {
-    "title": "ISO-NE shares results of future energy assessment",
-    "summary": "The Probabilistic Energy Adequacy Tool assesses resources’ ability to produce power to meet demand during extreme weather. The post ISO-NE shares results of future energy assessment appeared first on ISO Newswire.",
-    "source": "ISO Newswire",
-    "url": "https://isonewswire.com/2026/12/10/iso-ne-shares-results-of-future-energy-assessment/",
-    "timestamp": "2026-12-10T19:04:56Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://isonewswire.com/2026/12/10/iso-ne-shares-results-of-future-energy-assessment/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "ISO New England",
-      "ISO-NE"
-    ],
-    "data_as_of": "2026-12-10T19:04:56Z",
-    "id": "energy-fd5e50eb0464e800"
-  },
-  {
-    "title": "China Announces Milestones For Hualong One Nuclear Plant Projects",
-    "summary": "Construction of two domestic Hualong One reactor units in China has advanced with completion of the outer dome at Changjiang-4 and installation of the inner dome and all three steam generators at Zhangzhou-4, according to project updates. At the Changjiang site in the southern province of Hainan, the outer dome was completed on 1 December, marking completion of the unit’s main nuclear island structures, local sources said. The milestone provides a basis for subsequent cold and hot functional testing.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/china-announces-milestones-for-hualong-one-nuclear-plant-projects-12-4-2026",
-    "timestamp": "2026-12-10T10:29:50Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/china-announces-milestones-for-hualong-one-nuclear-plant-projects-12-4-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-10T10:29:50Z",
-    "id": "energy-53e71a7a5374ccd7"
   }
 ]
