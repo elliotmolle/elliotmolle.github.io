@@ -1,299 +1,299 @@
 [
   {
-    "title": "5 Sci-Fi Book Trilogies Where Every Entry Is Perfect",
-    "summary": "Not all sci-fi trilogies are made equal, as some are impeccable from start to finish.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/sci-fi-book-perfect-trilogies/",
-    "timestamp": "2026-12-14T01:08:17Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/sci-fi-book-perfect-trilogies/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-14T01:08:17Z",
-    "id": "energy-1ec4d56cbb7427bb"
-  },
-  {
-    "title": "10 X-Men Movie Scenes That Are 10/10 Masterpieces",
-    "summary": "From Quicksilver's incredible rescues to Magneto's brutal revenge, these X-Men movie scenes are superhero cinema at its best.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/best-x-men-franchise-movie-scenes/",
-    "timestamp": "2026-12-14T01:01:17Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/best-x-men-franchise-movie-scenes/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-14T01:01:17Z",
-    "id": "energy-87986b76d498eaf0"
-  },
-  {
-    "title": "Photographic VR at 30 FPS on a 90 MHz Pentium in 1994",
+    "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://colo.to/vtv.html",
-    "timestamp": "2026-12-14T00:45:48Z",
+    "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+    "timestamp": "2026-12-15T04:34:04Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://colo.to/vtv.html"
+      "https://blog.cloudflare.com/programmable-flow-protection-ga/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-14T00:45:48Z",
-    "id": "energy-65eba5b2a8b85e5d"
+    "data_as_of": "2026-12-15T04:34:04Z",
+    "id": "energy-62fbf46ac260a8e1"
   },
   {
-    "title": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
-    "timestamp": "2026-12-14T00:31:21Z",
+    "url": "https://taggart-tech.com/edge/",
+    "timestamp": "2026-12-15T01:44:10Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://nvd.nist.gov/vuln/detail/cve-2026-146431"
+      "https://taggart-tech.com/edge/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-14T00:31:21Z",
-    "id": "energy-9c140b5f178761eb"
+    "data_as_of": "2026-12-15T01:44:10Z",
+    "id": "energy-c21689b72aeda60b"
   },
   {
-    "title": "MIT CADR Lisp Machine Emulator in the Browser",
+    "title": "Haiku Activity and Contract Report, November 2026",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://stass.github.io/webcadr/",
-    "timestamp": "2026-12-14T00:25:12Z",
+    "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+    "timestamp": "2026-12-15T01:41:33Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://stass.github.io/webcadr/"
+      "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-14T00:25:12Z",
-    "id": "energy-b101214c0f68bffc"
+    "data_as_of": "2026-12-15T01:41:33Z",
+    "id": "energy-56ac11e43bd26d81"
   },
   {
-    "title": "Microsoft Solitaire, Formerly Free Card Game, Has Doubled Annual Subscription Price To $20",
-    "summary": "Once upon a time you got UNO for free",
+    "title": "These New Bass Pro Shop-Branded Cashmere Onesies From Brad Pitt Cost $5,000",
+    "summary": "If you don't have that kind of money, maybe you can afford a $500 baseball cap",
     "source": "Kotaku",
-    "url": "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328",
-    "timestamp": "2026-12-13T23:27:56Z",
+    "url": "https://kotaku.com/these-new-bass-pro-shop-branded-cashmere-onesies-from-brad-pitt-cost-5000-2001008697",
+    "timestamp": "2026-12-15T00:00:36Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/microsoft-solitaire-formerly-free-card-game-has-doubled-annual-subscription-price-to-20-2001008328"
+      "https://kotaku.com/these-new-bass-pro-shop-branded-cashmere-onesies-from-brad-pitt-cost-5000-2001008697"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-13T23:27:56Z",
-    "id": "energy-a5f8f20921650415"
+    "data_as_of": "2026-12-15T00:00:36Z",
+    "id": "energy-190f0ddcd858b0d2"
   },
   {
-    "title": "Fortnite Officially Teams Up With Avengers: Doomsday for Exclusive Trailer",
-    "summary": "Fortnite reveals exclusive sneak peek at Avengers: Doomsday ahead of new in-game crossover event with Marvel.",
+    "title": "Watch Over 50,000 Video Game Layoffs In Less Than Three Minutes",
+    "summary": "The game industry's economic reckoning has been brutal",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/watch-over-50000-video-game-layoffs-in-less-than-three-minutes-2001008684",
+    "timestamp": "2026-12-15T00:00:23Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/watch-over-50000-video-game-layoffs-in-less-than-three-minutes-2001008684"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-15T00:00:23Z",
+    "id": "energy-134aba3a55328084"
+  },
+  {
+    "title": "The Internet Has Fallen In Love With A Bucket Because We Just Want Practical Shit That Works, Man",
+    "summary": "The MultiPail is going on everyone's Christmas list",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/the-internet-has-fallen-in-love-with-a-bucket-because-we-just-want-practical-shit-that-works-man-2001008662",
+    "timestamp": "2026-12-14T23:30:53Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/the-internet-has-fallen-in-love-with-a-bucket-because-we-just-want-practical-shit-that-works-man-2001008662"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-14T23:30:53Z",
+    "id": "energy-4a7b3356cecd47f9"
+  },
+  {
+    "title": "Alan Ritchson's New Heist Movie Officially Sends Reacher Star to Back No. 1 on Streaming",
+    "summary": "Alan Ritchson’s Christmas movie The Man with the Bag, with Arnold Schwarzenegger as Santa, is topping Prime Video charts.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/fortnite-avengers-doomsday-trailer/",
-    "timestamp": "2026-12-13T22:07:36Z",
+    "url": "https://www.polygon.com/alan-ritchson-christmas-movie-man-with-the-bag-streaming-prime-video/",
+    "timestamp": "2026-12-14T22:45:08Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/fortnite-avengers-doomsday-trailer/"
+      "https://www.polygon.com/alan-ritchson-christmas-movie-man-with-the-bag-streaming-prime-video/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-13T22:07:36Z",
-    "id": "energy-a25ca291ff33eac3"
+    "data_as_of": "2026-12-14T22:45:08Z",
+    "id": "energy-1208db779334e023"
   },
   {
-    "title": "EVE Online Suffers Major Data Breach, Potentially Exposing Real-World Identities Of Players",
-    "summary": "Developers Fenris Creations say they have fixed the vulnerability, but warn players that their personal information may have been compromised, especially accounts predating 2019",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326",
-    "timestamp": "2026-12-13T21:04:57Z",
+    "title": "It’s Officially the End of an Era for Modern Star Trek",
+    "summary": "Alex Kurtzman is the architect of modern Star Trek. He's leaving CBS Studios at the end of the year to pursue new opportunities.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/star-trek-alex-kurtzman-leaving-cbs-2027/",
+    "timestamp": "2026-12-14T22:37:51Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/eve-online-suffers-major-data-breach-potentially-exposing-real-world-identities-of-players-2001008326"
+      "https://www.polygon.com/star-trek-alex-kurtzman-leaving-cbs-2027/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-13T21:04:57Z",
-    "id": "energy-9813c00895f6ce3e"
+    "data_as_of": "2026-12-14T22:37:51Z",
+    "id": "energy-d7e900a97a3e93ff"
   },
   {
-    "title": "YouTuber Determined To Solve ’80s Puzzle Book Denied Permit To Dig Up Montreal Park: ‘I Should Be Digging A Hole Right Now’",
-    "summary": "Oh you better believe we have some 1980s treasure hunt fantasy riddle book drama",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/youtuber-determined-to-solve-80s-puzzle-book-denied-permit-to-dig-up-montreal-park-i-should-be-digging-a-hole-right-now-2001008322",
-    "timestamp": "2026-12-13T20:16:01Z",
+    "title": "KOTOR Remake’s Cast Knows the Stakes Are High: ‘The Pressure Is Huge’",
+    "summary": "The cast of Star Wars: Knights of the Old Republic Remake explains what the emotionally charged project means to them.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/",
+    "timestamp": "2026-12-14T22:36:33Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/youtuber-determined-to-solve-80s-puzzle-book-denied-permit-to-dig-up-montreal-park-i-should-be-digging-a-hole-right-now-2001008322"
+      "https://www.polygon.com/kotor-remake-ben-starr-jennifer-hale-alix-wilton-regan-interview/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-13T20:16:01Z",
-    "id": "energy-523fee0ee2457f1d"
+    "data_as_of": "2026-12-14T22:36:33Z",
+    "id": "energy-57b62fd35d10c4ee"
   },
   {
-    "title": "Relic grows to 22 FREE effects with a new tape machine and leveling amp",
-    "summary": "Tube saturation and echoes are the latest additions to Relic, RiverFlux Audio’s growing collection of free effects. Version 0.5.5 adds the RF-37 tape machine and RF-3A leveling amplifier, bringing the bundle to 22 plugins. We covered the original Relic bundle when it contained twelve effects in October. It keeps growing, and it’s also nominated in [...] View post: Relic grows to 22 FREE effects with a new tape machine and leveling amp",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/",
-    "timestamp": "2026-12-13T10:15:44Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/13/relic-tape-machine/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-13T10:15:44Z",
-    "id": "energy-d9876e6419db6c30"
-  },
-  {
-    "title": "Universal Audio launches UA Universe public beta for LUNA",
-    "summary": "Developer Universal Audio has launched the UA Universe public beta for LUNA. Universal Audio has launched the public beta of UA Universe, a new platform for creating, sharing, and discovering custom tools for LUNA. This move officially opens LUNA to community-built tools, which users typically welcome with open arms. The move also brings Universal Audio [...] View post: Universal Audio launches UA Universe public beta for LUNA",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/13/universal-audio-universe-luna/",
-    "timestamp": "2026-12-13T10:09:01Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/13/universal-audio-universe-luna/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-13T10:09:01Z",
-    "id": "energy-972dac4296944dd2"
-  },
-  {
-    "title": "Best Free Plugins of 2026: vote and win IK Multimedia iLoud Micro Monitor 2",
-    "summary": "With December here, it’s time to look back at the best free plugins of 2026. I’ve gathered my picks below, and it’s time for you to decide which ones were your favorites. 2026 has been the busiest year for free plugins that I can remember. It’s no secret that a big part of that is [...] View post: Best Free Plugins of 2026: vote and win IK Multimedia iLoud Micro Monitor 2",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/",
-    "timestamp": "2026-12-11T19:00:02Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/11/best-free-plugins-of-2026/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-11T19:00:02Z",
-    "id": "energy-f40fe60a454fc65d"
-  },
-  {
-    "title": "Hallador Energy Approves $800M Expansion For 460-MW Gas-Fired Plant In Indiana To Meet AI Demand In MISO Market",
-    "summary": "By Eric Moody Independent power producer Hallador Energy is moving forward with plans for its 460-MW gas generation plant in Indiana, after board members approved a final $800 million investment to build the project. The Turtle Creek Gas Generation Plant in Sullivan County will expand Hallador’s existing generating capacity by over 40%, making Hallador a […]",
+    "title": "Stakeholders Worry MISO Restudy Cap Will Hike Cost Allocation On Network Upgrades",
+    "summary": "By Amanda Durish Cook Some MISO stakeholders remain skeptical that the RTO will be able to reduce late-stage restudies in its generation interconnection queue without setting off feuds over reworked cost allocation assignments. Why This Matters MISO has FERC permission to limit late-stage interconnection queue restudies to a single restudy and reallocate network upgrade costs […]",
     "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/hallador-energy-approves-800m-expansion-for-460-mw-gas-fired-plant-in-indiana-to-meet-ai-demand-in-miso-market/",
-    "timestamp": "2026-12-11T15:49:30Z",
+    "url": "https://misoxenwatch.com/2026/12/stakeholders-worry-miso-restudy-cap-will-hike-cost-allocation-on-network-upgrades/",
+    "timestamp": "2026-12-14T15:56:43Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://misoxenwatch.com/2026/12/hallador-energy-approves-800m-expansion-for-460-mw-gas-fired-plant-in-indiana-to-meet-ai-demand-in-miso-market/"
+      "https://misoxenwatch.com/2026/12/stakeholders-worry-miso-restudy-cap-will-hike-cost-allocation-on-network-upgrades/"
     ],
     "source_tier": "primary",
     "primary_source": true,
     "entities": [
       "MISO"
     ],
-    "data_as_of": "2026-12-11T15:49:30Z",
-    "id": "energy-8b32de9219126f51"
+    "data_as_of": "2026-12-14T15:56:43Z",
+    "id": "energy-43fd1bacaf57d6ac"
   },
   {
-    "title": "Here’s One Place Where Data Centers Are Lowering Residents’ Electric Bills",
-    "summary": "By Jennifer Hiller and Collin Eaton Residents in parts of Indiana are about to get a break on their electric bills from an unlikely source: data-center developers. Google, Microsoft and Amazon, all of which have data centers either operating or in the works in northeastern and north central Indiana, are paying up for electricity and […]",
+    "title": "Hallador Energy Will Build New Gas-Fired Plant Next To Existing Coal-Fired Station In Indiana",
+    "summary": "By Darrell Proctor Hallador Energy said it has reached a final investment decision (FID) for construction of a 460-MW gas-fired power plant that will be built adjacent to the company’s existing 1-GW coal-fired facility in Indiana. Hallador, a vertically integrated independent power producer headquartered in Terre Haute, Indiana, on December 8 said the Turtle Creek […]",
     "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/heres-one-place-where-data-centers-are-lowering-residents-electric-bills/",
-    "timestamp": "2026-12-11T15:48:44Z",
+    "url": "https://misoxenwatch.com/2026/12/hallador-energy-will-build-new-gas-fired-plant-next-to-existing-coal-fired-station-in-indiana/",
+    "timestamp": "2026-12-14T15:55:58Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://misoxenwatch.com/2026/12/heres-one-place-where-data-centers-are-lowering-residents-electric-bills/"
+      "https://misoxenwatch.com/2026/12/hallador-energy-will-build-new-gas-fired-plant-next-to-existing-coal-fired-station-in-indiana/"
     ],
     "source_tier": "primary",
     "primary_source": true,
     "entities": [
       "MISO"
     ],
-    "data_as_of": "2026-12-11T15:48:44Z",
-    "id": "energy-eccb2e094c56bfd0"
+    "data_as_of": "2026-12-14T15:55:58Z",
+    "id": "energy-52f59e0a62f0638a"
   },
   {
-    "title": "Environmentalists Deploy New Permitting Law To Challenge Meta Project",
-    "summary": "By Coco Liu and Leslie Kaufman In one of the first challenges under the new US permitting law, the Sierra Club asked Louisiana regulators to start over on their review of a local utility’s plan to supply power to a massive data center being built by Meta Platforms Inc. The move by the environmental group […]",
+    "title": "US POWER TRACKER: MISO Power Forwards Well Below Year-Ago Spot Prices On Weather",
+    "summary": "By Jared Anderson • Gas-fired generation rises to 39.8% of mix • Nov. power demand averages 78,782 MW Midcontinent Independent System Operator forward power prices recently traded as much as 34% below year-ago spot prices when severe winter weather increased power demand along with natural gas and power prices. MISO prompt-month on-peak Louisiana Hub forward […]",
     "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/environmentalists-deploy-new-permitting-law-to-challenge-meta-project/",
-    "timestamp": "2026-12-11T15:48:08Z",
+    "url": "https://misoxenwatch.com/2026/12/us-power-tracker-miso-power-forwards-well-below-year-ago-spot-prices-on-weather/",
+    "timestamp": "2026-12-14T15:54:59Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://misoxenwatch.com/2026/12/environmentalists-deploy-new-permitting-law-to-challenge-meta-project/"
+      "https://misoxenwatch.com/2026/12/us-power-tracker-miso-power-forwards-well-below-year-ago-spot-prices-on-weather/"
     ],
     "source_tier": "primary",
     "primary_source": true,
     "entities": [
       "MISO"
     ],
-    "data_as_of": "2026-12-11T15:48:08Z",
-    "id": "energy-019108c480cda715"
+    "data_as_of": "2026-12-14T15:54:59Z",
+    "id": "energy-915bd268efbfa1c2"
   },
   {
-    "title": "The converging revolutions in energy and information",
-    "summary": "A conversation with Daan Walter of Ember.",
+    "title": "Blend two guitar cabinets for FREE with fedDSP’s loadNgo",
+    "summary": "loadNgo is fedDSP’s new free cabinet IR processor, with two slots for blending cabinet sounds. We’ve covered the developer’s SHI saturation pedal earlier this year. loadNgo covers more ground, though. It can be useful after an amp or preamp in your guitar chain, to give you more control over the cabinet setup. loadNgo comes with [...] View post: Blend two guitar cabinets for FREE with fedDSP’s loadNgo",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/",
+    "timestamp": "2026-12-14T14:37:14Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/14/feddsp-loadngo/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-14T14:37:14Z",
+    "id": "energy-7a33cafb66625a87"
+  },
+  {
+    "title": "VORLAN brings FM, wavetables, and granular sampling together in a FREE synth",
+    "summary": "AdHd Audio Tools’ new hybrid synthesizer VORLAN is available as a free download, with optional donations. It combines classic oscillator waveforms with wavetable, granular, and six-operator FM synthesis. To get it free, enter 0 in the Name your price field on the product page and continue to checkout. You’ll need to provide an email address [...] View post: VORLAN brings FM, wavetables, and granular sampling together in a FREE synth",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/",
+    "timestamp": "2026-12-14T14:19:50Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/14/vorlan-adhd/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-14T14:19:50Z",
+    "id": "energy-c1da21bed365c6b8"
+  },
+  {
+    "title": "Bogren Digital adds a FREE edition of Eloy Drums with two playable kits",
+    "summary": "Two acoustic drum kits and more than 25 grooves are included in Eloy Drums Free, the new free edition of Bogren Digital’s signature drum plugin. You get selections from both CasaGrande and CasaGroove, and the current plugin runs without Kontakt. The drums were played by Eloy Casagrande, current Slipknot drummer (previously Sepultura), and recorded by [...] View post: Bogren Digital adds a FREE edition of Eloy Drums with two playable kits",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/",
+    "timestamp": "2026-12-14T13:53:27Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/14/bogren-digital-eloy-drums-free/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-14T13:53:27Z",
+    "id": "energy-139956f3766479be"
+  },
+  {
+    "title": "Best of November 2026",
+    "summary": "Highlights from the seven conversations released last month.",
     "source": "Volts",
-    "url": "https://www.volts.wtf/p/the-converging-revolutions-in-energy",
-    "timestamp": "2026-12-11T11:04:51Z",
+    "url": "https://www.volts.wtf/p/best-of-november-2026",
+    "timestamp": "2026-12-14T11:03:29Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.volts.wtf/p/the-converging-revolutions-in-energy"
+      "https://www.volts.wtf/p/best-of-november-2026"
     ],
     "source_tier": "opinion",
     "primary_source": false,
-    "data_as_of": "2026-12-11T11:04:51Z",
-    "id": "energy-8b43c3225cd2216a"
+    "data_as_of": "2026-12-14T11:03:29Z",
+    "id": "energy-5d173c99344eac53"
   }
 ]

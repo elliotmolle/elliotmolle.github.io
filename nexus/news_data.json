@@ -1,16 +1,16 @@
 [
   {
-    "title": "What the mines left behind: Understanding the past to protect the future",
-    "summary": "You’re standing in the desert somewhere in southwest Colorado. All around you are canyons of red rock, dotted with silver-green sagebrush. The sky is unfathomably blue. The distinct quavering caw of a pinyon jay echoes in the background. Ahead of you is an old uranium mine, abandoned decades ago, and you’re there to conduct a verification and validation (V&V) process as part of the Department of Energy Office of Legacy Management’s Defense-Related Uranium Mines (DRUM) program.",
+    "title": "Kazakhstan, U.S. to explore new nuclear cooperation",
+    "summary": "At the beginning of December, the U.S. Embassy and Consulate in Kazakhstan announced that the United States had delivered a new feasibility assessment to the country outlining how American small modular reactor technology could boost Kazakhstan’s energy security. This small step forward in civil nuclear cooperation between the two countries comes at a moment of heightened attention on geopolitics and energy security. Today, the G20 is kicking off in Miami, Florida, and Kazakhstan is on the short list of 16 invitee countries who are participating in the forum despite not being official state participants.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-11/article-8605/what-the-mines-left-behind-understanding-the-past-to-protect-the-future/",
-    "timestamp": "2026-12-11T22:54:13Z",
+    "url": "https://www.ans.org/news/2026-12-14/article-8662/kazakhstan-us-to-explore-new-nuclear-cooperation/",
+    "timestamp": "2026-12-14T21:45:28Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-11/article-8605/what-the-mines-left-behind-understanding-the-past-to-protect-the-future/"
+      "https://www.ans.org/news/2026-12-14/article-8662/kazakhstan-us-to-explore-new-nuclear-cooperation/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,21 +18,21 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-11T22:54:13Z",
-    "id": "energy-f041eadfff722baa"
+    "data_as_of": "2026-12-14T21:45:28Z",
+    "id": "energy-836635134f6ebcca"
   },
   {
-    "title": "Ukraine signs MOU with German mining company Hades",
-    "summary": "Ukraine’s state-owned Eastern Mining and Processing Plant (SkhidGZK) has entered into a memorandum of understanding with Hades Resources to develop and extract uranium from Ukraine’s reserves. Although Hades has been developing proprietary laser drilling technology—called ISL Cerberus—for extracting critical minerals, the company intends to use in situ recovery (ISR) initially to mine uranium from sandstone deposits in Ukraine and then to implement the Cerberus drilling technology at Ukrainian sites at a later date.",
+    "title": "EDF approves final investment decision for six new reactors",
+    "summary": "The news out of France this December regarding its current and future fleet of reactors continues as the board of government-owned energy utility Électricité de France has approved a final investment decision for phase 1 of its nuclear energy expansion. This first phase calls for six EPR2s, with a pair of reactors at each of three sites. The FID approval is based on estimates that these six reactors will cost €72.8 billion in 2020 euros (roughly $82.3 billion in 2020 USD). With inflation, this amount would translate to more than €90 billion (nearly $107 billion) today.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-11/article-8659/ukraine-signs-mou-with-german-mining-company-hades/",
-    "timestamp": "2026-12-11T20:52:11Z",
+    "url": "https://www.ans.org/news/2026-12-14/article-8661/edf-approves-final-investment-decision-for-six-new-reactors/",
+    "timestamp": "2026-12-14T19:34:15Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-11/article-8659/ukraine-signs-mou-with-german-mining-company-hades/"
+      "https://www.ans.org/news/2026-12-14/article-8661/edf-approves-final-investment-decision-for-six-new-reactors/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -40,21 +40,21 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-11T20:52:11Z",
-    "id": "energy-069c5c57336c9669"
+    "data_as_of": "2026-12-14T19:34:15Z",
+    "id": "energy-45dc22b8311919ea"
   },
   {
-    "title": "Nuclearelectrica cuts ties with NuScale for Romanian reactor project",
-    "summary": "Romanian nuclear plant operator SN Nuclearelectrica S.A. (SNN) said its small modular reactor project at the site of a former coal-fired plant in Doicești will continue with American technology and American partners. However, it won’t proceed with original partner NuScale after the state-owned utility said NuScale failed to meet “essential conditions agreed upon for the project’s implementation.” The planned construction of a VOYGR-6 power plant at Doicești comprising six 77-MWe NuScale Power Modules (NPMs) generating a total of 462 MWe received conditional approval in early 2026 through an implementation strategy and a final investment decision (FID). On December 9, SNN issued an update saying the partnership with NuScale needed to be reassessed in the wake of “obstacles and difficulties” encountered as the project moved along.",
+    "title": "SR-1 Freedom locks in key design decisions",
+    "summary": "NASA has completed a major review for Space Reactor-1 (SR-1) Freedom and has selected Johns Hopkins Applied Physics Laboratory (APL) to develop the mission’s heat rejection system.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-11/article-8658/nuclearelectrica-cuts-ties-with-nuscale-for-romanian-reactor-project/",
-    "timestamp": "2026-12-11T20:03:45Z",
+    "url": "https://www.ans.org/news/2026-12-14/article-8660/sr1-freedom-locks-in-key-design-decisions/",
+    "timestamp": "2026-12-14T17:00:00Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-11/article-8658/nuclearelectrica-cuts-ties-with-nuscale-for-romanian-reactor-project/"
+      "https://www.ans.org/news/2026-12-14/article-8660/sr1-freedom-locks-in-key-design-decisions/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -62,21 +62,21 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-11T20:03:45Z",
-    "id": "energy-770157552006b7a4"
+    "data_as_of": "2026-12-14T17:00:00Z",
+    "id": "energy-716554ad5de3884f"
   },
   {
-    "title": "Entergy Arkansas brings energy-saving resources directly to communities",
-    "summary": "From neighborhood block parties to community resource events, the Entergy Arkansas Entergy Solutions team is connecting with customers across the state to raise awareness of programs that can help them lower their energy usage, improve the comfort of their homes and manage their energy costs. Source",
+    "title": "Meta’s $1M investment the first of $120M commitment to The Power to Care, supporting Entergy Louisiana customers in need",
+    "summary": "Meta has made its first $1 million contribution to Entergy Louisiana’s The Power to Care program, part of a $75 million commitment that, combined with additional funds from Entergy’s shareholders, will bring total support to $120 million. The funding will provide critical assistance to seniors and people with disabilities experiencing financial hardship across the state. Source",
     "source": "Entergy",
-    "url": "https://www.entergy.com/blog/entergy-arkansas-brings-energy-saving-resources-directly-to-communities",
-    "timestamp": "2026-12-11T16:56:59Z",
+    "url": "https://www.entergy.com/news/metas-1m-investment-the-first-of-120m-commitment-to-the-power-to-care-supporting-entergy-louisiana-customers-in-need",
+    "timestamp": "2026-12-14T16:02:38Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/blog/entergy-arkansas-brings-energy-saving-resources-directly-to-communities"
+      "https://www.entergy.com/news/metas-1m-investment-the-first-of-120m-commitment-to-the-power-to-care-supporting-entergy-louisiana-customers-in-need"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -86,21 +86,45 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-11T16:56:59Z",
-    "id": "energy-01654ab6d9fdc4b7"
+    "data_as_of": "2026-12-14T16:02:38Z",
+    "id": "energy-963496b70ac63e0e"
   },
   {
-    "title": "ISO-NE leaders discuss reliability, affordability, and the region’s energy future",
-    "summary": "A roundup of ISO-NE staff speaking engagements in December 2026. The post ISO-NE leaders discuss reliability, affordability, and the region’s energy future appeared first on ISO Newswire.",
-    "source": "ISO Newswire",
-    "url": "https://isonewswire.com/2026/12/11/iso-ne-leaders-discuss-reliability-affordability-and-the-regions-energy-future/",
-    "timestamp": "2026-12-11T13:14:36Z",
+    "title": "Entergy Arkansas sparks career exploration among the next generation",
+    "summary": "For more than 2,000 high school freshmen across central Arkansas, a day of career exploration offered a glimpse into what their futures could hold. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/entergy-arkansas-sparks-career-exploration-among-the-next-generation",
+    "timestamp": "2026-12-14T14:50:20Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://isonewswire.com/2026/12/11/iso-ne-leaders-discuss-reliability-affordability-and-the-regions-energy-future/"
+      "https://www.entergy.com/blog/entergy-arkansas-sparks-career-exploration-among-the-next-generation"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-14T14:50:20Z",
+    "id": "energy-1a3c9d7630ce4bb8"
+  },
+  {
+    "title": "Winter settlements forum materials available",
+    "summary": "The webinar provided information on FERC Opinion No. 594 and Show Cause Order EL26-45. The post Winter settlements forum materials available appeared first on ISO Newswire.",
+    "source": "ISO Newswire",
+    "url": "https://isonewswire.com/2026/12/14/winter-settlements-forum-materials-available/",
+    "timestamp": "2026-12-14T14:00:00Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://isonewswire.com/2026/12/14/winter-settlements-forum-materials-available/"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -108,28 +132,28 @@
       "ISO New England",
       "ISO-NE"
     ],
-    "data_as_of": "2026-12-11T13:14:36Z",
-    "id": "energy-0cdf52efd6cd421b"
+    "data_as_of": "2026-12-14T14:00:00Z",
+    "id": "energy-cbc0cd72d3118ae8"
   },
   {
-    "title": "EDF Board Backs Investment In France’s First Six EPR2 Reactors",
-    "summary": "EDF’s board has unanimously authorised the final investment decision for France’s first six EPR2 reactors, based on an estimated cost of €72.8bn ($78.9bn) in 2020 prices and subject to European Commission approval of state support. An EDF statement said that the decision covers two new reactor units at each of the Penly, Gravelines and Bugey nuclear sites.",
+    "title": "US To Hold Up Saudi Nuclear Deal Over Trump’s Demand For Ties With Israel, Reports Say",
+    "summary": "A US civil nuclear cooperation agreement with Saudi Arabia could face a delay after media reports that Washington could withhold its final consent until Riyadh establishes diplomatic relations with Israel. The 30-year agreement had been expected to take effect today after the US Senate rejected a move to block it last week.",
     "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/edf-board-backs-investment-in-france-s-first-six-epr2-reactors-12-5-2026",
-    "timestamp": "2026-12-11T10:25:46Z",
+    "url": "https://www.nucnet.org/news/us-to-hold-up-saudi-nuclear-deal-over-trump-s-demand-for-ties-with-israel-reports-say-12-1-2026",
+    "timestamp": "2026-12-14T12:08:58Z",
     "topic": "Energy",
     "category": "Nuclear Technology",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.nucnet.org/news/edf-board-backs-investment-in-france-s-first-six-epr2-reactors-12-5-2026"
+      "https://www.nucnet.org/news/us-to-hold-up-saudi-nuclear-deal-over-trump-s-demand-for-ties-with-israel-reports-say-12-1-2026"
     ],
     "source_tier": "trade",
     "primary_source": false,
     "entities": [
       "NucNet"
     ],
-    "data_as_of": "2026-12-11T10:25:46Z",
-    "id": "energy-e40b0645b7535501"
+    "data_as_of": "2026-12-14T12:08:58Z",
+    "id": "energy-6580ce7430a95e12"
   }
 ]
