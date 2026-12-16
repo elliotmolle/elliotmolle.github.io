@@ -1,16 +1,38 @@
 [
   {
-    "title": "Power Up Homes program expands its impact in Hollygrove-Dixon neighborhood",
-    "summary": "Entergy New Orleans and Rebuilding Together New Orleans (RTNO) recently launched a new home improvement project through Power Up Homes in the Hollygrove-Dixon neighborhood in District A. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/power-up-homes-program-expands-its-impact-in-hollygrove-dixon-neighborhood",
-    "timestamp": "2026-12-15T23:18:55Z",
+    "title": "NRC publishes report on tritium release at Shine facility",
+    "summary": "The Nuclear Regulatory Commission has published an event notification report detailing an emergency incident involving an unplanned release of tritium gas at Shine Technologies’ headquarters in Janesville, Wis. According to the report, which was included in the NRC’s event reports for December 14–15, the incident occurred at 11:45 a.m. (CST) on December 7, and the Wisconsin Department of Health Services (DHS) notified the NRC just over three hours later.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-16/article-8669/nrc-publishes-report-on-tritium-release-at-shine-facility/",
+    "timestamp": "2026-12-16T19:15:13Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/blog/power-up-homes-program-expands-its-impact-in-hollygrove-dixon-neighborhood"
+      "https://www.ans.org/news/2026-12-16/article-8669/nrc-publishes-report-on-tritium-release-at-shine-facility/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-16T19:15:13Z",
+    "id": "energy-00829dd478b50a12"
+  },
+  {
+    "title": "Entergy Mississippi encourages winter preparedness across service area",
+    "summary": "Entergy Mississippi is prepared for the winter season ahead and encourages customers to prepare as well. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/news/entergy-mississippi-encourages-winter-preparedness-across-service-area",
+    "timestamp": "2026-12-16T18:01:26Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/news/entergy-mississippi-encourages-winter-preparedness-across-service-area"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -20,43 +42,21 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-15T23:18:55Z",
-    "id": "energy-db23cccdd09ed6e9"
+    "data_as_of": "2026-12-16T18:01:26Z",
+    "id": "energy-bdbcb7b408a9639f"
   },
   {
-    "title": "NRC revisits North Anna ESP; issues final EA/FONSI for Duane Arnold",
-    "summary": "The Nuclear Regulatory Commission will prepare an environmental impact statement (EIS) to determine if there are any potential environmental impacts in renewing Dominion Energy Virginia’s early site permit (ESP) for its North Anna site for another 20 years. The NRC has initiated a 45-day public scoping period for people to weigh in with any concerns over the scope of the EIS, reasonable alternatives, and environmental resources that potentially may be affected by a renewal, the December 14 Federal Register notice said. The public may submit requests now through January 28, 2027.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-15/article-8666/nrc-revisits-north-anna-esp-issues-final-eafonsi-for-duane-arnold/",
-    "timestamp": "2026-12-15T21:58:17Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-15/article-8666/nrc-revisits-north-anna-esp-issues-final-eafonsi-for-duane-arnold/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-15T21:58:17Z",
-    "id": "energy-c95a2594c97f5e4e"
-  },
-  {
-    "title": "Speaking outlet: Holiday decorations",
-    "summary": "Your household outlets will be grateful when you switch to energy-saving measures this holiday season. Source",
+    "title": "The first $5 off: Data center growth is working for Mississippi families",
+    "summary": "In May 2025, we projected that data centers would drive residential electricity rates in Entergy Mississippi's service territory 16% lower in 2030 than they would have been without data center growth. Source",
     "source": "Entergy",
-    "url": "https://www.entergy.com/blog/speaking-outlet-holiday-decorations",
-    "timestamp": "2026-12-15T20:28:46Z",
+    "url": "https://www.entergy.com/blog/the-first-5-off-data-center-growth-is-working-for-mississippi-families",
+    "timestamp": "2026-12-16T17:29:20Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/blog/speaking-outlet-holiday-decorations"
+      "https://www.entergy.com/blog/the-first-5-off-data-center-growth-is-working-for-mississippi-families"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -66,21 +66,21 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-15T20:28:46Z",
-    "id": "energy-6b838004f9f1385e"
+    "data_as_of": "2026-12-16T17:29:20Z",
+    "id": "energy-5d59e4ae756bc7cc"
   },
   {
-    "title": "Holiday lighting safety tips",
-    "summary": "Holiday lights can add to your seasonal celebrations, but they can also increase your risk of a house fire. Source",
+    "title": "Entergy Arkansas rings in the season of giving",
+    "summary": "From ringing bells to fulfilling Christmas wish lists, Entergy Arkansas is helping make the holidays a little brighter for families across the state through its partnership with The Salvation Army. Source",
     "source": "Entergy",
-    "url": "https://www.entergy.com/blog/holiday-lighting-safety-tips",
-    "timestamp": "2026-12-15T19:51:37Z",
+    "url": "https://www.entergy.com/blog/entergy-arkansas-rings-in-the-season-of-giving",
+    "timestamp": "2026-12-16T16:23:54Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/blog/holiday-lighting-safety-tips"
+      "https://www.entergy.com/blog/entergy-arkansas-rings-in-the-season-of-giving"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -90,21 +90,21 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-15T19:51:37Z",
-    "id": "energy-81a7a3e96bb6d9c2"
+    "data_as_of": "2026-12-16T16:23:54Z",
+    "id": "energy-041b5b14247e23de"
   },
   {
-    "title": "UIUC researchers develop AI model for real-time reactor core monitoring",
-    "summary": "In a paper recently published in Nature Communications, a team of researchers led by Syed Bahauddin Alam of the Grainger College of Engineering at the University of Illinois–Urbana-Champaign describe a new artificial intelligence–based method of performing virtual real-time monitoring of the cores of nuclear reactors and other “inaccessible locations and unmeasurable parameters.” The method developed by Alam’s team “combines available measurements with known operating conditions to map what is happening beyond the reach of physical sensors,” UIUC said. The project was supported by the Nuclear Regulatory Commission.",
+    "title": "ANS teams up with UW-Madison to develop CNP prep course",
+    "summary": "The American Nuclear Society recently took a significant step forward in its ongoing work in the world of nuclear certification, signing an agreement with the University of Wisconsin–Madison to facilitate the offering of a new in-person course aimed at preparing individuals to take the Certified Nuclear Professional exam.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-15/article-8665/uiuc-researchers-develop-ai-model-for-realtime-reactor-core-monitoring/",
-    "timestamp": "2026-12-15T19:00:44Z",
+    "url": "https://www.ans.org/news/2026-12-16/article-8668/ans-teams-up-with-uwmadison-to-develop-cnp-prep-course/",
+    "timestamp": "2026-12-16T15:36:53Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-15/article-8665/uiuc-researchers-develop-ai-model-for-realtime-reactor-core-monitoring/"
+      "https://www.ans.org/news/2026-12-16/article-8668/ans-teams-up-with-uwmadison-to-develop-cnp-prep-course/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -112,21 +112,43 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-15T19:00:44Z",
-    "id": "energy-2c19c24da9093b66"
+    "data_as_of": "2026-12-16T15:36:53Z",
+    "id": "energy-35bbe573b7e85802"
   },
   {
-    "title": "Nuclear energy agencies among targets in cybersecurity incidents",
-    "summary": "A recently discovered flaw in Microsoft’s Internet Information Services (IIS) web server software has led to a spate of cyberattacks that include the Department of Energy and the United Kingdom’s Atomic Energy Authority (UKAEA) among their victims. The flaw, named NemesIIS, is a vulnerability in IIS, which is software that transmits information between web browsers and applications. The flaw allows malicious actors to upload and run code remotely across systems. Although Microsoft released a patch to fix NemesIIS on December 8, reports of cyberattacks exploiting the flaw began appearing the following day.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-15/article-8664/nuclear-energy-agencies-among-targets-in-cybersecurity-incidents/",
-    "timestamp": "2026-12-15T16:18:04Z",
+    "title": "ISO New England marks power grid milestones in 2026",
+    "summary": "The region’s power grid operator welcomed a new CEO and advanced several major projects over the course of the year. The post ISO New England marks power grid milestones in 2026 appeared first on ISO Newswire.",
+    "source": "ISO Newswire",
+    "url": "https://isonewswire.com/2026/12/16/iso-new-england-marks-power-grid-milestones-in-2026/",
+    "timestamp": "2026-12-16T15:32:15Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-15/article-8664/nuclear-energy-agencies-among-targets-in-cybersecurity-incidents/"
+      "https://isonewswire.com/2026/12/16/iso-new-england-marks-power-grid-milestones-in-2026/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "ISO New England",
+      "ISO-NE"
+    ],
+    "data_as_of": "2026-12-16T15:32:15Z",
+    "id": "energy-ebde734218dfd8a1"
+  },
+  {
+    "title": "New IAEA–White House initiative to teach peaceful uses of nuclear technology",
+    "summary": "Atoms for the Next Generation is a newly announced three-year partnership between the International Atomic Energy Agency and First Lady Melania Trump with the objective of inspiring young people around the world to learn about the peaceful applications of nuclear science and technology. The initiative was announced on December 14 by IAEA Director General Rafael Mariano Grossi and the first lady at the Vizcaya Museum and Gardens in Miami, Fla., during the G20 Leaders’ Summit.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-16/article-8667/new-iaeawhite-house-initiative-to-teach-peaceful-uses-of-nuclear-technology/",
+    "timestamp": "2026-12-16T13:18:27Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-16/article-8667/new-iaeawhite-house-initiative-to-teach-peaceful-uses-of-nuclear-technology/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -134,8 +156,50 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-15T16:18:04Z",
-    "id": "energy-9bcc9d3d5ce873a9"
+    "data_as_of": "2026-12-16T13:18:27Z",
+    "id": "energy-12e9dfb45feb3350"
+  },
+  {
+    "title": "Third Tier Of Inner Containment Installed At Russia’s Leningrad 2-3",
+    "summary": "The third tier of the inner containment liner has been installed at the Leningrad 2-3 nuclear power plant under construction on the Gulf of Finland in northwestern Russia, state nuclear corporation Rosatom said. The steel component, 12 metres high and 44 metres in diameter, weighs 180 tonnes and took 20 hours to install, a statement said. The installation brings the height of the reactor building’s inner containment to 34 metres, half its planned final height of 68 metres.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/third-tier-of-inner-containment-installed-at-russia-s-leningrad-2-3-12-3-2026",
+    "timestamp": "2026-12-16T09:08:59Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/third-tier-of-inner-containment-installed-at-russia-s-leningrad-2-3-12-3-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-16T09:08:59Z",
+    "id": "energy-24749ebee23ad155"
+  },
+  {
+    "title": "Fleet Nuclear And Hanwha Ocean Partner On Floating Nuclear Demonstration Plant",
+    "summary": "US-based Fleet Nuclear and South Korean shipbuilder Hanwha Ocean announced a preliminary agreement to pursue development of a 100-MW floating nuclear power plant in the US using shipyard manufacturing techniques. The agreement establishes the preliminary terms for the cooperation to build the first demonstration plant and paves the way for a long-term partnership between the two companies. Fleet Nuclear said its molten salt power plant, which uses standard, widely available low enriched uranium fuel, has been specifically designed around the capabilities and constraints of shipyard fabrication and marine deployment, changing the way nuclear power is manufactured and deployed from one-off large infrastructure projects to manufactured products.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/fleet-nuclear-and-hanwha-ocean-partner-on-floating-nuclear-demonstration-plant-12-3-2026",
+    "timestamp": "2026-12-16T08:51:37Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/fleet-nuclear-and-hanwha-ocean-partner-on-floating-nuclear-demonstration-plant-12-3-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-16T08:51:37Z",
+    "id": "energy-f065c6c2c1bfe6b1"
   },
   {
     "title": "The Nuts and Bolts (and Crystals) of Scintillator Technology",
@@ -179,26 +243,5 @@
     ],
     "data_as_of": "2026-12-14T14:00:00Z",
     "id": "energy-cbc0cd72d3118ae8"
-  },
-  {
-    "title": "US To Hold Up Saudi Nuclear Deal Over Trump’s Demand For Ties With Israel, Reports Say",
-    "summary": "A US civil nuclear cooperation agreement with Saudi Arabia could face a delay after media reports that Washington could withhold its final consent until Riyadh establishes diplomatic relations with Israel. The 30-year agreement had been expected to take effect today after the US Senate rejected a move to block it last week.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/us-to-hold-up-saudi-nuclear-deal-over-trump-s-demand-for-ties-with-israel-reports-say-12-1-2026",
-    "timestamp": "2026-12-14T12:08:58Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/us-to-hold-up-saudi-nuclear-deal-over-trump-s-demand-for-ties-with-israel-reports-say-12-1-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-14T12:08:58Z",
-    "id": "energy-6580ce7430a95e12"
   }
 ]

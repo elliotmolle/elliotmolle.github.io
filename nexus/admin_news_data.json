@@ -1,165 +1,237 @@
 [
   {
-    "title": "MacKenzie Scott donates $1B to Feeding America",
+    "title": "Sorry, Avengers: Doomsday Made Storied Actor Sir Ian McKellen Say What Now?",
+    "summary": "Are the Russo brothers not embarrassed asking legends to say this nonsense?",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/avengers-doomsday-ian-mckellen-magneto-douchebag-line-2001009982",
+    "timestamp": "2026-12-16T19:40:20Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/avengers-doomsday-ian-mckellen-magneto-douchebag-line-2001009982"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-16T19:40:20Z",
+    "id": "energy-ed0f5093483ef229"
+  },
+  {
+    "title": "All fish locations in Hollow Knight Silksong",
+    "summary": "Every fish species and where to catch them in Hollow Knight: Silksong",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/hollow-knight-silksong-fishing-locations-spots-species/",
+    "timestamp": "2026-12-16T19:31:13Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/hollow-knight-silksong-fishing-locations-spots-species/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-16T19:31:13Z",
+    "id": "energy-3fcf99f7ba5490cd"
+  },
+  {
+    "title": "Seth MacFarlane’s Ted Could Do Anything in Animation. His Showrunners Didn’t Want Him To",
+    "summary": "Ted: The Animated Series is a new series on Peacock. The executive producers and members of the cast join Polygon for an interview.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/ted-the-animated-series-interviews/",
+    "timestamp": "2026-12-16T19:30:18Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/ted-the-animated-series-interviews/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-16T19:30:18Z",
+    "id": "energy-832f2568c0e54ab2"
+  },
+  {
+    "title": "Missouri governor declares state of emergency over escalating cyber threats",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
-    "timestamp": "2026-12-16T03:48:44Z",
+    "url": "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further",
+    "timestamp": "2026-12-16T19:22:42Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756"
+      "https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-16T03:48:44Z",
-    "id": "energy-725b41db6148e1d1"
+    "data_as_of": "2026-12-16T19:22:42Z",
+    "id": "energy-2a02cb2c453ec4cb"
   },
   {
-    "title": "AI attack tools are making margin calls on tech debt",
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-    "timestamp": "2026-12-16T03:26:39Z",
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+    "timestamp": "2026-12-16T19:19:40Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+      "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-16T03:26:39Z",
-    "id": "energy-a96a36aa03c3f8d1"
+    "data_as_of": "2026-12-16T19:19:40Z",
+    "id": "energy-c807c1974e236496"
   },
   {
-    "title": "Way faster lossless compression with LLMs",
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
-    "timestamp": "2026-12-16T01:42:12Z",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "timestamp": "2026-12-16T19:15:05Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+      "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-16T01:42:12Z",
-    "id": "energy-e781598c173d2667"
+    "data_as_of": "2026-12-16T19:15:05Z",
+    "id": "energy-99924cba2f287773"
   },
   {
-    "title": "Avengers: Doomsday Post-Credits Scene Is Exclusive To Certain Theaters",
-    "summary": "Truly no limit to Marvel's depravity",
+    "title": "One Video Game Console Actually Got A Price Cut In 2026",
+    "summary": "The Playdate is finishing the year cheaper than it started",
     "source": "Kotaku",
-    "url": "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive-2001009515",
-    "timestamp": "2026-12-16T01:09:54Z",
+    "url": "https://kotaku.com/one-video-game-console-actually-got-a-price-cut-in-2026-2001009961",
+    "timestamp": "2026-12-16T19:00:58Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive-2001009515"
+      "https://kotaku.com/one-video-game-console-actually-got-a-price-cut-in-2026-2001009961"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-16T01:09:54Z",
-    "id": "energy-3ec038eb8fc19f39"
+    "data_as_of": "2026-12-16T19:00:58Z",
+    "id": "energy-a78135be87ab605b"
   },
   {
-    "title": "Time Spent Playing New Games On Steam Dropped For The Third Year In A Row",
-    "summary": "A lot of players seem to be spending most of their time in games that are over 8 years old",
+    "title": "How to unlock Aurora, Smyrnos, and Jurah in Fire Emblem Fortune's Weave",
+    "summary": "Learn how to unlock Aurora, Smyrnos, and Jurah in Fire Emblem: Fortune's Weave, the three gods that were added in the paid DLC.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/fire-emblem-fortunes-weave-aurora-smyrnos-jurah-unlock/",
+    "timestamp": "2026-12-16T18:47:03Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/fire-emblem-fortunes-weave-aurora-smyrnos-jurah-unlock/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-16T18:47:03Z",
+    "id": "energy-9c51f30606d683ee"
+  },
+  {
+    "title": "The State Of PlayStation 5 In 2026",
+    "summary": "Sony’s 2026 brought one of PlayStation’s biggest controversies, and yet, the train won’t stop",
     "source": "Kotaku",
-    "url": "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487",
-    "timestamp": "2026-12-16T00:05:58Z",
+    "url": "https://kotaku.com/playstation-5-plus-2026-games-physical-discs-wolverine-2001009956",
+    "timestamp": "2026-12-16T18:30:32Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/time-spent-playing-new-games-on-steam-dropped-for-the-third-year-in-a-row-2001009487"
+      "https://kotaku.com/playstation-5-plus-2026-games-physical-discs-wolverine-2001009956"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-16T00:05:58Z",
-    "id": "energy-a1695e85f8fc4129"
+    "data_as_of": "2026-12-16T18:30:32Z",
+    "id": "energy-a2ea8ddaf71460a7"
   },
   {
-    "title": "Avengers: Doomsday Reviews Are Officially In — and They're Not Pretty",
-    "summary": "Avengers: Doomsday reviews are live and it's looking like a disastrous revival for Marvel Studios, with a series-low Rotten Tomatoes score.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/",
-    "timestamp": "2026-12-15T23:29:56Z",
-    "topic": "Gaming",
+    "title": "SampleScience releases FREE Kaleodoscopic Sounds virtual instrument",
+    "summary": "SampleScience makes some really cool stuff, mostly inspired by lo-fi recordings, vintage synths, and old gear. If you’re into that sort of sound, definitely check out his new free synth, Kaleodoscopic Sounds. Pierre Parenteau, the man behind SampleScience, has been releasing some great sample-based instruments for over a decade now. I think the first instrument [...] View post: SampleScience releases FREE Kaleodoscopic Sounds virtual instrument",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/16/kaleodoscopic-sounds/",
+    "timestamp": "2026-12-16T12:31:34Z",
+    "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/"
+      "https://bedroomproducersblog.com/2026/12/16/kaleodoscopic-sounds/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-15T23:29:56Z",
-    "id": "energy-8377b9e441e5909f"
+    "data_as_of": "2026-12-16T12:31:34Z",
+    "id": "energy-c8f62a3f17cbb961"
   },
   {
-    "title": "Avengers: Doomsday Is The Worst-Reviewed Avengers Movie By A Lot",
-    "summary": "The new MCU flick is on track to become one of the worst rated movies in the franchise according to Rotten Tomatoes",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/avengers-doomsday-is-the-worst-reviewed-avengers-movie-by-a-lot-2001009493",
-    "timestamp": "2026-12-15T23:25:56Z",
-    "topic": "Gaming",
+    "title": "AudioRoute records audio from a single app straight into your DAW (15% off for BPB readers)",
+    "summary": "Arvital Audio is offering BPB readers 15% off AudioRoute, a plugin that lets you record audio from individual apps or your computer’s entire output directly in your DAW. For example, imagine you’re programming a beat with a drum machine in your browser while a bass line loops in your DAW. If you select just the [...] View post: AudioRoute records audio from a single app straight into your DAW (15% off for BPB readers)",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/16/audioroute-deal/",
+    "timestamp": "2026-12-16T12:28:05Z",
+    "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/avengers-doomsday-is-the-worst-reviewed-avengers-movie-by-a-lot-2001009493"
+      "https://bedroomproducersblog.com/2026/12/16/audioroute-deal/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-15T23:25:56Z",
-    "id": "energy-eec29972c8b4c80f"
+    "data_as_of": "2026-12-16T12:28:05Z",
+    "id": "energy-a00ec753c4b95cd6"
   },
   {
-    "title": "Avengers: Doomsday Review: Doomed to Tear Marvel’s Fanbase Apart",
-    "summary": "Avengers: Doomsday is a big, exciting comic book movie epic, but its marketing campaign spoiled much of the excitment.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/avengers-doomsday-review/",
-    "timestamp": "2026-12-15T23:00:17Z",
-    "topic": "Gaming",
-    "category": "Reviews",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/avengers-doomsday-review/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-15T23:00:17Z",
-    "id": "energy-d498ec96b5e300ee"
-  },
-  {
-    "title": "One of Lego's Most Elusive Pieces Just Turned Up 29 Years Later",
-    "summary": "This Lego piece with an unusual origin story is considered a ‘holy grail’ by fans",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/lego-cargo-spill-octopus-rare-shipping-container-guernsey/",
-    "timestamp": "2026-12-15T21:16:37Z",
-    "topic": "Gaming",
+    "title": "The 9 best FREE guitar plugins of 2026",
+    "summary": "My guitar playing (if you can call it that) is pretty much limited to the occasional riff and a very basic solo. However, I absolutely love using virtual guitar effects for sound design. And judging by your comments on BPB this year, I’m not the only one running all sorts of stuff through a virtual [...] View post: The 9 best FREE guitar plugins of 2026",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/16/guitar-plugins-2026/",
+    "timestamp": "2026-12-16T12:04:36Z",
+    "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/lego-cargo-spill-octopus-rare-shipping-container-guernsey/"
+      "https://bedroomproducersblog.com/2026/12/16/guitar-plugins-2026/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-15T21:16:37Z",
-    "id": "energy-93b2cf07cba9547e"
+    "data_as_of": "2026-12-16T12:04:36Z",
+    "id": "energy-cd18f02a44388a19"
+  },
+  {
+    "title": "Decarbonizing a blue city in a red state",
+    "summary": "A conversation with Lauren McLean, mayor of Boise, Idaho.",
+    "source": "Volts",
+    "url": "https://www.volts.wtf/p/decarbonizing-a-blue-city-in-a-red",
+    "timestamp": "2026-12-16T11:03:50Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.volts.wtf/p/decarbonizing-a-blue-city-in-a-red"
+    ],
+    "source_tier": "opinion",
+    "primary_source": false,
+    "data_as_of": "2026-12-16T11:03:50Z",
+    "id": "energy-7586b059fb3f1a3c"
   },
   {
     "title": "Summary Of FERC Meeting Agenda For December 2026",
@@ -223,60 +295,6 @@
     ],
     "data_as_of": "2026-12-15T15:46:37Z",
     "id": "energy-12a5e23b2118355d"
-  },
-  {
-    "title": "The 11 most unusual FREE VST plugins of 2026",
-    "summary": "There are way too many plugins out there these days, but most of them do something we’ve already seen done a dozen, if not hundreds, of times. So, let’s make things more interesting and take a look at some of the best weird, unusual, and experimental plugins released this year. 2026 has been the busiest [...] View post: The 11 most unusual FREE VST plugins of 2026",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/",
-    "timestamp": "2026-12-15T14:13:48Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/15/unusual-free-plugins-2026/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-15T14:13:48Z",
-    "id": "energy-59e28fe7e21d5ece"
-  },
-  {
-    "title": "Nefoxya releases Resonant Grand, a FREE physically modeled piano for macOS and Windows",
-    "summary": "From Nefoxya comes Resonant Grand, a free physically modelled piano for macOS and Windows. Resonant Grand is a physically modelled concert grand piano with 18 presets, adjustable microphones, mechanical controls, and a built-in recorder. Resonant Grand is available as a standalone app and in AU, VST3, and CLAP formats for macOS and Windows. The interface’s [...] View post: Nefoxya releases Resonant Grand, a FREE physically modeled piano for macOS and Windows",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/",
-    "timestamp": "2026-12-15T13:11:02Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/15/nefoxya-resonant-grand/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-15T13:11:02Z",
-    "id": "energy-679ffe439bcffee5"
-  },
-  {
-    "title": "Soniccouture brings back Hammersmith FREE, its sampled Steinway Model D for Kontakt Player",
-    "summary": "Soniccouture’s Hammersmith Free is back, and you have until January 4, 2027, to grab this sampled Steinway Model D grand piano for the free Kontakt Player. We first covered Hammersmith Free in December 2020. This time around, Soniccouture has updated the library, too. Soniccouture shared on its blog that Hammersmith Free is now at v3. [...] View post: Soniccouture brings back Hammersmith FREE, its sampled Steinway Model D for Kontakt Player",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/15/soniccouture-hammersmith-free/",
-    "timestamp": "2026-12-15T12:51:04Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/15/soniccouture-hammersmith-free/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-15T12:51:04Z",
-    "id": "energy-d7e7521a1768a659"
   },
   {
     "title": "Best of November 2026",
