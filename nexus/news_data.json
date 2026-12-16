@@ -1,82 +1,16 @@
 [
   {
-    "title": "Kazakhstan, U.S. to explore new nuclear cooperation",
-    "summary": "At the beginning of December, the U.S. Embassy and Consulate in Kazakhstan announced that the United States had delivered a new feasibility assessment to the country outlining how American small modular reactor technology could boost Kazakhstan’s energy security. This small step forward in civil nuclear cooperation between the two countries comes at a moment of heightened attention on geopolitics and energy security. Today, the G20 is kicking off in Miami, Florida, and Kazakhstan is on the short list of 16 invitee countries who are participating in the forum despite not being official state participants.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-14/article-8662/kazakhstan-us-to-explore-new-nuclear-cooperation/",
-    "timestamp": "2026-12-14T21:45:28Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-14/article-8662/kazakhstan-us-to-explore-new-nuclear-cooperation/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-14T21:45:28Z",
-    "id": "energy-836635134f6ebcca"
-  },
-  {
-    "title": "EDF approves final investment decision for six new reactors",
-    "summary": "The news out of France this December regarding its current and future fleet of reactors continues as the board of government-owned energy utility Électricité de France has approved a final investment decision for phase 1 of its nuclear energy expansion. This first phase calls for six EPR2s, with a pair of reactors at each of three sites. The FID approval is based on estimates that these six reactors will cost €72.8 billion in 2020 euros (roughly $82.3 billion in 2020 USD). With inflation, this amount would translate to more than €90 billion (nearly $107 billion) today.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-14/article-8661/edf-approves-final-investment-decision-for-six-new-reactors/",
-    "timestamp": "2026-12-14T19:34:15Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-14/article-8661/edf-approves-final-investment-decision-for-six-new-reactors/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-14T19:34:15Z",
-    "id": "energy-45dc22b8311919ea"
-  },
-  {
-    "title": "SR-1 Freedom locks in key design decisions",
-    "summary": "NASA has completed a major review for Space Reactor-1 (SR-1) Freedom and has selected Johns Hopkins Applied Physics Laboratory (APL) to develop the mission’s heat rejection system.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-14/article-8660/sr1-freedom-locks-in-key-design-decisions/",
-    "timestamp": "2026-12-14T17:00:00Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-14/article-8660/sr1-freedom-locks-in-key-design-decisions/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-14T17:00:00Z",
-    "id": "energy-716554ad5de3884f"
-  },
-  {
-    "title": "Meta’s $1M investment the first of $120M commitment to The Power to Care, supporting Entergy Louisiana customers in need",
-    "summary": "Meta has made its first $1 million contribution to Entergy Louisiana’s The Power to Care program, part of a $75 million commitment that, combined with additional funds from Entergy’s shareholders, will bring total support to $120 million. The funding will provide critical assistance to seniors and people with disabilities experiencing financial hardship across the state. Source",
+    "title": "Power Up Homes program expands its impact in Hollygrove-Dixon neighborhood",
+    "summary": "Entergy New Orleans and Rebuilding Together New Orleans (RTNO) recently launched a new home improvement project through Power Up Homes in the Hollygrove-Dixon neighborhood in District A. Source",
     "source": "Entergy",
-    "url": "https://www.entergy.com/news/metas-1m-investment-the-first-of-120m-commitment-to-the-power-to-care-supporting-entergy-louisiana-customers-in-need",
-    "timestamp": "2026-12-14T16:02:38Z",
+    "url": "https://www.entergy.com/blog/power-up-homes-program-expands-its-impact-in-hollygrove-dixon-neighborhood",
+    "timestamp": "2026-12-15T23:18:55Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/news/metas-1m-investment-the-first-of-120m-commitment-to-the-power-to-care-supporting-entergy-louisiana-customers-in-need"
+      "https://www.entergy.com/blog/power-up-homes-program-expands-its-impact-in-hollygrove-dixon-neighborhood"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -86,21 +20,43 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-14T16:02:38Z",
-    "id": "energy-963496b70ac63e0e"
+    "data_as_of": "2026-12-15T23:18:55Z",
+    "id": "energy-db23cccdd09ed6e9"
   },
   {
-    "title": "Entergy Arkansas sparks career exploration among the next generation",
-    "summary": "For more than 2,000 high school freshmen across central Arkansas, a day of career exploration offered a glimpse into what their futures could hold. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/entergy-arkansas-sparks-career-exploration-among-the-next-generation",
-    "timestamp": "2026-12-14T14:50:20Z",
+    "title": "NRC revisits North Anna ESP; issues final EA/FONSI for Duane Arnold",
+    "summary": "The Nuclear Regulatory Commission will prepare an environmental impact statement (EIS) to determine if there are any potential environmental impacts in renewing Dominion Energy Virginia’s early site permit (ESP) for its North Anna site for another 20 years. The NRC has initiated a 45-day public scoping period for people to weigh in with any concerns over the scope of the EIS, reasonable alternatives, and environmental resources that potentially may be affected by a renewal, the December 14 Federal Register notice said. The public may submit requests now through January 28, 2027.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-15/article-8666/nrc-revisits-north-anna-esp-issues-final-eafonsi-for-duane-arnold/",
+    "timestamp": "2026-12-15T21:58:17Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/blog/entergy-arkansas-sparks-career-exploration-among-the-next-generation"
+      "https://www.ans.org/news/2026-12-15/article-8666/nrc-revisits-north-anna-esp-issues-final-eafonsi-for-duane-arnold/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-15T21:58:17Z",
+    "id": "energy-c95a2594c97f5e4e"
+  },
+  {
+    "title": "Speaking outlet: Holiday decorations",
+    "summary": "Your household outlets will be grateful when you switch to energy-saving measures this holiday season. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/speaking-outlet-holiday-decorations",
+    "timestamp": "2026-12-15T20:28:46Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/speaking-outlet-holiday-decorations"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -110,8 +66,97 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-14T14:50:20Z",
-    "id": "energy-1a3c9d7630ce4bb8"
+    "data_as_of": "2026-12-15T20:28:46Z",
+    "id": "energy-6b838004f9f1385e"
+  },
+  {
+    "title": "Holiday lighting safety tips",
+    "summary": "Holiday lights can add to your seasonal celebrations, but they can also increase your risk of a house fire. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/holiday-lighting-safety-tips",
+    "timestamp": "2026-12-15T19:51:37Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/holiday-lighting-safety-tips"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-15T19:51:37Z",
+    "id": "energy-81a7a3e96bb6d9c2"
+  },
+  {
+    "title": "UIUC researchers develop AI model for real-time reactor core monitoring",
+    "summary": "In a paper recently published in Nature Communications, a team of researchers led by Syed Bahauddin Alam of the Grainger College of Engineering at the University of Illinois–Urbana-Champaign describe a new artificial intelligence–based method of performing virtual real-time monitoring of the cores of nuclear reactors and other “inaccessible locations and unmeasurable parameters.” The method developed by Alam’s team “combines available measurements with known operating conditions to map what is happening beyond the reach of physical sensors,” UIUC said. The project was supported by the Nuclear Regulatory Commission.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-15/article-8665/uiuc-researchers-develop-ai-model-for-realtime-reactor-core-monitoring/",
+    "timestamp": "2026-12-15T19:00:44Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-15/article-8665/uiuc-researchers-develop-ai-model-for-realtime-reactor-core-monitoring/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-15T19:00:44Z",
+    "id": "energy-2c19c24da9093b66"
+  },
+  {
+    "title": "Nuclear energy agencies among targets in cybersecurity incidents",
+    "summary": "A recently discovered flaw in Microsoft’s Internet Information Services (IIS) web server software has led to a spate of cyberattacks that include the Department of Energy and the United Kingdom’s Atomic Energy Authority (UKAEA) among their victims. The flaw, named NemesIIS, is a vulnerability in IIS, which is software that transmits information between web browsers and applications. The flaw allows malicious actors to upload and run code remotely across systems. Although Microsoft released a patch to fix NemesIIS on December 8, reports of cyberattacks exploiting the flaw began appearing the following day.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-15/article-8664/nuclear-energy-agencies-among-targets-in-cybersecurity-incidents/",
+    "timestamp": "2026-12-15T16:18:04Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-15/article-8664/nuclear-energy-agencies-among-targets-in-cybersecurity-incidents/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-15T16:18:04Z",
+    "id": "energy-9bcc9d3d5ce873a9"
+  },
+  {
+    "title": "The Nuts and Bolts (and Crystals) of Scintillator Technology",
+    "summary": "Once deployed, a satellite instrument can’t be serviced. It has to survive launch vibration, years of thermal cycling, and a radiation environment that slowly degrades its own measuring materials. Ground equipment runs into a milder version of the same problem: a well-logging tool a mile underground, a portal monitor at an unattended border crossing, or a radiation monitor on a remote pipeline all have to operate autonomously, with no opportunity for recalibration or repair.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/the-nuts-and-bolts-and-crystals-of-scintillator-technology-12-2-2026",
+    "timestamp": "2026-12-15T12:02:50Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/the-nuts-and-bolts-and-crystals-of-scintillator-technology-12-2-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-15T12:02:50Z",
+    "id": "energy-29ef8574bc4967de"
   },
   {
     "title": "Winter settlements forum materials available",
