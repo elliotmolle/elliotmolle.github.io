@@ -1,16 +1,16 @@
 [
   {
-    "title": "NRC publishes report on tritium release at Shine facility",
-    "summary": "The Nuclear Regulatory Commission has published an event notification report detailing an emergency incident involving an unplanned release of tritium gas at Shine Technologies’ headquarters in Janesville, Wis. According to the report, which was included in the NRC’s event reports for December 14–15, the incident occurred at 11:45 a.m. (CST) on December 7, and the Wisconsin Department of Health Services (DHS) notified the NRC just over three hours later.",
+    "title": "Nuclear workforce the focus of new DOE funding opportunities, IEA report",
+    "summary": "According to the Department of Energy, by 2050, the future nuclear workforce will require at least “375,000 additional trained workers to research, design, build, maintain, and operate new reactors, while maintaining the current nuclear reactor fleet.” The DOE has responded to that future need by making funds available for workforce development programs. The same day the DOE announced a new competitive funding opportunity, the International Energy Agency released a 5th edition of its World Energy Employment (WEE) report, providing up-to-date estimates of the energy workforce and examining trends in and outlooks for global energy employment.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-16/article-8669/nrc-publishes-report-on-tritium-release-at-shine-facility/",
-    "timestamp": "2026-12-16T19:15:13Z",
+    "url": "https://www.ans.org/news/2026-12-17/article-8672/nuclear-workforce-the-focus-of-new-doe-funding-opportunities-iea-report/",
+    "timestamp": "2026-12-17T15:28:01Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-16/article-8669/nrc-publishes-report-on-tritium-release-at-shine-facility/"
+      "https://www.ans.org/news/2026-12-17/article-8672/nuclear-workforce-the-focus-of-new-doe-funding-opportunities-iea-report/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,8 +18,98 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-16T19:15:13Z",
-    "id": "energy-00829dd478b50a12"
+    "data_as_of": "2026-12-17T15:28:01Z",
+    "id": "energy-b83603ea36826c34"
+  },
+  {
+    "title": "Consumer Liaison Group closes 2026 with discussions on reliability, affordability, and energy priorities",
+    "summary": "A video recording and summary of the Dec. 2 meeting in Boston are available online. The post Consumer Liaison Group closes 2026 with discussions on reliability, affordability, and energy priorities appeared first on ISO Newswire.",
+    "source": "ISO Newswire",
+    "url": "https://isonewswire.com/2026/12/17/consumer-liaison-group-closes-2026-with-discussions-on-reliability-affordability-and-energy-priorities/",
+    "timestamp": "2026-12-17T15:19:50Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://isonewswire.com/2026/12/17/consumer-liaison-group-closes-2026-with-discussions-on-reliability-affordability-and-energy-priorities/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "ISO New England",
+      "ISO-NE"
+    ],
+    "data_as_of": "2026-12-17T15:19:50Z",
+    "id": "energy-a8e69b74fd628ac5"
+  },
+  {
+    "title": "Radiant achieves initial criticality at DOME",
+    "summary": "Coming just about two weeks before 2026 draws to a close, one more company selected for the Department of Energy’s Reactor Pilot Program has achieved initial reactor criticality. Radiant announced on December 16 that it hit that milestone with its Kaleidos reactor at the National Reactor Innovation Center’s (NRIC’s) Demonstration of Microreactor Experiments (DOME) facility, which is located at Idaho National Laboratory.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-17/article-8671/radiant-achieves-initial-criticality-at-dome/",
+    "timestamp": "2026-12-17T12:45:49Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-17/article-8671/radiant-achieves-initial-criticality-at-dome/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-17T12:45:49Z",
+    "id": "energy-c81432740659c0b9"
+  },
+  {
+    "title": "Meta’s data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
+    "summary": "Entergy Louisiana customers across the state are projected to receive more than $4 billion in projected benefits, including lower electric bills by an average of $100 per year and improved reliability. Today, the Louisiana Public Service Commission approved the energy infrastructure associated with Entergy Louisiana's agreement supporting Meta's data center investment in Richland Parish and the Cottonwood Generating Facility acquisition leading to the customer savings. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
+    "timestamp": "2026-12-17T00:15:07Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-17T00:15:07Z",
+    "id": "energy-d99413eef828680f"
+  },
+  {
+    "title": "DOE-EM officially changes its name",
+    "summary": "The Department of Energy’s Office of Environmental Management is going by a new name: the Office of Nuclear Restoration and Revitalization, or NRR. The change, which the DOE announced earlier today, had been anticipated for some time; DOE-NRR Assistant Secretary Tim Walsh noted the new name several months ago during his plenary speech at the March 2026 Waste Management Conference, though it had not been made official at the time.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-16/article-8670/doeem-officially-changes-its-name/",
+    "timestamp": "2026-12-16T21:53:33Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-16/article-8670/doeem-officially-changes-its-name/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-16T21:53:33Z",
+    "id": "energy-689029614a6fd978"
   },
   {
     "title": "Entergy Mississippi encourages winter preparedness across service area",
@@ -70,52 +160,6 @@
     "id": "energy-5d59e4ae756bc7cc"
   },
   {
-    "title": "Entergy Arkansas rings in the season of giving",
-    "summary": "From ringing bells to fulfilling Christmas wish lists, Entergy Arkansas is helping make the holidays a little brighter for families across the state through its partnership with The Salvation Army. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/entergy-arkansas-rings-in-the-season-of-giving",
-    "timestamp": "2026-12-16T16:23:54Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/entergy-arkansas-rings-in-the-season-of-giving"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-16T16:23:54Z",
-    "id": "energy-041b5b14247e23de"
-  },
-  {
-    "title": "ANS teams up with UW-Madison to develop CNP prep course",
-    "summary": "The American Nuclear Society recently took a significant step forward in its ongoing work in the world of nuclear certification, signing an agreement with the University of Wisconsin–Madison to facilitate the offering of a new in-person course aimed at preparing individuals to take the Certified Nuclear Professional exam.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-16/article-8668/ans-teams-up-with-uwmadison-to-develop-cnp-prep-course/",
-    "timestamp": "2026-12-16T15:36:53Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-16/article-8668/ans-teams-up-with-uwmadison-to-develop-cnp-prep-course/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-16T15:36:53Z",
-    "id": "energy-35bbe573b7e85802"
-  },
-  {
     "title": "ISO New England marks power grid milestones in 2026",
     "summary": "The region’s power grid operator welcomed a new CEO and advanced several major projects over the course of the year. The post ISO New England marks power grid milestones in 2026 appeared first on ISO Newswire.",
     "source": "ISO Newswire",
@@ -136,28 +180,6 @@
     ],
     "data_as_of": "2026-12-16T15:32:15Z",
     "id": "energy-ebde734218dfd8a1"
-  },
-  {
-    "title": "New IAEA–White House initiative to teach peaceful uses of nuclear technology",
-    "summary": "Atoms for the Next Generation is a newly announced three-year partnership between the International Atomic Energy Agency and First Lady Melania Trump with the objective of inspiring young people around the world to learn about the peaceful applications of nuclear science and technology. The initiative was announced on December 14 by IAEA Director General Rafael Mariano Grossi and the first lady at the Vizcaya Museum and Gardens in Miami, Fla., during the G20 Leaders’ Summit.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-16/article-8667/new-iaeawhite-house-initiative-to-teach-peaceful-uses-of-nuclear-technology/",
-    "timestamp": "2026-12-16T13:18:27Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-16/article-8667/new-iaeawhite-house-initiative-to-teach-peaceful-uses-of-nuclear-technology/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-16T13:18:27Z",
-    "id": "energy-12e9dfb45feb3350"
   },
   {
     "title": "Third Tier Of Inner Containment Installed At Russia’s Leningrad 2-3",
@@ -221,27 +243,5 @@
     ],
     "data_as_of": "2026-12-15T12:02:50Z",
     "id": "energy-29ef8574bc4967de"
-  },
-  {
-    "title": "Winter settlements forum materials available",
-    "summary": "The webinar provided information on FERC Opinion No. 594 and Show Cause Order EL26-45. The post Winter settlements forum materials available appeared first on ISO Newswire.",
-    "source": "ISO Newswire",
-    "url": "https://isonewswire.com/2026/12/14/winter-settlements-forum-materials-available/",
-    "timestamp": "2026-12-14T14:00:00Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://isonewswire.com/2026/12/14/winter-settlements-forum-materials-available/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "ISO New England",
-      "ISO-NE"
-    ],
-    "data_as_of": "2026-12-14T14:00:00Z",
-    "id": "energy-cbc0cd72d3118ae8"
   }
 ]
