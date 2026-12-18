@@ -1,16 +1,16 @@
 [
   {
-    "title": "Nuclear workforce the focus of new DOE funding opportunities, IEA report",
-    "summary": "According to the Department of Energy, by 2050, the future nuclear workforce will require at least “375,000 additional trained workers to research, design, build, maintain, and operate new reactors, while maintaining the current nuclear reactor fleet.” The DOE has responded to that future need by making funds available for workforce development programs. The same day the DOE announced a new competitive funding opportunity, the International Energy Agency released a 5th edition of its World Energy Employment (WEE) report, providing up-to-date estimates of the energy workforce and examining trends in and outlooks for global energy employment.",
+    "title": "DOE-NRR seeks expressions of interest for Hanford Site strontium",
+    "summary": "The Department of Energy’s Office of Nuclear Restoration and Revitalization is soliciting expressions of interest from parties that might be able to put the strontium-90 currently stored at the Hanford Site in Richland, Wash., to beneficial use. DOE-NRR is requesting responses by January 11. Interested parties must be able to take possession of the capsules in as-is condition by September 30, 2028, with the DOE performing no additional characterization of the capsules. DOE-NRR expects to begin offloading the capsules in summer 2027.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-17/article-8672/nuclear-workforce-the-focus-of-new-doe-funding-opportunities-iea-report/",
-    "timestamp": "2026-12-17T15:28:01Z",
+    "url": "https://www.ans.org/news/2026-12-18/article-8676/doenrr-seeks-expressions-of-interest-for-hanford-site-strontium/",
+    "timestamp": "2026-12-18T15:28:33Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-17/article-8672/nuclear-workforce-the-focus-of-new-doe-funding-opportunities-iea-report/"
+      "https://www.ans.org/news/2026-12-18/article-8676/doenrr-seeks-expressions-of-interest-for-hanford-site-strontium/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,8 +18,143 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-17T15:28:01Z",
-    "id": "energy-b83603ea36826c34"
+    "data_as_of": "2026-12-18T15:28:33Z",
+    "id": "energy-e16547a96c5b159d"
+  },
+  {
+    "title": "ISO-NE issues winter Wholesale Markets Project Plan update",
+    "summary": "The plan lists the status of 19 markets-related projects. The post ISO-NE issues winter Wholesale Markets Project Plan update appeared first on ISO Newswire.",
+    "source": "ISO Newswire",
+    "url": "https://isonewswire.com/2026/12/18/iso-ne-issues-winter-wholesale-markets-project-plan-update/",
+    "timestamp": "2026-12-18T14:23:32Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://isonewswire.com/2026/12/18/iso-ne-issues-winter-wholesale-markets-project-plan-update/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "ISO New England",
+      "ISO-NE"
+    ],
+    "data_as_of": "2026-12-18T14:23:32Z",
+    "id": "energy-b4175c786c02df33"
+  },
+  {
+    "title": "Texas commission approves Comanche Peak, Amazon agreement to power data center",
+    "summary": "The Public Utility Commission of Texas (PUCT) has signed off on a joint application from the Comanche Peak nuclear power plant and Amazon that would provide 1.2 GW of nuclear power to a data center the tech giant is building adjacent to the Glen Rose, Texas, nuclear facility. Commissioners unanimously approved the net metering arrangement at PUCT’s December 11 meeting, provided certain conditions are met.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/",
+    "timestamp": "2026-12-18T13:07:05Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-18T13:07:05Z",
+    "id": "energy-034403a93e7ee029"
+  },
+  {
+    "title": "Bottom Section Of Steel Containment Vessel Installed At China’s Bailong-2",
+    "summary": "The bottom section of the steel containment vessel has been installed at Unit 2 of the Bailong nuclear power station under construction in southern China, according to owner State Power Investment Corporation (Spic). Spic said in a statement that the lifting operation took place on 9 December and marked the start of construction of the main structure of the reactor building. The component, known as the containment vessel bottom head, has an internal diameter of about 39.6 metres at its upper edge and a total lifting weight of about 778 tonnes.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/bottom-section-of-steel-containment-vessel-installed-at-china-s-bailong-2-12-5-2026",
+    "timestamp": "2026-12-18T09:33:12Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/bottom-section-of-steel-containment-vessel-installed-at-china-s-bailong-2-12-5-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-18T09:33:12Z",
+    "id": "energy-151e7eab7ff795d1"
+  },
+  {
+    "title": "Reliability improvements accelerate in Attala County",
+    "summary": "Earlier this year, Entergy Mississippi customers in Attala County shared their concerns about reliability in the area. We listened and, as we approach the end of the year, wanted to share with you a summary of our progress through our Attala County reliability improvement plan. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/news/reliability-improvements-accelerate-in-attala-county",
+    "timestamp": "2026-12-18T07:19:06Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/news/reliability-improvements-accelerate-in-attala-county"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-18T07:19:06Z",
+    "id": "energy-1c25b9b6c69f5a1c"
+  },
+  {
+    "title": "EBR-I at 75: Racing for criticality and power in the Idaho desert",
+    "summary": "On December 20, 1951, a switch was thrown that ushered in the era of nuclear power and lit four 200-watt light bulbs strung across a test area at the Experimental Breeder Reactor-I. The next day, EBR-I’s output was raised to 100 kilowatts, enough to power all electrical equipment in the reactor building at the National Reactor Testing Station in southeast Idaho, now part of Idaho National Laboratory.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-17/article-8608/ebr1-at-75-racing-for-criticality-and-power-in-the-idaho-desert/",
+    "timestamp": "2026-12-17T21:20:57Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-17/article-8608/ebr1-at-75-racing-for-criticality-and-power-in-the-idaho-desert/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-17T21:20:57Z",
+    "id": "energy-783911f6a075c240"
+  },
+  {
+    "title": "Entergy Texas details critical upgrades and readiness actions ahead of the winter season",
+    "summary": "As colder temperatures arrive, Entergy Texas has taken measures in advance to ensure we are winter-ready. Ahead of the winter season, we have strengthened power lines, winterized critical equipment, cleared vegetation and positioned resources to deliver reliable service our customers depend on before winter weather strikes. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/news/entergy-texas-details-critical-upgrades-and-readiness-actions-ahead-of-the-winter-season",
+    "timestamp": "2026-12-17T17:03:42Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/news/entergy-texas-details-critical-upgrades-and-readiness-actions-ahead-of-the-winter-season"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-17T17:03:42Z",
+    "id": "energy-ae02d45a8a4c21f9"
   },
   {
     "title": "Consumer Liaison Group closes 2026 with discussions on reliability, affordability, and energy priorities",
@@ -44,28 +179,6 @@
     "id": "energy-a8e69b74fd628ac5"
   },
   {
-    "title": "Radiant achieves initial criticality at DOME",
-    "summary": "Coming just about two weeks before 2026 draws to a close, one more company selected for the Department of Energy’s Reactor Pilot Program has achieved initial reactor criticality. Radiant announced on December 16 that it hit that milestone with its Kaleidos reactor at the National Reactor Innovation Center’s (NRIC’s) Demonstration of Microreactor Experiments (DOME) facility, which is located at Idaho National Laboratory.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-17/article-8671/radiant-achieves-initial-criticality-at-dome/",
-    "timestamp": "2026-12-17T12:45:49Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-17/article-8671/radiant-achieves-initial-criticality-at-dome/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-17T12:45:49Z",
-    "id": "energy-c81432740659c0b9"
-  },
-  {
     "title": "Meta’s data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
     "summary": "Entergy Louisiana customers across the state are projected to receive more than $4 billion in projected benefits, including lower electric bills by an average of $100 per year and improved reliability. Today, the Louisiana Public Service Commission approved the energy infrastructure associated with Entergy Louisiana's agreement supporting Meta's data center investment in Richland Parish and the Cottonwood Generating Facility acquisition leading to the customer savings. Source",
     "source": "Entergy",
@@ -88,76 +201,6 @@
     ],
     "data_as_of": "2026-12-17T00:15:07Z",
     "id": "energy-d99413eef828680f"
-  },
-  {
-    "title": "DOE-EM officially changes its name",
-    "summary": "The Department of Energy’s Office of Environmental Management is going by a new name: the Office of Nuclear Restoration and Revitalization, or NRR. The change, which the DOE announced earlier today, had been anticipated for some time; DOE-NRR Assistant Secretary Tim Walsh noted the new name several months ago during his plenary speech at the March 2026 Waste Management Conference, though it had not been made official at the time.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-16/article-8670/doeem-officially-changes-its-name/",
-    "timestamp": "2026-12-16T21:53:33Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-16/article-8670/doeem-officially-changes-its-name/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-16T21:53:33Z",
-    "id": "energy-689029614a6fd978"
-  },
-  {
-    "title": "Entergy Mississippi encourages winter preparedness across service area",
-    "summary": "Entergy Mississippi is prepared for the winter season ahead and encourages customers to prepare as well. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/news/entergy-mississippi-encourages-winter-preparedness-across-service-area",
-    "timestamp": "2026-12-16T18:01:26Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/news/entergy-mississippi-encourages-winter-preparedness-across-service-area"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-16T18:01:26Z",
-    "id": "energy-bdbcb7b408a9639f"
-  },
-  {
-    "title": "The first $5 off: Data center growth is working for Mississippi families",
-    "summary": "In May 2025, we projected that data centers would drive residential electricity rates in Entergy Mississippi's service territory 16% lower in 2030 than they would have been without data center growth. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/the-first-5-off-data-center-growth-is-working-for-mississippi-families",
-    "timestamp": "2026-12-16T17:29:20Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/the-first-5-off-data-center-growth-is-working-for-mississippi-families"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-16T17:29:20Z",
-    "id": "energy-5d59e4ae756bc7cc"
   },
   {
     "title": "ISO New England marks power grid milestones in 2026",
@@ -222,26 +265,5 @@
     ],
     "data_as_of": "2026-12-16T08:51:37Z",
     "id": "energy-f065c6c2c1bfe6b1"
-  },
-  {
-    "title": "The Nuts and Bolts (and Crystals) of Scintillator Technology",
-    "summary": "Once deployed, a satellite instrument can’t be serviced. It has to survive launch vibration, years of thermal cycling, and a radiation environment that slowly degrades its own measuring materials. Ground equipment runs into a milder version of the same problem: a well-logging tool a mile underground, a portal monitor at an unattended border crossing, or a radiation monitor on a remote pipeline all have to operate autonomously, with no opportunity for recalibration or repair.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/the-nuts-and-bolts-and-crystals-of-scintillator-technology-12-2-2026",
-    "timestamp": "2026-12-15T12:02:50Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/the-nuts-and-bolts-and-crystals-of-scintillator-technology-12-2-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-15T12:02:50Z",
-    "id": "energy-29ef8574bc4967de"
   }
 ]

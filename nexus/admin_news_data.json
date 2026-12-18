@@ -1,75 +1,237 @@
 [
   {
-    "title": "Mistral 5 Flash and Nano",
+    "title": "IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup",
+    "summary": "for IK Multimedia’s newsletter, and you can get LO-FI Punch, the company’s lo-fi multi-effect plugin, for free. If you go straight to the LO-FI Punch product page, you’ll see the regular $99.99 price. To get it for free, follow the link at the end of the article to IK Multimedia’s homepage and wait [...] View post: IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/",
+    "timestamp": "2026-12-18T16:00:57Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/18/ik-multimedias-lofi-punch/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T16:00:57Z",
+    "id": "energy-02874b1336f50fd7"
+  },
+  {
+    "title": "Scrapscrap Is A Gloriously Compelling Incremental Game About Smashing Up Trash",
+    "summary": "Clean up humanity's mess one punch at a time",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/scrapscrap-pc-game-steam-co-op-incremental-maison-bap-indie-2001010307",
+    "timestamp": "2026-12-18T16:00:11Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/scrapscrap-pc-game-steam-co-op-incremental-maison-bap-indie-2001010307"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T16:00:11Z",
+    "id": "energy-b4488070c87142b4"
+  },
+  {
+    "title": "Google Fitbit Air Goes Screenless and Nearly Priceless as It Drops Below Black Friday Pricing",
+    "summary": "For a limited time, you can save $10 on Google's screenless activity tracker in almost every color.",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/google-fitbit-air-goes-screenless-and-nearly-priceless-as-it-drops-below-black-friday-pricing-2001010426",
+    "timestamp": "2026-12-18T15:55:34Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/google-fitbit-air-goes-screenless-and-nearly-priceless-as-it-drops-below-black-friday-pricing-2001010426"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T15:55:34Z",
+    "id": "energy-b085f4da5d4c6071"
+  },
+  {
+    "title": "All unlockable hairstyle magazine locations in GTA 6",
+    "summary": "If you scan certain magazines in GTA 6, you'll unlock some secret haircuts. Here's where to find all the unlockable hairstyles in GTA 6.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/gta-6-magazine-hairstyles-haircut-unlockable-secret-locations/",
+    "timestamp": "2026-12-18T15:54:27Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/gta-6-magazine-hairstyles-haircut-unlockable-secret-locations/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T15:54:27Z",
+    "id": "energy-293ae3a1ff06b54c"
+  },
+  {
+    "title": "35 Years Later, Tim Burton’s Greatest Love Story Is Officially on Streaming",
+    "summary": "A lonely man, a pastel suburb, and a Gothic castle. Tim Burton’s 35-year-old fairy tale is still amazing.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/tim-burton-edward-scissorhands-love-story-netflix-december-2026/",
+    "timestamp": "2026-12-18T15:50:18Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/tim-burton-edward-scissorhands-love-story-netflix-december-2026/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T15:50:18Z",
+    "id": "energy-5bd77a7d6fbbf804"
+  },
+  {
+    "title": "Lies of P Sequel’s Leaked Title Seemingly Points to Its Setting",
+    "summary": "Bloodborne-like Lies of P leaks sequel title that seemingly confirms long-rumored focus on Wizard of Oz",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/lies-of-p-sequel-title-leak-wizard-of-oz-setting-seemingly-confirmed/",
+    "timestamp": "2026-12-18T15:39:48Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/lies-of-p-sequel-title-leak-wizard-of-oz-setting-seemingly-confirmed/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T15:39:48Z",
+    "id": "energy-4fb759b14d659622"
+  },
+  {
+    "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-    "timestamp": "2026-12-17T16:05:10Z",
+    "url": "https://jessewaites.com/blog/post/robert-johnson",
+    "timestamp": "2026-12-18T15:15:43Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+      "https://jessewaites.com/blog/post/robert-johnson"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-17T16:05:10Z",
-    "id": "energy-0eafec086ffc214e"
+    "data_as_of": "2026-12-18T15:15:43Z",
+    "id": "energy-3adf584b0205b91e"
   },
   {
-    "title": "Watching People React To Grand Theft Auto 6’s Ending Is The Best",
-    "summary": "‘Three…two…one…jump’",
+    "title": "IO Interactive Says ‘Everything We Do Is With A Soul’ As It Explores Using AI To ‘Boost Some Workflows’",
+    "summary": "There was no AI used in the making of 007 First Light",
     "source": "Kotaku",
-    "url": "https://kotaku.com/grand-theft-auto-6-good-ending-reaction-jason-lucia-2001010327",
-    "timestamp": "2026-12-17T16:00:37Z",
+    "url": "https://kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740",
+    "timestamp": "2026-12-18T15:15:03Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/grand-theft-auto-6-good-ending-reaction-jason-lucia-2001010327"
+      "https://kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-17T16:00:37Z",
-    "id": "energy-5c90f6489d5b0566"
+    "data_as_of": "2026-12-18T15:15:03Z",
+    "id": "energy-d249cab2b59fd0d1"
   },
   {
-    "title": "Atomic Heart's Destiny Alternative Is a Radical Departure For Multiplayer Shooters",
-    "summary": "Atomic Heart: The Cube is an upcoming multiplayer shared-world shooter set in the Atomic Heart universe. Read our hands-on preview for more.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/atomic-heart-the-cube-hands-on-preview/",
-    "timestamp": "2026-12-17T16:00:19Z",
-    "topic": "Gaming",
+    "title": "The Future of Libjpeg-Turbo",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+    "timestamp": "2026-12-18T14:18:32Z",
+    "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/atomic-heart-the-cube-hands-on-preview/"
+      "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-17T16:00:19Z",
-    "id": "energy-bfc29541cdc9e7a8"
+    "data_as_of": "2026-12-18T14:18:32Z",
+    "id": "energy-3092b3abf6636d53"
   },
   {
-    "title": "Avengers: Doomsday Officially Becomes the Lowest-Rated MCU Movie Ever",
-    "summary": "Avengers: Doomsday opens to Marvel Studios' lowest Rotten Tomatoes score ever, making it the MCU's lowest rated movie release to date.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/avengers-doomsday-rotten-tomatoes-worst-mcu-movie/",
-    "timestamp": "2026-12-17T15:51:06Z",
-    "topic": "Gaming",
+    "title": "Contabo got pwned. How bad is it? They'd like to know too",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://chalmovsky.com/posts/contabo",
+    "timestamp": "2026-12-18T14:10:45Z",
+    "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/avengers-doomsday-rotten-tomatoes-worst-mcu-movie/"
+      "https://chalmovsky.com/posts/contabo"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-17T15:51:06Z",
-    "id": "energy-8a389785a038c187"
+    "data_as_of": "2026-12-18T14:10:45Z",
+    "id": "energy-2f78025157af09ef"
+  },
+  {
+    "title": "Get W.A. Production’s Bass House Burst sample pack FREE with a coupon",
+    "summary": "W.A. Production’s Bass House Burst sample pack comes with 60 MIDI loops, so you can play the riffs with your favorite synth. Use the coupon code BHB100 to get the $29.90 pack for free. A big thank you to BPB reader javieremanuelg for sharing the coupon code with our community. As you probably know by [...] View post: Get W.A. Production’s Bass House Burst sample pack FREE with a coupon",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/18/wa-bass-house-burst/",
+    "timestamp": "2026-12-18T14:00:35Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/18/wa-bass-house-burst/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T14:00:35Z",
+    "id": "energy-385801dc56706c3b"
+  },
+  {
+    "title": "Noiz Audio’s FREE Micrograph plugin stretches audio up to 32x in real time",
+    "summary": "I use time stretching a lot for sound design. I tried Noiz Audio’s new free plugin, Micrograph, and it’s very handy for getting time-stretching effects instantly in your DAW. Unfortunately, it’s currently Windows-only. Looking at the interface and the developer’s website, I wonder if this one was vibe-coded, but even if it is, the plugin [...] View post: Noiz Audio’s FREE Micrograph plugin stretches audio up to 32x in real time",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/",
+    "timestamp": "2026-12-18T14:00:15Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T14:00:15Z",
+    "id": "energy-8c6fda6036617285"
+  },
+  {
+    "title": "Catching up with US green banks",
+    "summary": "A conversation with Dan Adler and Bennett Byerley of Green Bank 50.",
+    "source": "Volts",
+    "url": "https://www.volts.wtf/p/catching-up-with-us-green-banks",
+    "timestamp": "2026-12-18T11:03:24Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.volts.wtf/p/catching-up-with-us-green-banks"
+    ],
+    "source_tier": "opinion",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T11:03:24Z",
+    "id": "energy-bd1c1e4e2a9fced1"
   },
   {
     "title": "Based On BAAJA, ETCC Files To Dismiss Utility Complaint To Eliminate Transmission Competition In MISO, SPP",
@@ -135,148 +297,70 @@
     "id": "energy-0cc65b04873e56f7"
   },
   {
-    "title": "All new sprites in Fortnite Infinite Season 1",
-    "summary": "Sprites are back again in Fortnite Infinite Season 1. Here's a list of all the sprites, variants, and their abilities.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants/",
-    "timestamp": "2026-12-17T15:35:31Z",
-    "topic": "Gaming",
+    "title": "Ex-MMA champ Overeem to fight fellow kickboxer Zimmerman on Jake Paul undercard",
+    "summary": "Alistair Overeem will face Errol Zimmerman on Dec. 24 in Dubai after his original opponent, Jimi Manuwa, was not medically cleared to compete.",
+    "source": "www.espn.com - MMA",
+    "url": "https://www.espn.com/boxing/story/_/id/50808901/alistair-overeem-fight-errol-zimmerman-jake-paul-undercard",
+    "timestamp": "2026-12-17T14:12:12Z",
+    "topic": "UFC",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/fortnite-infinite-season-1-sprites-list-abilities-variants/"
+      "https://www.espn.com/boxing/story/_/id/50808901/alistair-overeem-fight-errol-zimmerman-jake-paul-undercard"
     ],
     "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-17T15:35:31Z",
-    "id": "energy-c4f23fe721cca607"
+    "primary_source": true,
+    "entities": [
+      "UFC",
+      "MMA"
+    ],
+    "data_as_of": "2026-12-17T14:12:12Z",
+    "id": "energy-ff9288219808c795"
   },
   {
-    "title": "Google Breaks Even More Of The Internet By Forcing Users To Sign In For Search Results",
-    "summary": "You now need to sign into Google to Google",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/google-search-breaks-more-of-the-internet-forcing-users-to-sign-in-2001010284",
-    "timestamp": "2026-12-17T15:30:21Z",
-    "topic": "Gaming",
+    "title": "Divisional rankings: Diego Lopes strengthens his case as a lightweight contender",
+    "summary": "Here's a look at every weight class to determine the best of the best in UFC, PFL and beyond.",
+    "source": "www.espn.com - MMA",
+    "url": "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-weight-class",
+    "timestamp": "2026-12-17T13:18:36Z",
+    "topic": "UFC",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/google-search-breaks-more-of-the-internet-forcing-users-to-sign-in-2001010284"
+      "https://www.espn.com/mma/story/_/id/21807736/mma-divisional-rankings-ufc-pfl-weight-class"
     ],
     "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-17T15:30:21Z",
-    "id": "energy-0987b6b70b4a64b4"
+    "primary_source": true,
+    "entities": [
+      "UFC",
+      "MMA"
+    ],
+    "data_as_of": "2026-12-17T13:18:36Z",
+    "id": "energy-dfde11aa2e2639c4"
   },
   {
-    "title": "New Mistral Model",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://twitter.com/MistralAI/status/2133584867233268201",
-    "timestamp": "2026-12-17T15:30:01Z",
-    "topic": "Computer Science",
+    "title": "Pereira knocks Pavlovich out cold, storms back into UFC heavyweight title hunt",
+    "summary": "Alex Pereira put himself back in the heavyweight title picture with a devastating second-round knockout of Sergei Pavlovich at UFC 335.",
+    "source": "www.espn.com - MMA",
+    "url": "https://www.espn.com/mma/story/_/id/50767243/alex-pereira-brutally-knocks-sergei-pavlovich-ufc-335",
+    "timestamp": "2026-12-17T13:00:06Z",
+    "topic": "UFC",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://twitter.com/MistralAI/status/2133584867233268201"
+      "https://www.espn.com/mma/story/_/id/50767243/alex-pereira-brutally-knocks-sergei-pavlovich-ufc-335"
     ],
     "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-17T15:30:01Z",
-    "id": "energy-314bb94f61f36b0e"
-  },
-  {
-    "title": "USB Lidar",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://github.com/RemiFM/USB-LiDAR-VL53L9",
-    "timestamp": "2026-12-17T15:17:25Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://github.com/RemiFM/USB-LiDAR-VL53L9"
+    "primary_source": true,
+    "entities": [
+      "UFC",
+      "MMA"
     ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-17T15:17:25Z",
-    "id": "energy-eb0af30b7c4a7b8c"
-  },
-  {
-    "title": "Native Instruments’ Skanner XT synth is down to $5 at Plugin Boutique",
-    "summary": "Native Instruments’ Skanner XT is a cool sound design instrument that uses two oscillators to scan back and forth through a sample. The synth normally costs $49, but you can get it for $5 at Plugin Boutique until January 4th. Well, this was quite a blast from the past for me. I’ve owned Skanner XT [...] View post: Native Instruments’ Skanner XT synth is down to $5 at Plugin Boutique",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/17/native-instruments-skanner-xt-deal/",
-    "timestamp": "2026-12-17T14:13:43Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/17/native-instruments-skanner-xt-deal/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-17T14:13:43Z",
-    "id": "energy-ee78fb3f3c4ca788"
-  },
-  {
-    "title": "Cocon Lets You Run Old 32-Bit VST Plugins In Your 64-Bit DAW For FREE",
-    "summary": "It’s wild how time flies. A developer who was making free VST plugins way back in 2005 (while BPB launched in 2009) is now helping us use them again in modern DAWs. French developer Daniel Pompougnac, aka Le Barrail, has released Cocon, a free modular plugin host that lets you run 32-bit VST instruments and [...] View post: Cocon Lets You Run Old 32-Bit VST Plugins In Your 64-Bit DAW For FREE",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/17/cocon-32-bit-converter/",
-    "timestamp": "2026-12-17T14:10:13Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/17/cocon-32-bit-converter/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-17T14:10:13Z",
-    "id": "energy-fbdcc64f3d560d98"
-  },
-  {
-    "title": "Play Kraftwerk-style robot vocals with STIMMVERK, a FREE synth for Windows",
-    "summary": "Kraftwerk’s Florian Schneider famously modified a Votrax speech synthesizer so he could feed another synth into it and make it talk. We can now do the same thing in the DAW with STIMMVERK, a new free vocal synthesizer. Please note that it’s Windows only, though. I often listen to Kraftwerk while I’m writing articles for [...] View post: Play Kraftwerk-style robot vocals with STIMMVERK, a FREE synth for Windows",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/17/stimmverk-vocal-synth/",
-    "timestamp": "2026-12-17T14:03:48Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/17/stimmverk-vocal-synth/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-17T14:03:48Z",
-    "id": "energy-11942eacfc616a9f"
-  },
-  {
-    "title": "Grand Theft Auto 6 Was The Biggest Video Game Launch In U.S. History",
-    "summary": "'Very Big Number'",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026",
-    "timestamp": "2026-12-17T14:00:55Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/grand-theft-auto-6-was-the-biggest-video-game-launch-in-u-s-history-2001010026"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-17T14:00:55Z",
-    "id": "energy-9f849d0d2e55965d"
+    "data_as_of": "2026-12-17T13:00:06Z",
+    "id": "energy-f41abab06e199ec3"
   },
   {
     "title": "Decarbonizing a blue city in a red state",
