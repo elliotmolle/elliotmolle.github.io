@@ -1,16 +1,16 @@
 [
   {
-    "title": "DOE-NRR seeks expressions of interest for Hanford Site strontium",
-    "summary": "The Department of Energy’s Office of Nuclear Restoration and Revitalization is soliciting expressions of interest from parties that might be able to put the strontium-90 currently stored at the Hanford Site in Richland, Wash., to beneficial use. DOE-NRR is requesting responses by January 11. Interested parties must be able to take possession of the capsules in as-is condition by September 30, 2028, with the DOE performing no additional characterization of the capsules. DOE-NRR expects to begin offloading the capsules in summer 2027.",
+    "title": "What’s the status of Germany’s nuclear industry?",
+    "summary": "Germany’s abandonment of nuclear-powered electricity generation can be traced back to the Fukushima Daiichi accident in March 2011. While the Japanese incident was directly caused by an earthquake and subsequent tsunami—neither of which is likely to occur in Germany—Fukushima nevertheless renewed a long-standing debate regarding the use of nuclear energy in Germany. Finally, in June 2011, the German parliament decided to phase out nuclear power. BASE (Bundesamt für die Sicherheit der nuklearen Entsorgung, or the Federal Office for the Safety of Nuclear Waste Management), the government agency tasked with protecting the public from the effects of radiation from nuclear waste, stated on its website that “German society concluded that the risks of this technology exceeded the benefits and subsequently decided to phase out the use of nuclear energy.”",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-18/article-8676/doenrr-seeks-expressions-of-interest-for-hanford-site-strontium/",
-    "timestamp": "2026-12-18T15:28:33Z",
+    "url": "https://www.ans.org/news/2026-12-18/article-8607/whats-the-status-of-germanys-nuclear-industry/",
+    "timestamp": "2026-12-18T21:16:34Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-18/article-8676/doenrr-seeks-expressions-of-interest-for-hanford-site-strontium/"
+      "https://www.ans.org/news/2026-12-18/article-8607/whats-the-status-of-germanys-nuclear-industry/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,8 +18,52 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-18T15:28:33Z",
-    "id": "energy-e16547a96c5b159d"
+    "data_as_of": "2026-12-18T21:16:34Z",
+    "id": "energy-1fcab81235cedd90"
+  },
+  {
+    "title": "G20 provides setting for new nuclear agreements",
+    "summary": "Multiple announcements regarding new nuclear projects in Europe and Asia surfaced along the sidelines of the G20 Summit, held in Miami, Fla., on December 14–15. Kazakhstan’s state-owned uranium producer Kazatomprom and Kairos Power entered into a multiyear natural uranium supply agreement, while Holtec International and Uzbekistan’s Atomic Energy Agency (Uzatom) signed a technical cooperation agreement to advance the deployment of Holtec’s SMR-300s in Uzbekistan. Poland also remains in the news, with the country reaffirming its commitment to a U.S. partnership and issuing a joint statement about exploring the possibility of a second nuclear power plant.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-18/article-8678/g20-provides-setting-for-new-nuclear-agreements/",
+    "timestamp": "2026-12-18T20:12:39Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-18/article-8678/g20-provides-setting-for-new-nuclear-agreements/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-18T20:12:39Z",
+    "id": "energy-38c44de8e63b61bd"
+  },
+  {
+    "title": "MARVEL microreactor goes critical",
+    "summary": "The Microreactor Applications Research Validation and Evaluation (MARVEL) microreactor reached criticality at 7:46 p.m. (EST) yesterday at Idaho National Laboratory’s Transient Reactor Test (TREAT) facility. “Reaching criticality is the moment a reactor becomes real, and this milestone opens the door to MARVEL’s next phase of testing,” said Jess Gehin, associate laboratory director for nuclear science and technology at INL. “The reactor will provide industry with a flexible test bed for technologies such as autonomous control, remote monitoring, and process heat.”",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-18/article-8677/marvel-microreactor-goes-critical/",
+    "timestamp": "2026-12-18T18:12:07Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-18/article-8677/marvel-microreactor-goes-critical/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-18T18:12:07Z",
+    "id": "energy-5e0b553baf11234e"
   },
   {
     "title": "ISO-NE issues winter Wholesale Markets Project Plan update",
@@ -42,28 +86,6 @@
     ],
     "data_as_of": "2026-12-18T14:23:32Z",
     "id": "energy-b4175c786c02df33"
-  },
-  {
-    "title": "Texas commission approves Comanche Peak, Amazon agreement to power data center",
-    "summary": "The Public Utility Commission of Texas (PUCT) has signed off on a joint application from the Comanche Peak nuclear power plant and Amazon that would provide 1.2 GW of nuclear power to a data center the tech giant is building adjacent to the Glen Rose, Texas, nuclear facility. Commissioners unanimously approved the net metering arrangement at PUCT’s December 11 meeting, provided certain conditions are met.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/",
-    "timestamp": "2026-12-18T13:07:05Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-18/article-8675/texas-commission-approves-comanche-peak-amazon-agreement-to-power-data-center/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-18T13:07:05Z",
-    "id": "energy-034403a93e7ee029"
   },
   {
     "title": "Bottom Section Of Steel Containment Vessel Installed At China’s Bailong-2",
@@ -111,39 +133,17 @@
     "id": "energy-1c25b9b6c69f5a1c"
   },
   {
-    "title": "EBR-I at 75: Racing for criticality and power in the Idaho desert",
-    "summary": "On December 20, 1951, a switch was thrown that ushered in the era of nuclear power and lit four 200-watt light bulbs strung across a test area at the Experimental Breeder Reactor-I. The next day, EBR-I’s output was raised to 100 kilowatts, enough to power all electrical equipment in the reactor building at the National Reactor Testing Station in southeast Idaho, now part of Idaho National Laboratory.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-17/article-8608/ebr1-at-75-racing-for-criticality-and-power-in-the-idaho-desert/",
-    "timestamp": "2026-12-17T21:20:57Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-17/article-8608/ebr1-at-75-racing-for-criticality-and-power-in-the-idaho-desert/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-17T21:20:57Z",
-    "id": "energy-783911f6a075c240"
-  },
-  {
-    "title": "Entergy Texas details critical upgrades and readiness actions ahead of the winter season",
-    "summary": "As colder temperatures arrive, Entergy Texas has taken measures in advance to ensure we are winter-ready. Ahead of the winter season, we have strengthened power lines, winterized critical equipment, cleared vegetation and positioned resources to deliver reliable service our customers depend on before winter weather strikes. Source",
+    "title": "Entergy earns EEI recognition for outstanding customer engagement",
+    "summary": "EEI selected Entergy as one of five electric companies to receive the 2026 National Key Accounts Award for Outstanding Customer Engagement for its work to build strong relationships with its commercial customers and provide them with exceptional service. Source",
     "source": "Entergy",
-    "url": "https://www.entergy.com/news/entergy-texas-details-critical-upgrades-and-readiness-actions-ahead-of-the-winter-season",
-    "timestamp": "2026-12-17T17:03:42Z",
+    "url": "https://www.entergy.com/blog/entergy-earns-eei-recognition-for-outstanding-customer-engagement",
+    "timestamp": "2026-12-17T18:58:44Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/news/entergy-texas-details-critical-upgrades-and-readiness-actions-ahead-of-the-winter-season"
+      "https://www.entergy.com/blog/entergy-earns-eei-recognition-for-outstanding-customer-engagement"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -153,8 +153,32 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-17T17:03:42Z",
-    "id": "energy-ae02d45a8a4c21f9"
+    "data_as_of": "2026-12-17T18:58:44Z",
+    "id": "energy-6f30e8dd3ccb4e44"
+  },
+  {
+    "title": "Entergy Texas declares quarterly dividend on preferred stock",
+    "summary": "The Entergy Texas, Inc. board of directors has declared a quarterly dividend payment of $0.3359375 per share on its Series A Preferred Stock. The dividend is payable Jan. 15, 2027, to shareholders of record as of Jan. 4, 2027. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/news/entergy-texas-declares-quarterly-dividend-on-preferred-stock-10",
+    "timestamp": "2026-12-17T17:07:07Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/news/entergy-texas-declares-quarterly-dividend-on-preferred-stock-10"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-17T17:07:07Z",
+    "id": "energy-b0f047e3db67265b"
   },
   {
     "title": "Consumer Liaison Group closes 2026 with discussions on reliability, affordability, and energy priorities",
@@ -179,30 +203,6 @@
     "id": "energy-a8e69b74fd628ac5"
   },
   {
-    "title": "Meta’s data center in Richland Parish brings $4B in customer benefits, set to save Entergy Louisiana customers an average of $100 annually on their bills",
-    "summary": "Entergy Louisiana customers across the state are projected to receive more than $4 billion in projected benefits, including lower electric bills by an average of $100 per year and improved reliability. Today, the Louisiana Public Service Commission approved the energy infrastructure associated with Entergy Louisiana's agreement supporting Meta's data center investment in Richland Parish and the Cottonwood Generating Facility acquisition leading to the customer savings. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills",
-    "timestamp": "2026-12-17T00:15:07Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/news/metas-data-center-in-richland-parish-brings-4b-in-customer-benefits-set-to-save-entergy-louisiana-customers-an-average-of-100-annually-on-their-bills"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-17T00:15:07Z",
-    "id": "energy-d99413eef828680f"
-  },
-  {
     "title": "ISO New England marks power grid milestones in 2026",
     "summary": "The region’s power grid operator welcomed a new CEO and advanced several major projects over the course of the year. The post ISO New England marks power grid milestones in 2026 appeared first on ISO Newswire.",
     "source": "ISO Newswire",
@@ -223,47 +223,5 @@
     ],
     "data_as_of": "2026-12-16T15:32:15Z",
     "id": "energy-ebde734218dfd8a1"
-  },
-  {
-    "title": "Third Tier Of Inner Containment Installed At Russia’s Leningrad 2-3",
-    "summary": "The third tier of the inner containment liner has been installed at the Leningrad 2-3 nuclear power plant under construction on the Gulf of Finland in northwestern Russia, state nuclear corporation Rosatom said. The steel component, 12 metres high and 44 metres in diameter, weighs 180 tonnes and took 20 hours to install, a statement said. The installation brings the height of the reactor building’s inner containment to 34 metres, half its planned final height of 68 metres.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/third-tier-of-inner-containment-installed-at-russia-s-leningrad-2-3-12-3-2026",
-    "timestamp": "2026-12-16T09:08:59Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/third-tier-of-inner-containment-installed-at-russia-s-leningrad-2-3-12-3-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-16T09:08:59Z",
-    "id": "energy-24749ebee23ad155"
-  },
-  {
-    "title": "Fleet Nuclear And Hanwha Ocean Partner On Floating Nuclear Demonstration Plant",
-    "summary": "US-based Fleet Nuclear and South Korean shipbuilder Hanwha Ocean announced a preliminary agreement to pursue development of a 100-MW floating nuclear power plant in the US using shipyard manufacturing techniques. The agreement establishes the preliminary terms for the cooperation to build the first demonstration plant and paves the way for a long-term partnership between the two companies. Fleet Nuclear said its molten salt power plant, which uses standard, widely available low enriched uranium fuel, has been specifically designed around the capabilities and constraints of shipyard fabrication and marine deployment, changing the way nuclear power is manufactured and deployed from one-off large infrastructure projects to manufactured products.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/fleet-nuclear-and-hanwha-ocean-partner-on-floating-nuclear-demonstration-plant-12-3-2026",
-    "timestamp": "2026-12-16T08:51:37Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/fleet-nuclear-and-hanwha-ocean-partner-on-floating-nuclear-demonstration-plant-12-3-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-16T08:51:37Z",
-    "id": "energy-f065c6c2c1bfe6b1"
   }
 ]

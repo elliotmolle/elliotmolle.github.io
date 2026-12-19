@@ -1,5 +1,185 @@
 [
   {
+    "title": "Jujutsu Kaisen Season 4 Teases Its Release Month With Flashy New Trailer",
+    "summary": "The Culling Game Part 2 will air in Oct. 2027",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/",
+    "timestamp": "2026-12-19T15:13:19Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/jujutsu-kaisen-season-4-release-date/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-19T15:13:19Z",
+    "id": "energy-0716fa5054474c77"
+  },
+  {
+    "title": "Crimson Desert Franchise Could Expand Beyond Games Says Insider",
+    "summary": "While Pearl Abyss isn't ready to announce Crimson Desert 2, expect more updates in 2027 and potential spinoffs",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/crimson-desert-sequel-future/",
+    "timestamp": "2026-12-19T15:00:17Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/crimson-desert-sequel-future/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-19T15:00:17Z",
+    "id": "energy-5809f6e6c026d53b"
+  },
+  {
+    "title": "Halo Movie, Warcraft Show Are On The Way From Xbox And Skydance",
+    "summary": "Xbox forays into TV and film with new adaptations of two of its biggest franchises",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/halo-movie-warcraft-show/",
+    "timestamp": "2026-12-19T14:39:15Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/halo-movie-warcraft-show/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-19T14:39:15Z",
+    "id": "energy-f2d0e1d7865255b5"
+  },
+  {
+    "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://twitter.com/mark_k/status/2134189805395120497",
+    "timestamp": "2026-12-19T14:06:24Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://twitter.com/mark_k/status/2134189805395120497"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-19T14:06:24Z",
+    "id": "energy-700680cf28044fb9"
+  },
+  {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "timestamp": "2026-12-19T13:39:22Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-19T13:39:22Z",
+    "id": "energy-e24e02dc0046a88c"
+  },
+  {
+    "title": "The Wastefulness of Tech",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+    "timestamp": "2026-12-19T13:30:02Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-19T13:30:02Z",
+    "id": "energy-2d66c1bba7aa52bb"
+  },
+  {
+    "title": "Cinema Protests Avengers: Doomsday’s Infinity Vision DLC Post-Credits Scene By Producing Cardboard Cut-Out Recreation",
+    "summary": "Fine, I'll do it myself",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097",
+    "timestamp": "2026-12-19T13:01:04Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/cinema-protests-avengers-doomsdays-infinity-vision-dlc-post-credits-scene-mcu-disney-2001011097"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-19T13:01:04Z",
+    "id": "energy-3f45248e036901bb"
+  },
+  {
+    "title": "Xbox Reveals A Halo Movie And Warcraft TV Show Are Officially On The Way",
+    "summary": "If at first you don't succeed...",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879",
+    "timestamp": "2026-12-19T04:52:21Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/xbox-reveals-a-halo-movie-and-warcraft-tv-show-are-officially-on-the-way-2001010879"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-19T04:52:21Z",
+    "id": "energy-5ae4a1fcac8610ad"
+  },
+  {
+    "title": "GTA 6′s Rubber-Banding Problem Has Ruined Racing For Me",
+    "summary": "Rockstar auto-know better, but GTA 6’s races suck",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852",
+    "timestamp": "2026-12-18T23:00:46Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/gta-6s-rubber-banding-problem-has-ruined-racing-for-me-2001010852"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T23:00:46Z",
+    "id": "energy-9fca6051867ca283"
+  },
+  {
+    "title": "Get Universal Audio’s $99 Topline Vocal Tune for FREE through December 31",
+    "summary": "You can get Topline Vocal Tune, Universal Audio’s $99 real-time pitch-correction plugin, for free through December 31. It’s that time of year when we’ve come to expect deals like this one. I’m hoping we’ll see a few more crazy releases before the end of the year (back in the day, Native Instruments would release a [...] View post: Get Universal Audio’s $99 Topline Vocal Tune for FREE through December 31",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/",
+    "timestamp": "2026-12-18T20:52:45Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/18/universal-audio-topline-vocal-tune/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-18T20:52:45Z",
+    "id": "energy-9c1c564d7e41ad6f"
+  },
+  {
     "title": "IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup",
     "summary": "for IK Multimedia’s newsletter, and you can get LO-FI Punch, the company’s lo-fi multi-effect plugin, for free. If you go straight to the LO-FI Punch product page, you’ll see the regular $99.99 price. To get it for free, follow the link at the end of the article to IK Multimedia’s homepage and wait [...] View post: IK Multimedia’s $99.99 LO-FI Punch plugin is FREE with a newsletter signup",
     "source": "Bedroom Producers Blog",
@@ -18,166 +198,67 @@
     "id": "energy-02874b1336f50fd7"
   },
   {
-    "title": "Scrapscrap Is A Gloriously Compelling Incremental Game About Smashing Up Trash",
-    "summary": "Clean up humanity's mess one punch at a time",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/scrapscrap-pc-game-steam-co-op-incremental-maison-bap-indie-2001010307",
-    "timestamp": "2026-12-18T16:00:11Z",
-    "topic": "Gaming",
+    "title": "FERC Rejects States’ Complaint On MISO’s $22B Transmission Plan",
+    "summary": "By James Downing FERC rejected a complaint from five state regulators against MISO’s Tranche 2.1 portfolio of Multi-Value Projects in its 2024 Transmission Expansion Plan (EL25-109). Why This Matters Rejecting the complaint leaves the status quo in MISO, which has gone further than many organized markets when it comes to regional transmission planning. The public […]",
+    "source": "MISO XenWatch",
+    "url": "https://misoxenwatch.com/2026/12/ferc-rejects-states-complaint-on-misos-22b-transmission-plan/",
+    "timestamp": "2026-12-18T15:42:20Z",
+    "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/scrapscrap-pc-game-steam-co-op-incremental-maison-bap-indie-2001010307"
+      "https://misoxenwatch.com/2026/12/ferc-rejects-states-complaint-on-misos-22b-transmission-plan/"
     ],
     "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-18T16:00:11Z",
-    "id": "energy-b4488070c87142b4"
+    "primary_source": true,
+    "entities": [
+      "MISO"
+    ],
+    "data_as_of": "2026-12-18T15:42:20Z",
+    "id": "energy-e8c396950e4ae4ea"
   },
   {
-    "title": "Google Fitbit Air Goes Screenless and Nearly Priceless as It Drops Below Black Friday Pricing",
-    "summary": "For a limited time, you can save $10 on Google's screenless activity tracker in almost every color.",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/google-fitbit-air-goes-screenless-and-nearly-priceless-as-it-drops-below-black-friday-pricing-2001010426",
-    "timestamp": "2026-12-18T15:55:34Z",
-    "topic": "Gaming",
+    "title": "FERC Rejects Five-State Challenge To MISO’s $27B Transmission Expansion Plan",
+    "summary": "By Zack Hale • Commission finds tariff compliance adequate • Rejected allegations MISO improperly changed calculations The Federal Energy Regulatory Commission on Dec. 17 unanimously rejected a complaint from five state utility commissions challenging the Midcontinent Independent System Operator’s approval of a major transmission expansion, finding that the grid operator appropriately evaluated the portfolio’s costs […]",
+    "source": "MISO XenWatch",
+    "url": "https://misoxenwatch.com/2026/12/ferc-rejects-five-state-challenge-to-misos-27b-transmission-expansion-plan/",
+    "timestamp": "2026-12-18T15:41:11Z",
+    "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/google-fitbit-air-goes-screenless-and-nearly-priceless-as-it-drops-below-black-friday-pricing-2001010426"
+      "https://misoxenwatch.com/2026/12/ferc-rejects-five-state-challenge-to-misos-27b-transmission-expansion-plan/"
     ],
     "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-18T15:55:34Z",
-    "id": "energy-b085f4da5d4c6071"
+    "primary_source": true,
+    "entities": [
+      "MISO"
+    ],
+    "data_as_of": "2026-12-18T15:41:11Z",
+    "id": "energy-9f43702b882c82ea"
   },
   {
-    "title": "All unlockable hairstyle magazine locations in GTA 6",
-    "summary": "If you scan certain magazines in GTA 6, you'll unlock some secret haircuts. Here's where to find all the unlockable hairstyles in GTA 6.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/gta-6-magazine-hairstyles-haircut-unlockable-secret-locations/",
-    "timestamp": "2026-12-18T15:54:27Z",
-    "topic": "Gaming",
+    "title": "Transmission Planning and Investment: What Has Changed and What’s Next?",
+    "summary": "By Christina Marsh How has transmission planning evolved over the past two decades, and what will it take to accelerate investment in the nation’s electric grid? In this episode of the T&D World Live Podcast, we bring together two industry leaders to examine the policy decisions, planning strategies and industry developments that have shaped regional […]",
+    "source": "MISO XenWatch",
+    "url": "https://misoxenwatch.com/2026/12/transmission-planning-and-investment-what-has-changed-and-whats-next/",
+    "timestamp": "2026-12-18T15:39:57Z",
+    "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/gta-6-magazine-hairstyles-haircut-unlockable-secret-locations/"
+      "https://misoxenwatch.com/2026/12/transmission-planning-and-investment-what-has-changed-and-whats-next/"
     ],
     "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-18T15:54:27Z",
-    "id": "energy-293ae3a1ff06b54c"
-  },
-  {
-    "title": "35 Years Later, Tim Burton’s Greatest Love Story Is Officially on Streaming",
-    "summary": "A lonely man, a pastel suburb, and a Gothic castle. Tim Burton’s 35-year-old fairy tale is still amazing.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/tim-burton-edward-scissorhands-love-story-netflix-december-2026/",
-    "timestamp": "2026-12-18T15:50:18Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/tim-burton-edward-scissorhands-love-story-netflix-december-2026/"
+    "primary_source": true,
+    "entities": [
+      "MISO"
     ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-18T15:50:18Z",
-    "id": "energy-5bd77a7d6fbbf804"
-  },
-  {
-    "title": "Lies of P Sequel’s Leaked Title Seemingly Points to Its Setting",
-    "summary": "Bloodborne-like Lies of P leaks sequel title that seemingly confirms long-rumored focus on Wizard of Oz",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/lies-of-p-sequel-title-leak-wizard-of-oz-setting-seemingly-confirmed/",
-    "timestamp": "2026-12-18T15:39:48Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/lies-of-p-sequel-title-leak-wizard-of-oz-setting-seemingly-confirmed/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-18T15:39:48Z",
-    "id": "energy-4fb759b14d659622"
-  },
-  {
-    "title": "Astra 6.3 solves the mystery of blues guitarist Robert Johnson",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://jessewaites.com/blog/post/robert-johnson",
-    "timestamp": "2026-12-18T15:15:43Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://jessewaites.com/blog/post/robert-johnson"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-18T15:15:43Z",
-    "id": "energy-3adf584b0205b91e"
-  },
-  {
-    "title": "IO Interactive Says ‘Everything We Do Is With A Soul’ As It Explores Using AI To ‘Boost Some Workflows’",
-    "summary": "There was no AI used in the making of 007 First Light",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740",
-    "timestamp": "2026-12-18T15:15:03Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/io-interactive-says-everything-we-do-is-with-a-soul-as-it-explores-using-ai-to-boost-some-workflows-2001010740"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-18T15:15:03Z",
-    "id": "energy-d249cab2b59fd0d1"
-  },
-  {
-    "title": "The Future of Libjpeg-Turbo",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-    "timestamp": "2026-12-18T14:18:32Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-18T14:18:32Z",
-    "id": "energy-3092b3abf6636d53"
-  },
-  {
-    "title": "Contabo got pwned. How bad is it? They'd like to know too",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://chalmovsky.com/posts/contabo",
-    "timestamp": "2026-12-18T14:10:45Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://chalmovsky.com/posts/contabo"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-18T14:10:45Z",
-    "id": "energy-2f78025157af09ef"
+    "data_as_of": "2026-12-18T15:39:57Z",
+    "id": "energy-562ec24c942fca00"
   },
   {
     "title": "Get W.A. Production’s Bass House Burst sample pack FREE with a coupon",
@@ -198,24 +279,6 @@
     "id": "energy-385801dc56706c3b"
   },
   {
-    "title": "Noiz Audio’s FREE Micrograph plugin stretches audio up to 32x in real time",
-    "summary": "I use time stretching a lot for sound design. I tried Noiz Audio’s new free plugin, Micrograph, and it’s very handy for getting time-stretching effects instantly in your DAW. Unfortunately, it’s currently Windows-only. Looking at the interface and the developer’s website, I wonder if this one was vibe-coded, but even if it is, the plugin [...] View post: Noiz Audio’s FREE Micrograph plugin stretches audio up to 32x in real time",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/",
-    "timestamp": "2026-12-18T14:00:15Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/18/noiz-audio-micrograph/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-18T14:00:15Z",
-    "id": "energy-8c6fda6036617285"
-  },
-  {
     "title": "Catching up with US green banks",
     "summary": "A conversation with Dan Adler and Bennett Byerley of Green Bank 50.",
     "source": "Volts",
@@ -232,69 +295,6 @@
     "primary_source": false,
     "data_as_of": "2026-12-18T11:03:24Z",
     "id": "energy-bd1c1e4e2a9fced1"
-  },
-  {
-    "title": "Based On BAAJA, ETCC Files To Dismiss Utility Complaint To Eliminate Transmission Competition In MISO, SPP",
-    "summary": "By Staff Writer The Electricity Transmission Competition Coalition (ETCC), alongside the Industrial Energy Consumers of America (IECA) the Coalition of MISO Transmission Customers (CMTC) and Advanced Energy United (AEU) asked the Federal Energy Regulatory Commission (FERC) to dismiss a complaint filed by incumbent utilities seeking to eliminate transmission competition in the Midcontinent Independent System Operator […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/based-on-baaja-etcc-files-to-dismiss-utility-complaint-to-eliminate-transmission-competition-in-miso-spp/",
-    "timestamp": "2026-12-17T15:47:05Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/12/based-on-baaja-etcc-files-to-dismiss-utility-complaint-to-eliminate-transmission-competition-in-miso-spp/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-12-17T15:47:05Z",
-    "id": "energy-0215e505b39bd0bd"
-  },
-  {
-    "title": "Geronimo Power’s 150 MW Bee Hollow Solar Project Goes Online In Illinois",
-    "summary": "By Staff Writer Key Takeaways • Geronimo Power said its Bee Hollow Solar project in St. Clair County, Illinois, is online and generating up to 150 MW of electricity. • Geronimo Power expects the project to deliver $54 million in direct economic impact, including $750,000 in community-led charitable giving over its first 20 years. • […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/geronimo-powers-150-mw-bee-hollow-solar-project-goes-online-in-illinois/",
-    "timestamp": "2026-12-17T15:46:26Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/12/geronimo-powers-150-mw-bee-hollow-solar-project-goes-online-in-illinois/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-12-17T15:46:26Z",
-    "id": "energy-0dddd61117a53620"
-  },
-  {
-    "title": "Cutting Power To Data Centers May Be Only Way To Prevent Rolling Outages In Summer, Grid Agency Says",
-    "summary": "By Marc Levy The largest electric grid operator in the U.S. said Wednesday that it may have to cut power to data centers to avoid imposing rolling outages across the Washington, D.C., metropolitan area during the hottest days next summer. PJM, which operates a grid serving 65 million people from the mid-Atlantic states to Illinois, […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer-grid-agency-says/",
-    "timestamp": "2026-12-17T15:45:31Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/12/cutting-power-to-data-centers-may-be-only-way-to-prevent-rolling-outages-in-summer-grid-agency-says/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-12-17T15:45:31Z",
-    "id": "energy-0cc65b04873e56f7"
   },
   {
     "title": "Ex-MMA champ Overeem to fight fellow kickboxer Zimmerman on Jake Paul undercard",
@@ -361,23 +361,5 @@
     ],
     "data_as_of": "2026-12-17T13:00:06Z",
     "id": "energy-f41abab06e199ec3"
-  },
-  {
-    "title": "Decarbonizing a blue city in a red state",
-    "summary": "A conversation with Lauren McLean, mayor of Boise, Idaho.",
-    "source": "Volts",
-    "url": "https://www.volts.wtf/p/decarbonizing-a-blue-city-in-a-red",
-    "timestamp": "2026-12-16T11:03:50Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.volts.wtf/p/decarbonizing-a-blue-city-in-a-red"
-    ],
-    "source_tier": "opinion",
-    "primary_source": false,
-    "data_as_of": "2026-12-16T11:03:50Z",
-    "id": "energy-7586b059fb3f1a3c"
   }
 ]
