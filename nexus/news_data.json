@@ -179,49 +179,5 @@
     ],
     "data_as_of": "2026-12-17T17:07:07Z",
     "id": "energy-b0f047e3db67265b"
-  },
-  {
-    "title": "Consumer Liaison Group closes 2026 with discussions on reliability, affordability, and energy priorities",
-    "summary": "A video recording and summary of the Dec. 2 meeting in Boston are available online. The post Consumer Liaison Group closes 2026 with discussions on reliability, affordability, and energy priorities appeared first on ISO Newswire.",
-    "source": "ISO Newswire",
-    "url": "https://isonewswire.com/2026/12/17/consumer-liaison-group-closes-2026-with-discussions-on-reliability-affordability-and-energy-priorities/",
-    "timestamp": "2026-12-17T15:19:50Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://isonewswire.com/2026/12/17/consumer-liaison-group-closes-2026-with-discussions-on-reliability-affordability-and-energy-priorities/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "ISO New England",
-      "ISO-NE"
-    ],
-    "data_as_of": "2026-12-17T15:19:50Z",
-    "id": "energy-a8e69b74fd628ac5"
-  },
-  {
-    "title": "ISO New England marks power grid milestones in 2026",
-    "summary": "The region’s power grid operator welcomed a new CEO and advanced several major projects over the course of the year. The post ISO New England marks power grid milestones in 2026 appeared first on ISO Newswire.",
-    "source": "ISO Newswire",
-    "url": "https://isonewswire.com/2026/12/16/iso-new-england-marks-power-grid-milestones-in-2026/",
-    "timestamp": "2026-12-16T15:32:15Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://isonewswire.com/2026/12/16/iso-new-england-marks-power-grid-milestones-in-2026/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "ISO New England",
-      "ISO-NE"
-    ],
-    "data_as_of": "2026-12-16T15:32:15Z",
-    "id": "energy-ebde734218dfd8a1"
   }
 ]
