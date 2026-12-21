@@ -1,16 +1,16 @@
 [
   {
-    "title": "What’s the status of Germany’s nuclear industry?",
-    "summary": "Germany’s abandonment of nuclear-powered electricity generation can be traced back to the Fukushima Daiichi accident in March 2011. While the Japanese incident was directly caused by an earthquake and subsequent tsunami—neither of which is likely to occur in Germany—Fukushima nevertheless renewed a long-standing debate regarding the use of nuclear energy in Germany. Finally, in June 2011, the German parliament decided to phase out nuclear power. BASE (Bundesamt für die Sicherheit der nuklearen Entsorgung, or the Federal Office for the Safety of Nuclear Waste Management), the government agency tasked with protecting the public from the effects of radiation from nuclear waste, stated on its website that “German society concluded that the risks of this technology exceeded the benefits and subsequently decided to phase out the use of nuclear energy.”",
+    "title": "Strengthening weapons-grade HEU detection: An LEU nuclear fuel cycle case study",
+    "summary": "The diversion of uranium by nefarious actors and the illicit trafficking of weapons-grade high-enriched uranium pose grave threats to security around the world. WGHEU materials (defined as uranium enriched to >90 percent uranium-235) in the wrong hands could result in catastrophic impacts through acts of terrorism, for example. For decades, nonproliferation treaties and national and international institutions have sought to counter the threat by securing or reducing HEU inventories around the world, developing alternatives to HEU, and improving radiation detection systems to detect HEU at facilities that process it and in transit, such as at border crossings and ports.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-18/article-8607/whats-the-status-of-germanys-nuclear-industry/",
-    "timestamp": "2026-12-18T21:16:34Z",
+    "url": "https://www.ans.org/news/2026-12-21/article-8606/strengthening-weaponsgrade-heu-detection-an-leu-nuclear-fuel-cycle-case-study/",
+    "timestamp": "2026-12-21T18:01:56Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-18/article-8607/whats-the-status-of-germanys-nuclear-industry/"
+      "https://www.ans.org/news/2026-12-21/article-8606/strengthening-weaponsgrade-heu-detection-an-leu-nuclear-fuel-cycle-case-study/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,21 +18,21 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-18T21:16:34Z",
-    "id": "energy-1fcab81235cedd90"
+    "data_as_of": "2026-12-21T18:01:56Z",
+    "id": "energy-be1c4b3a1690ec8d"
   },
   {
-    "title": "G20 provides setting for new nuclear agreements",
-    "summary": "Multiple announcements regarding new nuclear projects in Europe and Asia surfaced along the sidelines of the G20 Summit, held in Miami, Fla., on December 14–15. Kazakhstan’s state-owned uranium producer Kazatomprom and Kairos Power entered into a multiyear natural uranium supply agreement, while Holtec International and Uzbekistan’s Atomic Energy Agency (Uzatom) signed a technical cooperation agreement to advance the deployment of Holtec’s SMR-300s in Uzbekistan. Poland also remains in the news, with the country reaffirming its commitment to a U.S. partnership and issuing a joint statement about exploring the possibility of a second nuclear power plant.",
+    "title": "Oklo and Lightbridge expand MOU to cover fuel recycling, testing",
+    "summary": "Oklo and Lightbridge announced on December 17 that they have updated their memorandum of understanding, which they originally signed in January 2025. Among its proposals, the new arrangement calls for the companies to explore pathways for Oklo to supply Lightbridge with uranium for fuel fabrication via Oklo’s proposed recycling facility. It also allows Lightbridge to test its fuel in Oklo’s test reactor and potentially supply fuel for Oklo’s planned isotope production reactors.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-18/article-8678/g20-provides-setting-for-new-nuclear-agreements/",
-    "timestamp": "2026-12-18T20:12:39Z",
+    "url": "https://www.ans.org/news/2026-12-21/article-8680/oklo-and-lightbridge-expand-mou-to-cover-fuel-recycling-testing/",
+    "timestamp": "2026-12-21T15:41:13Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-18/article-8678/g20-provides-setting-for-new-nuclear-agreements/"
+      "https://www.ans.org/news/2026-12-21/article-8680/oklo-and-lightbridge-expand-mou-to-cover-fuel-recycling-testing/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -40,86 +40,88 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-18T20:12:39Z",
-    "id": "energy-38c44de8e63b61bd"
+    "data_as_of": "2026-12-21T15:41:13Z",
+    "id": "energy-f5da945c9d39a550"
   },
   {
-    "title": "MARVEL microreactor goes critical",
-    "summary": "The Microreactor Applications Research Validation and Evaluation (MARVEL) microreactor reached criticality at 7:46 p.m. (EST) yesterday at Idaho National Laboratory’s Transient Reactor Test (TREAT) facility. “Reaching criticality is the moment a reactor becomes real, and this milestone opens the door to MARVEL’s next phase of testing,” said Jess Gehin, associate laboratory director for nuclear science and technology at INL. “The reactor will provide industry with a flexible test bed for technologies such as autonomous control, remote monitoring, and process heat.”",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-18/article-8677/marvel-microreactor-goes-critical/",
-    "timestamp": "2026-12-18T18:12:07Z",
+    "title": "EIF at 25: Entergy Texas supports environmentally friendly lighting at Girl Scout camps",
+    "summary": "Entergy’s grants funded the conversion of camps’ legacy fluorescent lights to environment- and budget-friendly light-emitting diodes. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/eif-at-25-entergy-texas-supports-environmentally-friendly-lighting-at-girl-scout-camps",
+    "timestamp": "2026-12-21T14:00:13Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-18/article-8677/marvel-microreactor-goes-critical/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-18T18:12:07Z",
-    "id": "energy-5e0b553baf11234e"
-  },
-  {
-    "title": "ISO-NE issues winter Wholesale Markets Project Plan update",
-    "summary": "The plan lists the status of 19 markets-related projects. The post ISO-NE issues winter Wholesale Markets Project Plan update appeared first on ISO Newswire.",
-    "source": "ISO Newswire",
-    "url": "https://isonewswire.com/2026/12/18/iso-ne-issues-winter-wholesale-markets-project-plan-update/",
-    "timestamp": "2026-12-18T14:23:32Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://isonewswire.com/2026/12/18/iso-ne-issues-winter-wholesale-markets-project-plan-update/"
+      "https://www.entergy.com/blog/eif-at-25-entergy-texas-supports-environmentally-friendly-lighting-at-girl-scout-camps"
     ],
     "source_tier": "primary",
     "primary_source": true,
     "entities": [
-      "ISO New England",
-      "ISO-NE"
+      "Entergy"
     ],
-    "data_as_of": "2026-12-18T14:23:32Z",
-    "id": "energy-b4175c786c02df33"
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-21T14:00:13Z",
+    "id": "energy-1b9bcad4ca75a507"
   },
   {
-    "title": "Bottom Section Of Steel Containment Vessel Installed At China’s Bailong-2",
-    "summary": "The bottom section of the steel containment vessel has been installed at Unit 2 of the Bailong nuclear power station under construction in southern China, according to owner State Power Investment Corporation (Spic). Spic said in a statement that the lifting operation took place on 9 December and marked the start of construction of the main structure of the reactor building. The component, known as the containment vessel bottom head, has an internal diameter of about 39.6 metres at its upper edge and a total lifting weight of about 778 tonnes.",
+    "title": "Xcimer explores pilot plant siting with Colorado utility",
+    "summary": "On Wednesday, Xcimer Energy announced it had signed a memorandum of understanding with the Platte River Power Authority (PRPA) to explore the construction and operation of a fusion power plant to supply electricity to PRPA at its Rawhide Energy Station near Fort Collins, Colo. “To meet our timelines, we need to start engineering and permitting for the specific site . . within the next year, and so selecting the site is critically important. This MOU is one of the first steps towards downselecting from several states and determining a final siting decision,” Alexander Valys, cofounder and president of Xcimer, told Nuclear News.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-21/article-8679/xcimer-explores-pilot-plant-siting-with-colorado-utility/",
+    "timestamp": "2026-12-21T13:05:46Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-21/article-8679/xcimer-explores-pilot-plant-siting-with-colorado-utility/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-21T13:05:46Z",
+    "id": "energy-666c181b20865146"
+  },
+  {
+    "title": "Second Steam Generator Installed At India’s Kudankulam-5",
+    "summary": "The second of four steam generators has been installed at Unit 5 of the Kudankulam nuclear power station under construction in the southern Indian state of Tamil Nadu, state-owned Nuclear Power Corporation of India Limited (NPCIL) said. The company said that the installation followed that of the first steam generator about two weeks earlier. Each steam generator weighs about 340 tonnes, measures more than 14 metres in length and four metres in diameter and contains about 11,000 stainless steel heat exchange tubes.",
     "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/bottom-section-of-steel-containment-vessel-installed-at-china-s-bailong-2-12-5-2026",
-    "timestamp": "2026-12-18T09:33:12Z",
+    "url": "https://www.nucnet.org/news/second-steam-generator-installed-at-india-s-kudankulam-5-12-1-2026",
+    "timestamp": "2026-12-21T10:14:28Z",
     "topic": "Energy",
     "category": "Nuclear Technology",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.nucnet.org/news/bottom-section-of-steel-containment-vessel-installed-at-china-s-bailong-2-12-5-2026"
+      "https://www.nucnet.org/news/second-steam-generator-installed-at-india-s-kudankulam-5-12-1-2026"
     ],
     "source_tier": "trade",
     "primary_source": false,
     "entities": [
       "NucNet"
     ],
-    "data_as_of": "2026-12-18T09:33:12Z",
-    "id": "energy-151e7eab7ff795d1"
+    "data_as_of": "2026-12-21T10:14:28Z",
+    "id": "energy-7f2be02d70eab863"
   },
   {
-    "title": "Reliability improvements accelerate in Attala County",
-    "summary": "Earlier this year, Entergy Mississippi customers in Attala County shared their concerns about reliability in the area. We listened and, as we approach the end of the year, wanted to share with you a summary of our progress through our Attala County reliability improvement plan. Source",
+    "title": "A message to our Attala County customers from Haley Fisackerly, president and CEO, Entergy Mississippi",
+    "summary": "As we are nearing the end of the year, we want to thank you, our Attala County customers, for your partnership and patience as we advance our comprehensive reliability improvement efforts in your county. Source",
     "source": "Entergy",
-    "url": "https://www.entergy.com/news/reliability-improvements-accelerate-in-attala-county",
-    "timestamp": "2026-12-18T07:19:06Z",
+    "url": "https://www.entergy.com/news/a-message-to-our-attala-county-customers-from-haley-fisackerly-president-and-ceo-entergy-mississippi",
+    "timestamp": "2026-12-20T03:33:01Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/news/reliability-improvements-accelerate-in-attala-county"
+      "https://www.entergy.com/news/a-message-to-our-attala-county-customers-from-haley-fisackerly-president-and-ceo-entergy-mississippi"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -129,55 +131,7 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-18T07:19:06Z",
-    "id": "energy-1c25b9b6c69f5a1c"
-  },
-  {
-    "title": "Entergy earns EEI recognition for outstanding customer engagement",
-    "summary": "EEI selected Entergy as one of five electric companies to receive the 2026 National Key Accounts Award for Outstanding Customer Engagement for its work to build strong relationships with its commercial customers and provide them with exceptional service. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/entergy-earns-eei-recognition-for-outstanding-customer-engagement",
-    "timestamp": "2026-12-17T18:58:44Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/entergy-earns-eei-recognition-for-outstanding-customer-engagement"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-17T18:58:44Z",
-    "id": "energy-6f30e8dd3ccb4e44"
-  },
-  {
-    "title": "Entergy Texas declares quarterly dividend on preferred stock",
-    "summary": "The Entergy Texas, Inc. board of directors has declared a quarterly dividend payment of $0.3359375 per share on its Series A Preferred Stock. The dividend is payable Jan. 15, 2027, to shareholders of record as of Jan. 4, 2027. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/news/entergy-texas-declares-quarterly-dividend-on-preferred-stock-10",
-    "timestamp": "2026-12-17T17:07:07Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/news/entergy-texas-declares-quarterly-dividend-on-preferred-stock-10"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-17T17:07:07Z",
-    "id": "energy-b0f047e3db67265b"
+    "data_as_of": "2026-12-20T03:33:01Z",
+    "id": "energy-8cafc65d01e0c2bd"
   }
 ]
