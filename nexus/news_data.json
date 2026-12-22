@@ -1,16 +1,16 @@
 [
   {
-    "title": "Strengthening weapons-grade HEU detection: An LEU nuclear fuel cycle case study",
-    "summary": "The diversion of uranium by nefarious actors and the illicit trafficking of weapons-grade high-enriched uranium pose grave threats to security around the world. WGHEU materials (defined as uranium enriched to >90 percent uranium-235) in the wrong hands could result in catastrophic impacts through acts of terrorism, for example. For decades, nonproliferation treaties and national and international institutions have sought to counter the threat by securing or reducing HEU inventories around the world, developing alternatives to HEU, and improving radiation detection systems to detect HEU at facilities that process it and in transit, such as at border crossings and ports.",
+    "title": "ORNL researchers use machine learning to analyze MSR fuel component",
+    "summary": "In a boost for the development of commercially viable molten salt reactors, a team led by scientists from Oak Ridge National Laboratory has used simulations on the Oak Ridge Leadership Computing Facility’s Frontier supercomputer to produce “the most accurate description yet” of the atomic structure of molten thorium tetrachloride (ThCl4). The findings, which subsequently were validated by Raman spectroscopic analysis, are important for MSR development, because ThCl4 is being investigated as a potential component of fuels for MSRs.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-21/article-8606/strengthening-weaponsgrade-heu-detection-an-leu-nuclear-fuel-cycle-case-study/",
-    "timestamp": "2026-12-21T18:01:56Z",
+    "url": "https://www.ans.org/news/2026-12-22/article-8691/ornl-researchers-use-machine-learning-to-analyze-msr-fuel-component/",
+    "timestamp": "2026-12-22T15:27:53Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-21/article-8606/strengthening-weaponsgrade-heu-detection-an-leu-nuclear-fuel-cycle-case-study/"
+      "https://www.ans.org/news/2026-12-22/article-8691/ornl-researchers-use-machine-learning-to-analyze-msr-fuel-component/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,21 +18,45 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-21T18:01:56Z",
-    "id": "energy-be1c4b3a1690ec8d"
+    "data_as_of": "2026-12-22T15:27:53Z",
+    "id": "energy-2871e6885f4b06bd"
   },
   {
-    "title": "Oklo and Lightbridge expand MOU to cover fuel recycling, testing",
-    "summary": "Oklo and Lightbridge announced on December 17 that they have updated their memorandum of understanding, which they originally signed in January 2025. Among its proposals, the new arrangement calls for the companies to explore pathways for Oklo to supply Lightbridge with uranium for fuel fabrication via Oklo’s proposed recycling facility. It also allows Lightbridge to test its fuel in Oklo’s test reactor and potentially supply fuel for Oklo’s planned isotope production reactors.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-21/article-8680/oklo-and-lightbridge-expand-mou-to-cover-fuel-recycling-testing/",
-    "timestamp": "2026-12-21T15:41:13Z",
+    "title": "Entergy Arkansas helps deliver the gift of warmth to Little Rock students",
+    "summary": "A warm winter coat can mean more than protection from the cold. For a child, it can mean a comfortable walk to school, a chance to enjoy playing outside and a reminder that their community cares about them. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/entergy-arkansas-helps-deliver-the-gift-of-warmth-to-little-rock-students",
+    "timestamp": "2026-12-22T14:35:47Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-21/article-8680/oklo-and-lightbridge-expand-mou-to-cover-fuel-recycling-testing/"
+      "https://www.entergy.com/blog/entergy-arkansas-helps-deliver-the-gift-of-warmth-to-little-rock-students"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-22T14:35:47Z",
+    "id": "energy-bc66c48356afb3eb"
+  },
+  {
+    "title": "A year for the books",
+    "summary": "Mark Peterspresident@ans.org Naturally, December is a time to reflect on the past 12 months. As we approach the start of a new year, the nuclear community in particular has a lot to reflect on. There were the attention-­grabbing headlines: five very small reactors going critical, five states seriously considering partnering with the Department of Energy on the front and back ends of the fuel cycle, and bold plans for 10 new gigawatt-­scale reactors. There were other stories that were no less important. The Army selected its partners for the Janus Program, the Nuclear Regulatory Commission continued working on the most significant overhaul of its rules and regulations in its 51-­year history, and the tech industry struck dozens of partnerships with nuclear operators and start-­ups alike on everything from uprates to plant restarts to potential new builds. This list does not even begin to comprehensively recap the noteworthy developments of the past year.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-22/article-8602/a-year-for-the-books/",
+    "timestamp": "2026-12-22T13:27:48Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-22/article-8602/a-year-for-the-books/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -40,8 +64,51 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-21T15:41:13Z",
-    "id": "energy-f5da945c9d39a550"
+    "data_as_of": "2026-12-22T13:27:48Z",
+    "id": "energy-2a89b34d174ae0d3"
+  },
+  {
+    "title": "EDF Awards €12 Billion Contract For Construction Of Six EPR2 Nuclear Power Plants",
+    "summary": "France’s state power company EDF has awarded a €12bn ($12.8bn) civil engineering contract for the construction of six EPR2 reactors to the NEXEN-EPR2 consortium. The consortium comprises of Eiffage Génie Civil, Bouygues Travaux Publics, Vinci Construction Grands Projets, NGE Génie Civil and Razel-Bec. The contract is for the execution of the main civil engineering works for three pairs of EPR2 reactors at the existing Penly, Gravelines and Bugey nuclear power plant sites. Each site will have two EPR2 units.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/edf-awards-eur12-billion-contract-for-construction-of-six-epr2-nuclear-power-plants-12-2-2026",
+    "timestamp": "2026-12-22T09:57:31Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/edf-awards-eur12-billion-contract-for-construction-of-six-epr2-nuclear-power-plants-12-2-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-22T09:57:31Z",
+    "id": "energy-0ebe6cb2982b1475"
+  },
+  {
+    "title": "X-energy to explore siting Xe-100 plants in Pennsylvania, western U.S.",
+    "summary": "X-energy has its sights set on more locations for its Xe-100 reactor, according to a pair of recent announcements. On Monday, the reactor developer stated that it had reached a joint development agreement (JDA) with Amazon and Vistra to determine the feasibility of a new nuclear facility of 12 Xe-100s at Vistra’s Beaver Valley plant in Shippingport, Pa., a project that Amazon would cofund. Such a plant would generate up to 960 MW of new nuclear capacity for the PJM Interconnection area.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-21/article-8690/xenergy-to-explore-siting-xe100-plants-in-pennsylvania-western-us/",
+    "timestamp": "2026-12-21T21:24:37Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-21/article-8690/xenergy-to-explore-siting-xe100-plants-in-pennsylvania-western-us/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-21T21:24:37Z",
+    "id": "energy-30d120517e20fc75"
   },
   {
     "title": "EIF at 25: Entergy Texas supports environmentally friendly lighting at Girl Scout camps",
@@ -66,28 +133,6 @@
     ],
     "data_as_of": "2026-12-21T14:00:13Z",
     "id": "energy-1b9bcad4ca75a507"
-  },
-  {
-    "title": "Xcimer explores pilot plant siting with Colorado utility",
-    "summary": "On Wednesday, Xcimer Energy announced it had signed a memorandum of understanding with the Platte River Power Authority (PRPA) to explore the construction and operation of a fusion power plant to supply electricity to PRPA at its Rawhide Energy Station near Fort Collins, Colo. “To meet our timelines, we need to start engineering and permitting for the specific site . . within the next year, and so selecting the site is critically important. This MOU is one of the first steps towards downselecting from several states and determining a final siting decision,” Alexander Valys, cofounder and president of Xcimer, told Nuclear News.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-21/article-8679/xcimer-explores-pilot-plant-siting-with-colorado-utility/",
-    "timestamp": "2026-12-21T13:05:46Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-21/article-8679/xcimer-explores-pilot-plant-siting-with-colorado-utility/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-21T13:05:46Z",
-    "id": "energy-666c181b20865146"
   },
   {
     "title": "Second Steam Generator Installed At India’s Kudankulam-5",
