@@ -1,16 +1,16 @@
 [
   {
-    "title": "ORNL researchers use machine learning to analyze MSR fuel component",
-    "summary": "In a boost for the development of commercially viable molten salt reactors, a team led by scientists from Oak Ridge National Laboratory has used simulations on the Oak Ridge Leadership Computing Facility’s Frontier supercomputer to produce “the most accurate description yet” of the atomic structure of molten thorium tetrachloride (ThCl4). The findings, which subsequently were validated by Raman spectroscopic analysis, are important for MSR development, because ThCl4 is being investigated as a potential component of fuels for MSRs.",
+    "title": "Taipower eyes Kuosheng restart",
+    "summary": "The potential return of nuclear power to Taiwan continues to gain momentum as one of the country’s shuttered power plants may come back on line. According to multiple news outlets, on December 18, Taiwan Power Co. (Taipower) submitted a plan to Taiwan’s Nuclear Safety Commission to restart the two-unit Kuosheng plant and renew its license accordingly. A Yahoo! Finance Taiwan report noted that the submission of a plan does not guarantee a restart. Taipower said the review process is conducted according to Taiwanese law.",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-22/article-8691/ornl-researchers-use-machine-learning-to-analyze-msr-fuel-component/",
-    "timestamp": "2026-12-22T15:27:53Z",
+    "url": "https://www.ans.org/news/2026-12-23/article-8695/taipower-eyes-kuosheng-restart/",
+    "timestamp": "2026-12-23T16:45:37Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-22/article-8691/ornl-researchers-use-machine-learning-to-analyze-msr-fuel-component/"
+      "https://www.ans.org/news/2026-12-23/article-8695/taipower-eyes-kuosheng-restart/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -18,88 +18,42 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-22T15:27:53Z",
-    "id": "energy-2871e6885f4b06bd"
+    "data_as_of": "2026-12-23T16:45:37Z",
+    "id": "energy-c466a64ad1f3ace3"
   },
   {
-    "title": "Entergy Arkansas helps deliver the gift of warmth to Little Rock students",
-    "summary": "A warm winter coat can mean more than protection from the cold. For a child, it can mean a comfortable walk to school, a chance to enjoy playing outside and a reminder that their community cares about them. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/entergy-arkansas-helps-deliver-the-gift-of-warmth-to-little-rock-students",
-    "timestamp": "2026-12-22T14:35:47Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/entergy-arkansas-helps-deliver-the-gift-of-warmth-to-little-rock-students"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-22T14:35:47Z",
-    "id": "energy-bc66c48356afb3eb"
-  },
-  {
-    "title": "A year for the books",
-    "summary": "Mark Peterspresident@ans.org Naturally, December is a time to reflect on the past 12 months. As we approach the start of a new year, the nuclear community in particular has a lot to reflect on. There were the attention-­grabbing headlines: five very small reactors going critical, five states seriously considering partnering with the Department of Energy on the front and back ends of the fuel cycle, and bold plans for 10 new gigawatt-­scale reactors. There were other stories that were no less important. The Army selected its partners for the Janus Program, the Nuclear Regulatory Commission continued working on the most significant overhaul of its rules and regulations in its 51-­year history, and the tech industry struck dozens of partnerships with nuclear operators and start-­ups alike on everything from uprates to plant restarts to potential new builds. This list does not even begin to comprehensively recap the noteworthy developments of the past year.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-22/article-8602/a-year-for-the-books/",
-    "timestamp": "2026-12-22T13:27:48Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-22/article-8602/a-year-for-the-books/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-22T13:27:48Z",
-    "id": "energy-2a89b34d174ae0d3"
-  },
-  {
-    "title": "EDF Awards €12 Billion Contract For Construction Of Six EPR2 Nuclear Power Plants",
-    "summary": "France’s state power company EDF has awarded a €12bn ($12.8bn) civil engineering contract for the construction of six EPR2 reactors to the NEXEN-EPR2 consortium. The consortium comprises of Eiffage Génie Civil, Bouygues Travaux Publics, Vinci Construction Grands Projets, NGE Génie Civil and Razel-Bec. The contract is for the execution of the main civil engineering works for three pairs of EPR2 reactors at the existing Penly, Gravelines and Bugey nuclear power plant sites. Each site will have two EPR2 units.",
+    "title": "Dutch Government Finalises €115 Million Acquisition Of Borssele Nuclear Plant Share",
+    "summary": "The Dutch government has finalised its acquisition of 70% of EPZ, operator of the Borssele nuclear power station in Zeeland, for €115.7m ($123.7m). The shares, bought from Zeeuwse Energie Houdstermaatschappij (ZEH Energy), were transferred to state-owned entity NEO NL, giving the state an indirect majority stake. German energy company RWE retains the remaining 30%. The sellers – the Province of Zeeland and Zeeland municipalities – had said they saw no role for themselves in extending Borssele’s operating life. The province had warned that Borssele would otherwise have to close.",
     "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/edf-awards-eur12-billion-contract-for-construction-of-six-epr2-nuclear-power-plants-12-2-2026",
-    "timestamp": "2026-12-22T09:57:31Z",
+    "url": "https://www.nucnet.org/news/dutch-government-finalises-eur115-million-acquisition-of-borssele-nuclear-plant-share-12-3-2026",
+    "timestamp": "2026-12-23T13:30:26Z",
     "topic": "Energy",
     "category": "Nuclear Technology",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.nucnet.org/news/edf-awards-eur12-billion-contract-for-construction-of-six-epr2-nuclear-power-plants-12-2-2026"
+      "https://www.nucnet.org/news/dutch-government-finalises-eur115-million-acquisition-of-borssele-nuclear-plant-share-12-3-2026"
     ],
     "source_tier": "trade",
     "primary_source": false,
     "entities": [
       "NucNet"
     ],
-    "data_as_of": "2026-12-22T09:57:31Z",
-    "id": "energy-0ebe6cb2982b1475"
+    "data_as_of": "2026-12-23T13:30:26Z",
+    "id": "energy-b3c1addbb61a0e2d"
   },
   {
-    "title": "X-energy to explore siting Xe-100 plants in Pennsylvania, western U.S.",
-    "summary": "X-energy has its sights set on more locations for its Xe-100 reactor, according to a pair of recent announcements. On Monday, the reactor developer stated that it had reached a joint development agreement (JDA) with Amazon and Vistra to determine the feasibility of a new nuclear facility of 12 Xe-100s at Vistra’s Beaver Valley plant in Shippingport, Pa., a project that Amazon would cofund. Such a plant would generate up to 960 MW of new nuclear capacity for the PJM Interconnection area.",
+    "title": "Swiss researchers develop theory to explain L–H transition in tokamaks",
+    "summary": "A team of scientists at the Swiss Plasma Center (SPC) of the École Polytechnique Fédérale de Lausanne (EPFL) in Lausanne, Switzerland, has developed a theory addressing decades-old questions about how fusion plasmas enter a state of improved energy confinement. This state is the “L–H transition” in tokamaks, when low plasma confinement (L-mode) changes to high plasma confinement (H-mode).",
     "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-21/article-8690/xenergy-to-explore-siting-xe100-plants-in-pennsylvania-western-us/",
-    "timestamp": "2026-12-21T21:24:37Z",
+    "url": "https://www.ans.org/news/2026-12-23/article-8694/swiss-researchers-develop-theory-to-explain-lh-transition-in-tokamaks/",
+    "timestamp": "2026-12-23T13:13:26Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-21/article-8690/xenergy-to-explore-siting-xe100-plants-in-pennsylvania-western-us/"
+      "https://www.ans.org/news/2026-12-23/article-8694/swiss-researchers-develop-theory-to-explain-lh-transition-in-tokamaks/"
     ],
     "source_tier": "trade",
     "primary_source": false,
@@ -107,66 +61,63 @@
       "American Nuclear Society",
       "ANS"
     ],
-    "data_as_of": "2026-12-21T21:24:37Z",
-    "id": "energy-30d120517e20fc75"
+    "data_as_of": "2026-12-23T13:13:26Z",
+    "id": "energy-3cb53e7281533e30"
   },
   {
-    "title": "EIF at 25: Entergy Texas supports environmentally friendly lighting at Girl Scout camps",
-    "summary": "Entergy’s grants funded the conversion of camps’ legacy fluorescent lights to environment- and budget-friendly light-emitting diodes. Source",
-    "source": "Entergy",
-    "url": "https://www.entergy.com/blog/eif-at-25-entergy-texas-supports-environmentally-friendly-lighting-at-girl-scout-camps",
-    "timestamp": "2026-12-21T14:00:13Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.entergy.com/blog/eif-at-25-entergy-texas-supports-environmentally-friendly-lighting-at-girl-scout-camps"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "Entergy"
-    ],
-    "tickers": [
-      "ETR"
-    ],
-    "data_as_of": "2026-12-21T14:00:13Z",
-    "id": "energy-1b9bcad4ca75a507"
-  },
-  {
-    "title": "Second Steam Generator Installed At India’s Kudankulam-5",
-    "summary": "The second of four steam generators has been installed at Unit 5 of the Kudankulam nuclear power station under construction in the southern Indian state of Tamil Nadu, state-owned Nuclear Power Corporation of India Limited (NPCIL) said. The company said that the installation followed that of the first steam generator about two weeks earlier. Each steam generator weighs about 340 tonnes, measures more than 14 metres in length and four metres in diameter and contains about 11,000 stainless steel heat exchange tubes.",
+    "title": "Taiwan’s Taipower Submits Formal Plan To Restart Kuosheng Reactors",
+    "summary": "Taiwan’s state-owned electricity provider has submitted a formal plan to restart the Kuosheng nuclear power station, marking another step towards reversing the island’s longstanding nuclear phaseout policy amid concerns over energy security and rising electricity demand. Taiwan Power Co, known as Taipower, submitted the proposal to the Nuclear Safety Commission (NSC) on 18 December, seeking regulatory approval to reactivate the facility, about 30 km northeast of the capital Taipei. The application came less than three weeks after voters approved the reversal of Taiwan’s “nuclear-free homeland” policy.",
     "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/second-steam-generator-installed-at-india-s-kudankulam-5-12-1-2026",
-    "timestamp": "2026-12-21T10:14:28Z",
+    "url": "https://www.nucnet.org/news/taiwan-s-taipower-submits-formal-plan-to-restart-kuosheng-reactors-12-3-2026",
+    "timestamp": "2026-12-23T11:05:14Z",
     "topic": "Energy",
     "category": "Nuclear Technology",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.nucnet.org/news/second-steam-generator-installed-at-india-s-kudankulam-5-12-1-2026"
+      "https://www.nucnet.org/news/taiwan-s-taipower-submits-formal-plan-to-restart-kuosheng-reactors-12-3-2026"
     ],
     "source_tier": "trade",
     "primary_source": false,
     "entities": [
       "NucNet"
     ],
-    "data_as_of": "2026-12-21T10:14:28Z",
-    "id": "energy-7f2be02d70eab863"
+    "data_as_of": "2026-12-23T11:05:14Z",
+    "id": "energy-4f63f86855329bd2"
   },
   {
-    "title": "A message to our Attala County customers from Haley Fisackerly, president and CEO, Entergy Mississippi",
-    "summary": "As we are nearing the end of the year, we want to thank you, our Attala County customers, for your partnership and patience as we advance our comprehensive reliability improvement efforts in your county. Source",
+    "title": "European Commission Approves State Aid For Two New Nuclear Reactors In Czech Republic",
+    "summary": "The European Commission on 22 December approved Czech government support for the construction and operation of two new large-scale nuclear power reactors at the Dukovany nuclear power station. The project, with estimated construction costs reported at €23bn-€30bn ($24.5bn-$32bn), will add more than 1,900 MW of low-carbon electricity generation capacity and will contribute to the decarbonisation of the Czech Republic’s electricity sector and to the security of electricity supply, the commission said in a statement. The project comprises two new APR1000 pressurised water reactor units at Dukovany, in the southern Czech Republic, about 50 km from the border with Austria. The reactors will be supplied by South Korea’s Korea Hydro & Nuclear Power.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/european-commission-approves-state-aid-for-two-new-nuclear-reactors-in-czech-republic-12-3-2026",
+    "timestamp": "2026-12-23T09:59:03Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/european-commission-approves-state-aid-for-two-new-nuclear-reactors-in-czech-republic-12-3-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-23T09:59:03Z",
+    "id": "energy-219356f7e34f190e"
+  },
+  {
+    "title": "Giving back: Entergy grants and volunteers brighten the holiday season",
+    "summary": "From grants and volunteerism to food and toy drives, see how Entergy Mississippi is helping build stronger communities during the holidays and year-round. Source",
     "source": "Entergy",
-    "url": "https://www.entergy.com/news/a-message-to-our-attala-county-customers-from-haley-fisackerly-president-and-ceo-entergy-mississippi",
-    "timestamp": "2026-12-20T03:33:01Z",
+    "url": "https://www.entergy.com/blog/giving-back-entergy-grants-and-volunteers-brighten-the-holiday-season",
+    "timestamp": "2026-12-22T23:48:29Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.entergy.com/news/a-message-to-our-attala-county-customers-from-haley-fisackerly-president-and-ceo-entergy-mississippi"
+      "https://www.entergy.com/blog/giving-back-entergy-grants-and-volunteers-brighten-the-holiday-season"
     ],
     "source_tier": "primary",
     "primary_source": true,
@@ -176,7 +127,77 @@
     "tickers": [
       "ETR"
     ],
-    "data_as_of": "2026-12-20T03:33:01Z",
-    "id": "energy-8cafc65d01e0c2bd"
+    "data_as_of": "2026-12-22T23:48:29Z",
+    "id": "energy-a03cf00ac9724ced"
+  },
+  {
+    "title": "Entergy New Orleans’ Operation Secret Santa brings holiday cheer and financial relief to customers",
+    "summary": "Entergy New Orleans is making the holiday season a little brighter for customers through its annual Operation Secret Santa initiative. It has carried on this holiday tradition for the past 10 years. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/entergy-new-orleans-operation-secret-santa-brings-holiday-cheer-and-financial-relief-to-customers",
+    "timestamp": "2026-12-22T23:00:14Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/entergy-new-orleans-operation-secret-santa-brings-holiday-cheer-and-financial-relief-to-customers"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-22T23:00:14Z",
+    "id": "energy-72a915df1bdbff38"
+  },
+  {
+    "title": "DOE proposes removing, replacing ALARA",
+    "summary": "p.p1 {margin: 0.0px 0.0px 8.0px 0.0px; font: 10.0px Verdana; color: #000000} The Department of Energy has issued a notice of proposed rulemaking stating its intent to update its regulations covering limits for radiation exposure. The most notable proffered change is the removal of the long-standing “as low as reasonably achievable” (ALARA) principle from 10 CFR Part 835 and related rules governing exposure limits. In its place, the DOE is seeking to implement a graded approach to radiation dosages that allows for more stringent protections to be enacted when an individual approaches a regulatory limit, as opposed to requiring the strictest protections at all times.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-22/article-8693/doe-proposes-removing-replacing-alara/",
+    "timestamp": "2026-12-22T21:50:02Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-22/article-8693/doe-proposes-removing-replacing-alara/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-22T21:50:02Z",
+    "id": "energy-cf35e30a54e64ea0"
+  },
+  {
+    "title": "More than 860 miles and counting: How Entergy Mississippi is strengthening reliability in Attala County",
+    "summary": "Entergy Mississippi has accelerated work throughout Attala County to address known reliability risks and identify future concerns before they cause outages. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/more-than-860-miles-and-counting-how-entergy-mississippi-is-strengthening-reliability-in-attala-county",
+    "timestamp": "2026-12-22T19:01:22Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/more-than-860-miles-and-counting-how-entergy-mississippi-is-strengthening-reliability-in-attala-county"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-22T19:01:22Z",
+    "id": "energy-8b3597b86b176989"
   }
 ]
