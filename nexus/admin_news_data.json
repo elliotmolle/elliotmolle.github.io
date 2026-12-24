@@ -1,147 +1,219 @@
 [
   {
-    "title": "13 Biggest Canceled Live-Service Games in 2026",
-    "summary": "Publishers pulled the plug on dozens of live-service games in 2026, like Highguard and Anthem.",
+    "title": "The Best Video Game Vampires of 2026, Ranked",
+    "summary": "Vampires were everywhere in video games in 2026. Here are the best video game vampires of 2026.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/live-service-games-canceled-in-2026/",
-    "timestamp": "2026-12-23T17:00:19Z",
+    "url": "https://www.polygon.com/best-video-game-vampires-2026/",
+    "timestamp": "2026-12-24T17:01:19Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/live-service-games-canceled-in-2026/"
+      "https://www.polygon.com/best-video-game-vampires-2026/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-23T17:00:19Z",
-    "id": "energy-0fab196966fc3bba"
+    "data_as_of": "2026-12-24T17:01:19Z",
+    "id": "energy-79b14ca902014db2"
   },
   {
-    "title": "Avengers: Doomsday Directors Officially Address Rumors of Director’s Cut",
-    "summary": "Avengers: Doomsday directors reveal there won’t be a director’s cut ahead of Secret Wars",
+    "title": "The 25 Best PS5 Games in 2026",
+    "summary": "What are the best PlayStation 5 games? From GTA 6 to Star Wars: Galactic Racer, here are our favorite games to play on the Sony PS5.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/",
-    "timestamp": "2026-12-23T16:52:39Z",
+    "url": "https://www.polygon.com/best-ps5-playstation-5-games-dec-2026/",
+    "timestamp": "2026-12-24T16:28:09Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/avengers-doomdsay-directors-cut-russo-brothers-marvel/"
+      "https://www.polygon.com/best-ps5-playstation-5-games-dec-2026/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-23T16:52:39Z",
-    "id": "energy-fd19b719642a5bb8"
+    "data_as_of": "2026-12-24T16:28:09Z",
+    "id": "energy-2783501fcfb56e4b"
   },
   {
-    "title": "The Zelda Movie Trailer Might Have Just Teased One Of The Series’ Coolest Mechanics",
-    "summary": "Links between worlds",
+    "title": "Noah-Benedikt Hahn turned his 1894 Blüthner grand piano into a FREE plugin",
+    "summary": "You can download 1894 Salon Grand Piano, a piano plugin sampled from Noah-Benedikt Hahn’s restored Blüthner Model 6, completely free of charge, without the usual hassle of registering or entering a license key. I’d like to thank Noah for sharing his piano with the BPB audience in our community section. It’s a very nice Christmas [...] View post: Noah-Benedikt Hahn turned his 1894 Blüthner grand piano into a FREE plugin",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/24/1894-salon-grand-piano/",
+    "timestamp": "2026-12-24T16:16:14Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/24/1894-salon-grand-piano/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-24T16:16:14Z",
+    "id": "energy-9dca45c2ad960fc0"
+  },
+  {
+    "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51039208",
+    "timestamp": "2026-12-24T15:58:39Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://news.ycombinator.com/item?id=51039208"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-24T15:58:39Z",
+    "id": "energy-e665d6babf7c82e2"
+  },
+  {
+    "title": "Merry Christmas!",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51039205",
+    "timestamp": "2026-12-24T15:58:26Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://news.ycombinator.com/item?id=51039205"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-24T15:58:26Z",
+    "id": "energy-f2c46751d26b8274"
+  },
+  {
+    "title": "Fracture Sounds releases Blueprint: Angelic Choir: a FREE vocal ensemble for Kontakt 8 Player",
+    "summary": "Developer Fracture Sounds has released Blueprint: Angelic Choir, a free vocal ensemble for Kontakt 8 Player. I’m running out of ways to say how much I love Fracture Sounds’ Blueprint series without sounding like a shady salesman trying to bamboozle you out of your last dollar. My only saving grace is that the Blueprint series is [...] View post: Fracture Sounds releases Blueprint: Angelic Choir: a FREE vocal ensemble for Kontakt 8 Player",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/24/fracture-sounds-blueprint-angelic-choir/",
+    "timestamp": "2026-12-24T15:49:50Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/24/fracture-sounds-blueprint-angelic-choir/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-24T15:49:50Z",
+    "id": "energy-b0906083e0aa338e"
+  },
+  {
+    "title": "The Hackintosh Is Back",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+    "timestamp": "2026-12-24T15:42:51Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-24T15:42:51Z",
+    "id": "energy-90f6321a392fb863"
+  },
+  {
+    "title": "Karanyi Sounds is giving away its Polyscape Analogue MK2 synth for FREE",
+    "summary": "Coupon code AnalogueXmas gets you Karanyi Sounds’ Polyscape Analogue MK2 synthesizer for free this Christmas. The number of freebies we’ve received this holiday season is getting out of control (not that I’m complaining). If you already own the original Polyscape Analogue, you can skip the $9 upgrade offer. The coupon works on the full version [...] View post: Karanyi Sounds is giving away its Polyscape Analogue MK2 synth for FREE",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/",
+    "timestamp": "2026-12-24T15:34:35Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/24/karanyi-sounds-polyscape-analogue-mk2/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-24T15:34:35Z",
+    "id": "energy-00321fae1c324fee"
+  },
+  {
+    "title": "Do This One Important Thing Before Gifting A Video Game Console On Christmas",
+    "summary": "Get things ready ahead of time",
     "source": "Kotaku",
-    "url": "https://kotaku.com/the-zelda-movie-trailer-might-have-just-teased-one-of-the-series-coolest-mechanics-2001012963",
-    "timestamp": "2026-12-23T16:30:26Z",
+    "url": "https://kotaku.com/do-this-one-important-thing-before-gifting-a-video-game-console-on-christmas-2001013036",
+    "timestamp": "2026-12-24T15:30:40Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/the-zelda-movie-trailer-might-have-just-teased-one-of-the-series-coolest-mechanics-2001012963"
+      "https://kotaku.com/do-this-one-important-thing-before-gifting-a-video-game-console-on-christmas-2001013036"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-23T16:30:26Z",
-    "id": "energy-cd56d921f92c4994"
+    "data_as_of": "2026-12-24T15:30:40Z",
+    "id": "energy-dcc76ce76599736d"
   },
   {
-    "title": "How to breed flowers in Petit Planet",
-    "summary": "Here's everything you need to know about crossbreeding flowers in Petit Planet, including the breeding combinations and ideal layout.",
+    "title": "26 Years Later, ‘Avengers: Doomsday’ Finally Does James Marsden’s Cyclops Justice",
+    "summary": "Avengers: Doomsday finally gives James Marsden the Cyclops he was always meant to play — a true leader, decades after the X-Men movies sidelined him",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/petit-planet-flower-layout-crossbreeding-combinations/",
-    "timestamp": "2026-12-23T16:29:32Z",
+    "url": "https://www.polygon.com/avengers-doomsday-james-marsden-cyclops/",
+    "timestamp": "2026-12-24T15:00:17Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/petit-planet-flower-layout-crossbreeding-combinations/"
+      "https://www.polygon.com/avengers-doomsday-james-marsden-cyclops/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-23T16:29:32Z",
-    "id": "energy-c49f1ddb97682848"
+    "data_as_of": "2026-12-24T15:00:17Z",
+    "id": "energy-204e857df483b2ae"
   },
   {
-    "title": "Beating optimized CUDA by 18% with ordinary Rust",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
-    "timestamp": "2026-12-23T16:29:20Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-23T16:29:20Z",
-    "id": "energy-7abc10aab6578dbc"
-  },
-  {
-    "title": "OpenAI also becomes unusable – what next?",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=51025085",
-    "timestamp": "2026-12-23T16:17:24Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://news.ycombinator.com/item?id=51025085"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-23T16:17:24Z",
-    "id": "energy-c763b95502be723c"
-  },
-  {
-    "title": "Here’s The Status Of 50+ MCU Characters After Avengers Doomsday",
-    "summary": "Here's a list of who's alive, dead, missing, and just forgotten as of the events of Doomsday",
+    "title": "Tokyo’s Many Gaming Christmas Lights Are Cool, But Exist For A Reason",
+    "summary": "A visit to Japan's special gaming illuminations, and the reasons they're an increasingly-common sight every winter",
     "source": "Kotaku",
-    "url": "https://kotaku.com/heres-the-status-of-50-mcu-characters-after-avengers-doomsday-2001012381",
-    "timestamp": "2026-12-23T16:00:51Z",
+    "url": "https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919",
+    "timestamp": "2026-12-24T11:30:42Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/heres-the-status-of-50-mcu-characters-after-avengers-doomsday-2001012381"
+      "https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-23T16:00:51Z",
-    "id": "energy-b15eece9d13c23e7"
+    "data_as_of": "2026-12-24T11:30:42Z",
+    "id": "energy-8c747d6340818e0f"
   },
   {
-    "title": "The Economics of Shitposting",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://artificialconfidence.com/p/the-economics-of-shitposting",
-    "timestamp": "2026-12-23T15:42:18Z",
-    "topic": "Computer Science",
+    "title": "Pazuzu, King Of The Wind Demons’ Head Found In Luggage, So It’s Definitely The End Times",
+    "summary": "Make your peace, for dark times are coming",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091",
+    "timestamp": "2026-12-24T00:58:38Z",
+    "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://artificialconfidence.com/p/the-economics-of-shitposting"
+      "https://kotaku.com/ancient-wind-demon-head-pazuzu-found-in-luggage-end-times-2001013091"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-23T15:42:18Z",
-    "id": "energy-72520b3180b80a06"
+    "data_as_of": "2026-12-24T00:58:38Z",
+    "id": "energy-53aa14113610777c"
   },
   {
     "title": "FERC Sets Hearings For Entergy’s JTIQ Cost Allocation Dispute",
@@ -163,24 +235,6 @@
     ],
     "data_as_of": "2026-12-23T15:36:43Z",
     "id": "energy-c979f44d82a3d014"
-  },
-  {
-    "title": "The best gifts for Music Producers under $100",
-    "summary": "‘Tis the season of giving, and no gift is better for a producer than creative encouragement in the form of things that make noise. Making music can be an expensive passion, but if there’s one thing we bedroom producers know, it’s that it doesn’t always have to be. With a $100 budget, I’ve picked out [...] View post: The best gifts for Music Producers under $100",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/23/the-best-gifts-for-music-producers-under-100/",
-    "timestamp": "2026-12-23T15:36:10Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/23/the-best-gifts-for-music-producers-under-100/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-23T15:36:10Z",
-    "id": "energy-d6b80e895c10aa74"
   },
   {
     "title": "Energy Department Orders Xcel’s Sherco Coal Unit In Becker To Stay Available",
@@ -223,77 +277,5 @@
     ],
     "data_as_of": "2026-12-23T15:35:15Z",
     "id": "energy-ace3fac4d6d2f1cc"
-  },
-  {
-    "title": "29-Year-Old Video Game ROM Site Gets Taken Offline By AI Malware Attack",
-    "summary": "Vimm's Lair is telling users to reinstall Windows and change their passwords",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935",
-    "timestamp": "2026-12-23T15:30:08Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/29-year-old-video-game-rom-site-gets-taken-offline-by-ai-malware-attack-2001012935"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-23T15:30:08Z",
-    "id": "energy-5ec84ab6a6243c7f"
-  },
-  {
-    "title": "BPB’s Big New Year Giveaway – Win FL Studio All Plugins Edition and get 20 FREE drum kits",
-    "summary": "It’s time for Bedroom Producers Blog’s big New Year giveaway! One lucky BPB reader will win a lifetime license for FL Studio All Plugins Edition, VATRA, and the Flame Sound Cinematic Bundle. Everyone gets a free collection of JoMoX AirBase 99 drum samples from Beat Magazine. Scroll down to the bottom of the article to [...] View post: BPB’s Big New Year Giveaway – Win FL Studio All Plugins Edition and get 20 FREE drum kits",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/22/bpb-new-year-giveaway-2026/",
-    "timestamp": "2026-12-22T17:42:09Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/22/bpb-new-year-giveaway-2026/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-22T17:42:09Z",
-    "id": "energy-b09ff6801d28b08b"
-  },
-  {
-    "title": "Manifest Audio’s FREE Filtra lets you play a filter like a synth",
-    "summary": "With Filtra, a new free filter plugin from Manifest Audio, you can play a melody on your MIDI keyboard using non-melodic sources like a single snare sample (which, in turn, makes finding the perfect snare even more impossible). If you put Filtra in Comb mode on the snare track, each hit rings out at a [...] View post: Manifest Audio’s FREE Filtra lets you play a filter like a synth",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/",
-    "timestamp": "2026-12-22T15:27:18Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/22/manifest-audio-filtra/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-22T15:27:18Z",
-    "id": "energy-29d2639cd427ae21"
-  },
-  {
-    "title": "Happy holidays from Volts!",
-    "summary": "Thanks for listening this year. And remember: subscription prices are going up on Jan. 1.",
-    "source": "Volts",
-    "url": "https://www.volts.wtf/p/happy-holidays-from-volts",
-    "timestamp": "2026-12-21T14:02:29Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.volts.wtf/p/happy-holidays-from-volts"
-    ],
-    "source_tier": "opinion",
-    "primary_source": false,
-    "data_as_of": "2026-12-21T14:02:29Z",
-    "id": "energy-a85af19ebbdd7076"
   }
 ]

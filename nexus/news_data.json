@@ -1,5 +1,27 @@
 [
   {
+    "title": "Status check: Where are the RPP reactors today?",
+    "summary": "2026 was chock-full of headlines counting off milestone after milestone from the companies involved in the Department of Energy’s Reactor Pilot Program (and the closely related Nuclear Energy Launch Pad). Executive Order 14301 challenged private companies to reach criticality with test reactors by July 4. Four companies met that goal by the deadline, and two more have achieved criticality since then. The accomplishments of those six companies beg an obvious question: What comes next? What will happen to the reactors turned on in 2026? The answer is different for each company.",
+    "source": "ANS Newswire",
+    "url": "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/",
+    "timestamp": "2026-12-23T21:47:21Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "American Nuclear Society",
+      "ANS"
+    ],
+    "data_as_of": "2026-12-23T21:47:21Z",
+    "id": "energy-8dc4bf5622d7cc5f"
+  },
+  {
     "title": "Taipower eyes Kuosheng restart",
     "summary": "The potential return of nuclear power to Taiwan continues to gain momentum as one of the country’s shuttered power plants may come back on line. According to multiple news outlets, on December 18, Taiwan Power Co. (Taipower) submitted a plan to Taiwan’s Nuclear Safety Commission to restart the two-unit Kuosheng plant and renew its license accordingly. A Yahoo! Finance Taiwan report noted that the submission of a plan does not guarantee a restart. Taipower said the review process is conducted according to Taiwanese law.",
     "source": "ANS Newswire",
@@ -153,28 +175,6 @@
     ],
     "data_as_of": "2026-12-22T23:00:14Z",
     "id": "energy-72a915df1bdbff38"
-  },
-  {
-    "title": "DOE proposes removing, replacing ALARA",
-    "summary": "p.p1 {margin: 0.0px 0.0px 8.0px 0.0px; font: 10.0px Verdana; color: #000000} The Department of Energy has issued a notice of proposed rulemaking stating its intent to update its regulations covering limits for radiation exposure. The most notable proffered change is the removal of the long-standing “as low as reasonably achievable” (ALARA) principle from 10 CFR Part 835 and related rules governing exposure limits. In its place, the DOE is seeking to implement a graded approach to radiation dosages that allows for more stringent protections to be enacted when an individual approaches a regulatory limit, as opposed to requiring the strictest protections at all times.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-22/article-8693/doe-proposes-removing-replacing-alara/",
-    "timestamp": "2026-12-22T21:50:02Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-22/article-8693/doe-proposes-removing-replacing-alara/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-22T21:50:02Z",
-    "id": "energy-cf35e30a54e64ea0"
   },
   {
     "title": "More than 860 miles and counting: How Entergy Mississippi is strengthening reliability in Attala County",
