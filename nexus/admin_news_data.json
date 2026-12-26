@@ -1,281 +1,218 @@
 [
   {
-    "title": "Paramount’s Brutal Survival Thriller Just Delivered One of Its Most Powerful Episodes Yet",
-    "summary": "The “Other Ty\" episode is one of the best of Yellowjackets season 4, exploring the cost of ambition in a time of prejudice.",
+    "title": "7 Marvel Universes That Could Make ‘Avengers: Secret Wars’ the MCU’s Wildest Movie Yet",
+    "summary": "From Marvel Zombies to Marvel 2099, these seven alternate universes could become Battleworld domains in Avengers: Secret Wars.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/",
-    "timestamp": "2026-12-25T17:00:17Z",
+    "url": "https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/",
+    "timestamp": "2026-12-26T16:00:18Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/yellowjackets-season-4-episode-6-queer-tai-van/"
+      "https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-25T17:00:17Z",
-    "id": "energy-b34ef6f52cf21e20"
+    "data_as_of": "2026-12-26T16:00:18Z",
+    "id": "energy-2807575b7f55d57e"
   },
   {
-    "title": "What free games are on Epic Games Store today (Dec. 23)?",
-    "summary": "The Epic Games Store is giving away a new free PC game each day until the end of the year.",
+    "title": "Did Robert Downey Jr. Just Tease A Bunch Avengers: Secret Wars Cameos?",
+    "summary": "Doom's Christmas list sure does feature a lot of characters who didn't appear in Avengers: Doomsday",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/epic-games-store-free-games-december-2026-download/",
-    "timestamp": "2026-12-25T16:37:38Z",
+    "url": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/",
+    "timestamp": "2026-12-26T15:51:41Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/epic-games-store-free-games-december-2026-download/"
+      "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-25T16:37:38Z",
-    "id": "energy-cfbd37ebaa4366f3"
+    "data_as_of": "2026-12-26T15:51:41Z",
+    "id": "energy-80a88608e16a15db"
   },
   {
-    "title": "Everything We Know About Avengers: Secret Wars",
-    "summary": "Marvel Studios' Avengers: Secret Wars arrives in 2027, revealing what's next for the MCU after the events of Avengers: Doomsday.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/avengers-secret-wars-release-date-cast-story/",
-    "timestamp": "2026-12-25T16:30:18Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/avengers-secret-wars-release-date-cast-story/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-25T16:30:18Z",
-    "id": "energy-57b89d20526311bf"
-  },
-  {
-    "title": "Christmas HN Edition?",
+    "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=51050983",
-    "timestamp": "2026-12-25T16:21:43Z",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "timestamp": "2026-12-26T15:33:02Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://news.ycombinator.com/item?id=51050983"
+      "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-25T16:21:43Z",
-    "id": "energy-eb415c609265fa51"
+    "data_as_of": "2026-12-26T15:33:02Z",
+    "id": "energy-0ce056246dc508ae"
   },
   {
-    "title": "Inference Cooperative is AI under users' control",
+    "title": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
+    "summary": "A new Elden Ring release takes as closer look at FromSoftware's world design and how the RPG developer pulled off its amazing open world",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
+    "timestamp": "2026-12-26T15:30:17Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-26T15:30:17Z",
+    "id": "energy-34b9be2873a71aba"
+  },
+  {
+    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://docs.inference.coop/",
-    "timestamp": "2026-12-25T15:49:54Z",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "timestamp": "2026-12-26T15:29:30Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://docs.inference.coop/"
+      "https://github.com/CyberTofue/Superintelligence-1"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-25T15:49:54Z",
-    "id": "energy-6aeaf8e6405a0490"
+    "data_as_of": "2026-12-26T15:29:30Z",
+    "id": "energy-7ec1b2f088128c58"
   },
   {
-    "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+    "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=51050528",
-    "timestamp": "2026-12-25T15:34:21Z",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "timestamp": "2026-12-26T15:20:23Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://news.ycombinator.com/item?id=51050528"
+      "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-25T15:34:21Z",
-    "id": "energy-e3cd3beb30a3f361"
+    "data_as_of": "2026-12-26T15:20:23Z",
+    "id": "energy-75e0e3fadfe9ddca"
   },
   {
-    "title": "DustGlass is a FREE granular delay built with code from Mutable Instruments’ Beads",
-    "summary": "Pointless Audio’s new free granular delay, DustGlass, lets you freeze the echoes and turn them into a pad. This one’s a lot of fun for ambient work. For example, if you hit Hold as a chord fades out, DustGlass will loop the echoes so you can play a melody over them. As you turn up [...] View post: DustGlass is a FREE granular delay built with code from Mutable Instruments’ Beads",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/",
-    "timestamp": "2026-12-25T08:08:42Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/25/dustglass-granular-delay/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-25T08:08:42Z",
-    "id": "energy-ed0792014973db11"
-  },
-  {
-    "title": "Play string chords with one finger in Filipe Leitão’s FREE Kontakt Player library",
-    "summary": "Felipe Leitão has released Evolving String Chords, a free sample library for Kontakt Player. There are some really nice string sounds here, so if you already have Kontakt Player installed, I’d definitely give this one a try. You can play an entire chord with one finger and use your other hand on the mod wheel [...] View post: Play string chords with one finger in Filipe Leitão’s FREE Kontakt Player library",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/",
-    "timestamp": "2026-12-25T08:03:14Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/25/evolving-string-chords-free/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-25T08:03:14Z",
-    "id": "energy-81b4bdff2b513e26"
-  },
-  {
-    "title": "BandLab Studio is no longer free, will require a subscription to open your old projects",
-    "summary": "BandLab Studio is leaving BandLab’s free plan. You’ll need a Pro or Max subscription to use the DAW in your browser, on iOS, or on Android, even to open a song you recorded years ago. The change is already in effect in some regions. BandLab will start rolling it out to everyone else on January [...] View post: BandLab Studio is no longer free, will require a subscription to open your old projects",
-    "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/",
-    "timestamp": "2026-12-25T07:58:07Z",
-    "topic": "Music Production",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://bedroomproducersblog.com/2026/12/25/bandlab-studio-no-longer-free/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-25T07:58:07Z",
-    "id": "energy-f63c14e2e90ae6d2"
-  },
-  {
-    "title": "Everything We Loved In 2026 (That Wasn’t A Video Game)",
-    "summary": "Film, music, TV, literature, and kitchen gadgets! We didn't just spend all year playing games, you know",
+    "title": "Final Fantasy 7 Revelation’s Director Waxes Nostalgic About Working On Final Fantasy 13: ‘I Look At It And Think How Good The Real-Time Visuals Are’",
+    "summary": "Naoki Hamaguchi talks about how things have changed since the PS3 era",
     "source": "Kotaku",
-    "url": "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011",
-    "timestamp": "2026-12-24T19:00:08Z",
+    "url": "https://kotaku.com/final-fantasy-7-revelations-director-waxes-nostalgic-about-working-on-final-fantasy-13-i-look-at-it-and-think-how-good-the-real-time-visuals-are-2001013006",
+    "timestamp": "2026-12-26T15:19:01Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/everything-we-loved-in-2026-that-wasnt-video-games-2001013011"
+      "https://kotaku.com/final-fantasy-7-revelations-director-waxes-nostalgic-about-working-on-final-fantasy-13-i-look-at-it-and-think-how-good-the-real-time-visuals-are-2001013006"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-24T19:00:08Z",
-    "id": "energy-d71a51fcd771a439"
+    "data_as_of": "2026-12-26T15:19:01Z",
+    "id": "energy-6d5578aa5073e5d5"
   },
   {
-    "title": "Do This One Important Thing Before Gifting A Video Game Console On Christmas",
-    "summary": "Get things ready ahead of time",
+    "title": "Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
+    "summary": "Early 90s Ambient Techno gives you 47 synth loops and 17 pad loops to chop, layer, mangle, or do whatever you like with. Loopmasters is giving away the £29.95 sample pack until January 3, 2027, at 11:59 p.m. PST. Thank you, Brian, for sharing this one with the BPB community in our Deals & Freebies [...] View post: Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/",
+    "timestamp": "2026-12-26T10:53:15Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-26T10:53:15Z",
+    "id": "energy-a56e37960918184e"
+  },
+  {
+    "title": "Pick one of four SoundMorph sound effects libraries for FREE this Christmas",
+    "summary": "SoundMorph’s $49 Christmas offer is back until December 28 at 11:59 p.m. Pacific. Of the four sound effect libraries we can get for free in SoundMorph’s Christmas giveaway this time, Tension is my personal favorite, but it’s a hard choice because they’re all quite good. To view the freebie selection, click “Open Door 13” on [...] View post: Pick one of four SoundMorph sound effects libraries for FREE this Christmas",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/",
+    "timestamp": "2026-12-26T10:27:01Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-26T10:27:01Z",
+    "id": "energy-0fa03d367cfad726"
+  },
+  {
+    "title": "Bloom Ensemble Strings Lite is FREE again at Plugin Boutique",
+    "summary": "Back in March, you could get Excite Audio’s Bloom Ensemble Strings Lite for a dollar at Plugin Boutique. This Christmas, you can get the $29 orchestral strings plugin for free with the coupon code XMAS26. If you claimed it during the $1 deal, it’s already in your Plugin Boutique account. You could also pick a [...] View post: Bloom Ensemble Strings Lite is FREE again at Plugin Boutique",
+    "source": "Bedroom Producers Blog",
+    "url": "https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/",
+    "timestamp": "2026-12-26T10:19:10Z",
+    "topic": "Music Production",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-26T10:19:10Z",
+    "id": "energy-559a7168d12bc098"
+  },
+  {
+    "title": "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
+    "summary": "While the ascendant horror director had more fleshed out fables in The Witch and The Lighthouse, his latest film renders an uncanny and overall filthy era of human misery",
     "source": "Kotaku",
-    "url": "https://kotaku.com/do-this-one-important-thing-before-gifting-a-video-game-console-on-christmas-2001013036",
-    "timestamp": "2026-12-24T15:30:40Z",
+    "url": "https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492",
+    "timestamp": "2026-12-25T21:17:20Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/do-this-one-important-thing-before-gifting-a-video-game-console-on-christmas-2001013036"
+      "https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-24T15:30:40Z",
-    "id": "energy-dcc76ce76599736d"
+    "data_as_of": "2026-12-25T21:17:20Z",
+    "id": "energy-575bfbe94bf2df7f"
   },
   {
-    "title": "Tokyo’s Many Gaming Christmas Lights Are Cool, But Exist For A Reason",
-    "summary": "A visit to Japan's special gaming illuminations, and the reasons they're an increasingly-common sight every winter",
+    "title": "Lego Racers Is Still Getting New Tracks Nearly 30 Years After Release",
+    "summary": "After a fan remake of the beloved 1999 game launched earlier this year, some of the game’s original developers joined in to add four new courses",
     "source": "Kotaku",
-    "url": "https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919",
-    "timestamp": "2026-12-24T11:30:42Z",
+    "url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
+    "timestamp": "2026-12-25T18:53:02Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/tokyos-many-gaming-christmas-lights-are-cool-but-exist-for-a-reason-2001012919"
+      "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-24T11:30:42Z",
-    "id": "energy-8c747d6340818e0f"
-  },
-  {
-    "title": "FERC Sets Hearings For Entergy’s JTIQ Cost Allocation Dispute",
-    "summary": "By James Downing FERC has set for hearing Entergy’s complaint over its assigned costs for connecting a new natural gas plant to the grid under MISO and SPP’s Joint Targeted Interconnection Queue (JTIQ) process (EL26-74). Why This Matters FERC needs more information to settle the cost allocation dispute, in which MISO South entities are balking […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/ferc-sets-hearings-for-entergys-jtiq-cost-allocation-dispute/",
-    "timestamp": "2026-12-23T15:36:43Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/12/ferc-sets-hearings-for-entergys-jtiq-cost-allocation-dispute/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-12-23T15:36:43Z",
-    "id": "energy-c979f44d82a3d014"
-  },
-  {
-    "title": "Energy Department Orders Xcel’s Sherco Coal Unit In Becker To Stay Available",
-    "summary": "By Jennifer Lwewrenz The U.S. Department of Energy is ordering a coal unit at Xcel Energy’s Sherburne County Generating Station remain available past its planned December 31st retirement. The order runs through March 31st. In its emergency order for Sherco Unit 1, the department says the region “faces an acute electricity shortage” that is not […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/energy-department-orders-xcels-sherco-coal-unit-in-becker-to-stay-available/",
-    "timestamp": "2026-12-23T15:36:07Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/12/energy-department-orders-xcels-sherco-coal-unit-in-becker-to-stay-available/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-12-23T15:36:07Z",
-    "id": "energy-f41373f7953efe04"
-  },
-  {
-    "title": "Feds Require Becker’s Sherco Coal Plant To Remain Available Past Planned Retirement",
-    "summary": "By Cynthia Yi The U.S. Department of Energy has ordered Xcel Energy’s Sherco Unit 1 to remain available past its planned retirement date, overriding the utility’s own timeline for shutting down the coal-fired unit at the Sherburne County Generating Station in Becker, Minnesota. The unit had been scheduled to retire on December 31, 2026, but […]",
-    "source": "MISO XenWatch",
-    "url": "https://misoxenwatch.com/2026/12/feds-require-beckers-sherco-coal-plant-to-remain-available-past-planned-retirement/",
-    "timestamp": "2026-12-23T15:35:15Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://misoxenwatch.com/2026/12/feds-require-beckers-sherco-coal-plant-to-remain-available-past-planned-retirement/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "MISO"
-    ],
-    "data_as_of": "2026-12-23T15:35:15Z",
-    "id": "energy-ace3fac4d6d2f1cc"
+    "data_as_of": "2026-12-25T18:53:02Z",
+    "id": "energy-86fac6c4b9d12929"
   }
 ]
