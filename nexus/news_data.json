@@ -1,46 +1,24 @@
 [
   {
-    "title": "Status check: Where are the RPP reactors today?",
-    "summary": "2026 was chock-full of headlines counting off milestone after milestone from the companies involved in the Department of Energy’s Reactor Pilot Program (and the closely related Nuclear Energy Launch Pad). Executive Order 14301 challenged private companies to reach criticality with test reactors by July 4. Four companies met that goal by the deadline, and two more have achieved criticality since then. The accomplishments of those six companies beg an obvious question: What comes next? What will happen to the reactors turned on in 2026? The answer is different for each company.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/",
-    "timestamp": "2026-12-23T21:47:21Z",
+    "title": "New training videos illustrate buyer-side market power evaluation outcomes",
+    "summary": "The videos use case studies to explore different outcomes. The post New training videos illustrate buyer-side market power evaluation outcomes appeared first on ISO Newswire.",
+    "source": "ISO Newswire",
+    "url": "https://isonewswire.com/2026/12/28/new-training-videos-illustrate-buyer-side-market-power-evaluation-outcomes/",
+    "timestamp": "2026-12-28T15:47:26Z",
     "topic": "Energy",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.ans.org/news/2026-12-23/article-8696/status-check-where-are-the-rpp-reactors-today/"
+      "https://isonewswire.com/2026/12/28/new-training-videos-illustrate-buyer-side-market-power-evaluation-outcomes/"
     ],
-    "source_tier": "trade",
-    "primary_source": false,
+    "source_tier": "primary",
+    "primary_source": true,
     "entities": [
-      "American Nuclear Society",
-      "ANS"
+      "ISO New England",
+      "ISO-NE"
     ],
-    "data_as_of": "2026-12-23T21:47:21Z",
-    "id": "energy-8dc4bf5622d7cc5f"
-  },
-  {
-    "title": "Taipower eyes Kuosheng restart",
-    "summary": "The potential return of nuclear power to Taiwan continues to gain momentum as one of the country’s shuttered power plants may come back on line. According to multiple news outlets, on December 18, Taiwan Power Co. (Taipower) submitted a plan to Taiwan’s Nuclear Safety Commission to restart the two-unit Kuosheng plant and renew its license accordingly. A Yahoo! Finance Taiwan report noted that the submission of a plan does not guarantee a restart. Taipower said the review process is conducted according to Taiwanese law.",
-    "source": "ANS Newswire",
-    "url": "https://www.ans.org/news/2026-12-23/article-8695/taipower-eyes-kuosheng-restart/",
-    "timestamp": "2026-12-23T16:45:37Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.ans.org/news/2026-12-23/article-8695/taipower-eyes-kuosheng-restart/"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "American Nuclear Society",
-      "ANS"
-    ],
-    "data_as_of": "2026-12-23T16:45:37Z",
-    "id": "energy-c466a64ad1f3ace3"
+    "data_as_of": "2026-12-28T15:47:26Z",
+    "id": "energy-6740000a2970c41f"
   }
 ]

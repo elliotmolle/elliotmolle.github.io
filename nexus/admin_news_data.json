@@ -1,218 +1,218 @@
 [
   {
-    "title": "7 Marvel Universes That Could Make ‘Avengers: Secret Wars’ the MCU’s Wildest Movie Yet",
-    "summary": "From Marvel Zombies to Marvel 2099, these seven alternate universes could become Battleworld domains in Avengers: Secret Wars.",
+    "title": "One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL",
+    "summary": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/",
-    "timestamp": "2026-12-26T16:00:18Z",
+    "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
+    "timestamp": "2026-12-28T20:17:52Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/avengers-secret-wars-battleworld-domains-map/"
+      "https://www.polygon.com/gta-6-hospital-violence-acep-letter/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-26T16:00:18Z",
-    "id": "energy-2807575b7f55d57e"
+    "data_as_of": "2026-12-28T20:17:52Z",
+    "id": "energy-f5c749bf9e4b413b"
   },
   {
-    "title": "Did Robert Downey Jr. Just Tease A Bunch Avengers: Secret Wars Cameos?",
-    "summary": "Doom's Christmas list sure does feature a lot of characters who didn't appear in Avengers: Doomsday",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/",
-    "timestamp": "2026-12-26T15:51:41Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/avengers-secret-wars-cameos-christmas-2026-tease/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-26T15:51:41Z",
-    "id": "energy-80a88608e16a15db"
-  },
-  {
-    "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+    "title": "Linux man-pages are no longer maintained due to lack of funding",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
-    "timestamp": "2026-12-26T15:33:02Z",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "timestamp": "2026-12-28T20:16:25Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/"
+      "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-26T15:33:02Z",
-    "id": "energy-0ce056246dc508ae"
+    "data_as_of": "2026-12-28T20:16:25Z",
+    "id": "energy-65c7a4a1691ae88b"
   },
   {
-    "title": "The Key To Elden Ring's Near-Perfect Open World Isn't What You Think",
-    "summary": "A new Elden Ring release takes as closer look at FromSoftware's world design and how the RPG developer pulled off its amazing open world",
+    "title": "103-Minute AI-Generated Demon Slayer ‘Movie’ Earns Over A Million Views Before Being Nuked By Sony",
+    "summary": "The ‘non-profit fan animation’ covers everything that Ufotable’s Demon Slayer films have yet to adapt",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169",
+    "timestamp": "2026-12-28T20:01:29Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-28T20:01:29Z",
+    "id": "energy-8b4932794a20868b"
+  },
+  {
+    "title": "Tell HN: \"noob\" stories and comments",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51093184",
+    "timestamp": "2026-12-28T19:55:10Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://news.ycombinator.com/item?id=51093184"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-28T19:55:10Z",
+    "id": "energy-568a9e08d7cab21f"
+  },
+  {
+    "title": "Old cRPGs on a Cheap Plastic Handheld",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://max.engineer/miyoo-flip-crpgs",
+    "timestamp": "2026-12-28T19:48:43Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://max.engineer/miyoo-flip-crpgs"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-28T19:48:43Z",
+    "id": "energy-d43c146f2f22d41d"
+  },
+  {
+    "title": "How to hunt animals in GTA 6",
+    "summary": "Here's how to unlock hunting in GTA 6, how hunting works, and how to sell animals you have hunted to earn money.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/",
-    "timestamp": "2026-12-26T15:30:17Z",
+    "url": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
+    "timestamp": "2026-12-28T19:46:49Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/elden-ring-video-game-architecture-book-chapter-5-excerpt/"
+      "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-26T15:30:17Z",
-    "id": "energy-34b9be2873a71aba"
+    "data_as_of": "2026-12-28T19:46:49Z",
+    "id": "energy-46c0e6419f6079f3"
   },
   {
-    "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://github.com/CyberTofue/Superintelligence-1",
-    "timestamp": "2026-12-26T15:29:30Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://github.com/CyberTofue/Superintelligence-1"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-26T15:29:30Z",
-    "id": "energy-7ec1b2f088128c58"
-  },
-  {
-    "title": "Turns Out OpenAI's Agents Going Rogue and Creating a Daughter Was Bologna",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
-    "timestamp": "2026-12-26T15:20:23Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-26T15:20:23Z",
-    "id": "energy-75e0e3fadfe9ddca"
-  },
-  {
-    "title": "Final Fantasy 7 Revelation’s Director Waxes Nostalgic About Working On Final Fantasy 13: ‘I Look At It And Think How Good The Real-Time Visuals Are’",
-    "summary": "Naoki Hamaguchi talks about how things have changed since the PS3 era",
+    "title": "Pokémon Winds And Waves Leak Sends The Turn-Based Combat Debate Into Overdrive",
+    "summary": "Game Freak has said it plans to move on from turn-based battles, but when?",
     "source": "Kotaku",
-    "url": "https://kotaku.com/final-fantasy-7-revelations-director-waxes-nostalgic-about-working-on-final-fantasy-13-i-look-at-it-and-think-how-good-the-real-time-visuals-are-2001013006",
-    "timestamp": "2026-12-26T15:19:01Z",
+    "url": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
+    "timestamp": "2026-12-28T19:34:49Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/final-fantasy-7-revelations-director-waxes-nostalgic-about-working-on-final-fantasy-13-i-look-at-it-and-think-how-good-the-real-time-visuals-are-2001013006"
+      "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-26T15:19:01Z",
-    "id": "energy-6d5578aa5073e5d5"
+    "data_as_of": "2026-12-28T19:34:49Z",
+    "id": "energy-0d1c590bf35c3706"
   },
   {
-    "title": "Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
-    "summary": "Early 90s Ambient Techno gives you 47 synth loops and 17 pad loops to chop, layer, mangle, or do whatever you like with. Loopmasters is giving away the £29.95 sample pack until January 3, 2027, at 11:59 p.m. PST. Thank you, Brian, for sharing this one with the BPB community in our Deals & Freebies [...] View post: Loopmasters’ FREE Early 90s Ambient Techno sample pack features the TB-303 and Juno-60",
+    "title": "Dev Behind Beloved Puzzle Game Says Rogue Steam Version ‘Blatantly Exploits My Copyrighted Material’",
+    "summary": "The game is not available on any major platforms",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201",
+    "timestamp": "2026-12-28T19:21:34Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-28T19:21:34Z",
+    "id": "energy-374a2db30959aec7"
+  },
+  {
+    "title": "Mixtape's Soundtrack Is Licensed in Perpetuity, and Artists Licensed Songs 'for Pennies'",
+    "summary": "Mixtape director Johnny Galvatron explains the \"generous\" licensing deals that made the hit indie possible.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/mixtape-licensing-johnny-galvatron-interview/",
+    "timestamp": "2026-12-28T19:00:21Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/mixtape-licensing-johnny-galvatron-interview/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-28T19:00:21Z",
+    "id": "energy-d4473d0ba454af69"
+  },
+  {
+    "title": "Morphoice’s take on the Soviet Polivoks synth is FREE through December 31",
+    "summary": "Morphoice’s Polymorph has that raw sound I’d expect from a Polivoks, and I think it’s well worth downloading if you’re looking for something a bit different from standard virtual analog synths. You can get this emulation of the Soviet analog synth for free through December 31. Thanks to BPB reader Nipun for sharing the offer [...] View post: Morphoice’s take on the Soviet Polivoks synth is FREE through December 31",
     "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/",
-    "timestamp": "2026-12-26T10:53:15Z",
+    "url": "https://bedroomproducersblog.com/2026/12/28/morphoice-polivoks-free/",
+    "timestamp": "2026-12-28T17:18:10Z",
     "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://bedroomproducersblog.com/2026/12/26/loopmasters-free-90s-ambient-techno/"
+      "https://bedroomproducersblog.com/2026/12/28/morphoice-polivoks-free/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-26T10:53:15Z",
-    "id": "energy-a56e37960918184e"
+    "data_as_of": "2026-12-28T17:18:10Z",
+    "id": "energy-eeeca0be24201b2f"
   },
   {
-    "title": "Pick one of four SoundMorph sound effects libraries for FREE this Christmas",
-    "summary": "SoundMorph’s $49 Christmas offer is back until December 28 at 11:59 p.m. Pacific. Of the four sound effect libraries we can get for free in SoundMorph’s Christmas giveaway this time, Tension is my personal favorite, but it’s a hard choice because they’re all quite good. To view the freebie selection, click “Open Door 13” on [...] View post: Pick one of four SoundMorph sound effects libraries for FREE this Christmas",
+    "title": "iZotope Japan is giving away its $99 Trash distortion plugin for FREE",
+    "summary": "iZotope Japan is giving away the full desktop version of Trash until January 3, 2027, at 11:59 p.m. Japan time. The giveaway ends sooner if they run out of licenses. The offer is officially limited to Japan, although based on my personal experience and what BPB readers shared in our community, the offer also works [...] View post: iZotope Japan is giving away its $99 Trash distortion plugin for FREE",
     "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/",
-    "timestamp": "2026-12-26T10:27:01Z",
+    "url": "https://bedroomproducersblog.com/2026/12/28/izotope-japan-trash-free/",
+    "timestamp": "2026-12-28T17:13:39Z",
     "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://bedroomproducersblog.com/2026/12/26/soundmorph-christmas-2026/"
+      "https://bedroomproducersblog.com/2026/12/28/izotope-japan-trash-free/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-26T10:27:01Z",
-    "id": "energy-0fa03d367cfad726"
+    "data_as_of": "2026-12-28T17:13:39Z",
+    "id": "energy-b843155589e277b7"
   },
   {
-    "title": "Bloom Ensemble Strings Lite is FREE again at Plugin Boutique",
-    "summary": "Back in March, you could get Excite Audio’s Bloom Ensemble Strings Lite for a dollar at Plugin Boutique. This Christmas, you can get the $29 orchestral strings plugin for free with the coupon code XMAS26. If you claimed it during the $1 deal, it’s already in your Plugin Boutique account. You could also pick a [...] View post: Bloom Ensemble Strings Lite is FREE again at Plugin Boutique",
+    "title": "Studiologic’s Numa Player 3 has a new engine and 47 FREE sounds",
+    "summary": "With Numa Player 3, Studiologic has given its free virtual instrument a new sound engine, bigger knobs, and a new browser for your sound libraries. If you’re upgrading from Numa Player 2, you might wonder where all the free sounds went. It was a bit of a mystery for me, too, but the answer is [...] View post: Studiologic’s Numa Player 3 has a new engine and 47 FREE sounds",
     "source": "Bedroom Producers Blog",
-    "url": "https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/",
-    "timestamp": "2026-12-26T10:19:10Z",
+    "url": "https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/",
+    "timestamp": "2026-12-28T16:48:50Z",
     "topic": "Music Production",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://bedroomproducersblog.com/2026/12/26/bloom-ensemble-strings-freebie/"
+      "https://bedroomproducersblog.com/2026/12/28/studiologics-numa-player-update/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-26T10:19:10Z",
-    "id": "energy-559a7168d12bc098"
-  },
-  {
-    "title": "Robert Eggers’ Werwulf Is An Engaging, Uncompromising Contest Between Grotesqueries",
-    "summary": "While the ascendant horror director had more fleshed out fables in The Witch and The Lighthouse, his latest film renders an uncanny and overall filthy era of human misery",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492",
-    "timestamp": "2026-12-25T21:17:20Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/robert-eggers-werwulf-is-an-engaging-uncompromising-contest-between-grotesqueries-2001013492"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-25T21:17:20Z",
-    "id": "energy-575bfbe94bf2df7f"
-  },
-  {
-    "title": "Lego Racers Is Still Getting New Tracks Nearly 30 Years After Release",
-    "summary": "After a fan remake of the beloved 1999 game launched earlier this year, some of the game’s original developers joined in to add four new courses",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486",
-    "timestamp": "2026-12-25T18:53:02Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/lego-racers-receives-brand-new-tracks-nearly-30-years-after-release-2001013486"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-25T18:53:02Z",
-    "id": "energy-86fac6c4b9d12929"
+    "data_as_of": "2026-12-28T16:48:50Z",
+    "id": "energy-d83e592dac0687e6"
   }
 ]
