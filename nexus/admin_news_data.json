@@ -1,165 +1,165 @@
 [
   {
-    "title": "One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors IRL",
-    "summary": "The American College of Emergency Physicians is urging Rockstar to make GTA 6 hospitals safe zones and support health care workers.",
+    "title": "Spider-Man: Brand New Day’s Extended Netflix Cut Gets Mixed Fan Reaction",
+    "summary": "Spider-Man: Brand New Day’s extended cut just dropped on Netflix today, and fans are mixed.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/gta-6-hospital-violence-acep-letter/",
-    "timestamp": "2026-12-28T20:17:52Z",
+    "url": "https://www.polygon.com/spider-man-brand-new-day-extended-cut-clunky-netflix/",
+    "timestamp": "2026-12-29T17:24:55Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/gta-6-hospital-violence-acep-letter/"
+      "https://www.polygon.com/spider-man-brand-new-day-extended-cut-clunky-netflix/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-28T20:17:52Z",
-    "id": "energy-f5c749bf9e4b413b"
+    "data_as_of": "2026-12-29T17:24:55Z",
+    "id": "energy-b964b8b7a67b3614"
   },
   {
-    "title": "Linux man-pages are no longer maintained due to lack of funding",
+    "title": "Avengers: Doomsday Directors Officially Reveal Secret Wars’ Surprising Genre Twist",
+    "summary": "Avengers: Doomsday’s post-credits scene reveals Secret Wars is a high-fantasy film according to the Russo brothers",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/avengers-doomsday-post-credits-secret-wars-genre-reveal-fantasy-marvel/",
+    "timestamp": "2026-12-29T17:17:32Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/avengers-doomsday-post-credits-secret-wars-genre-reveal-fantasy-marvel/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-29T17:17:32Z",
+    "id": "energy-6eec78dfb2133685"
+  },
+  {
+    "title": "An Unexpected 'GTA 6' Character Can't Seem To Stay Out Of The Headlines",
+    "summary": "GTA 6's Boobie has attracted fan backlash and is now at the heart of a lawsuit between a voice actor and Rockstar Games",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/",
+    "timestamp": "2026-12-29T17:12:31Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/gta-6-boobie-mike-forbs-actor-threats-george-anthony-richardson-lawsuit/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-29T17:12:31Z",
+    "id": "energy-525a0a0b131c2c52"
+  },
+  {
+    "title": "I put a 2048 game in front of fake admin routes; bots play it",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-    "timestamp": "2026-12-28T20:16:25Z",
+    "url": "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap",
+    "timestamp": "2026-12-29T17:03:22Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/"
+      "https://imasters.com/inteligencia-artificial/the-magician-who-fools-robots-how-i-turned-my-website-into-an-ai-trap"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-28T20:16:25Z",
-    "id": "energy-65c7a4a1691ae88b"
+    "data_as_of": "2026-12-29T17:03:22Z",
+    "id": "energy-233d30bcbbce151a"
   },
   {
-    "title": "103-Minute AI-Generated Demon Slayer ‘Movie’ Earns Over A Million Views Before Being Nuked By Sony",
-    "summary": "The ‘non-profit fan animation’ covers everything that Ufotable’s Demon Slayer films have yet to adapt",
+    "title": "An Interesting Detail From Avengers: Doomsday Is Only Explained In A Random Lego Video",
+    "summary": "How much got cut from this movie?",
     "source": "Kotaku",
-    "url": "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169",
-    "timestamp": "2026-12-28T20:01:29Z",
+    "url": "https://kotaku.com/an-interesting-detail-about-avengers-doomsday-is-only-explained-in-a-random-lego-video-2001014449",
+    "timestamp": "2026-12-29T17:00:27Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/103-minute-ai-generated-demon-slayer-movie-earns-over-a-million-views-before-being-nuked-by-sony-2001014169"
+      "https://kotaku.com/an-interesting-detail-about-avengers-doomsday-is-only-explained-in-a-random-lego-video-2001014449"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-28T20:01:29Z",
-    "id": "energy-8b4932794a20868b"
+    "data_as_of": "2026-12-29T17:00:27Z",
+    "id": "energy-7deebe442817f2e1"
   },
   {
-    "title": "Tell HN: \"noob\" stories and comments",
+    "title": "Europe's Electricity, Live",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://news.ycombinator.com/item?id=51093184",
-    "timestamp": "2026-12-28T19:55:10Z",
+    "url": "https://380kv.eu/",
+    "timestamp": "2026-12-29T16:56:17Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://news.ycombinator.com/item?id=51093184"
+      "https://380kv.eu/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-28T19:55:10Z",
-    "id": "energy-568a9e08d7cab21f"
+    "data_as_of": "2026-12-29T16:56:17Z",
+    "id": "energy-e28fba5aaebf2ae9"
   },
   {
-    "title": "Old cRPGs on a Cheap Plastic Handheld",
+    "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://max.engineer/miyoo-flip-crpgs",
-    "timestamp": "2026-12-28T19:48:43Z",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "timestamp": "2026-12-29T16:35:56Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://max.engineer/miyoo-flip-crpgs"
+      "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-28T19:48:43Z",
-    "id": "energy-d43c146f2f22d41d"
+    "data_as_of": "2026-12-29T16:35:56Z",
+    "id": "energy-0c0a3a5c30462788"
   },
   {
-    "title": "How to hunt animals in GTA 6",
-    "summary": "Here's how to unlock hunting in GTA 6, how hunting works, and how to sell animals you have hunted to earn money.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/",
-    "timestamp": "2026-12-28T19:46:49Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/gta-6-hunting-unlock-sell-how-to/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-28T19:46:49Z",
-    "id": "energy-46c0e6419f6079f3"
-  },
-  {
-    "title": "Pokémon Winds And Waves Leak Sends The Turn-Based Combat Debate Into Overdrive",
-    "summary": "Game Freak has said it plans to move on from turn-based battles, but when?",
+    "title": "Emergency Physicians Ask Rockstar To Remove Hospital Violence From GTA 6: ‘This Is Not A Game, It Is A Reality We Face Every Day’",
+    "summary": "The American College of Emergency Physicians wants in-game hospitals to be ‘protected environments where players cannot engage in violence’",
     "source": "Kotaku",
-    "url": "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206",
-    "timestamp": "2026-12-28T19:34:49Z",
+    "url": "https://kotaku.com/grand-theft-auto-6-gta6-hospital-mission-scene-violence-2001014480",
+    "timestamp": "2026-12-29T16:30:53Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/pokemon-winds-waves-leaks-battle-system-turn-based-real-time-champions-2001014206"
+      "https://kotaku.com/grand-theft-auto-6-gta6-hospital-mission-scene-violence-2001014480"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-28T19:34:49Z",
-    "id": "energy-0d1c590bf35c3706"
+    "data_as_of": "2026-12-29T16:30:53Z",
+    "id": "energy-a4d157d34fd2aac5"
   },
   {
-    "title": "Dev Behind Beloved Puzzle Game Says Rogue Steam Version ‘Blatantly Exploits My Copyrighted Material’",
-    "summary": "The game is not available on any major platforms",
+    "title": "Actor Claims Rockstar Stole His Likeness For GTA 6′s Boobie Ike In New Lawsuit",
+    "summary": "Two Boobies",
     "source": "Kotaku",
-    "url": "https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201",
-    "timestamp": "2026-12-28T19:21:34Z",
+    "url": "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446",
+    "timestamp": "2026-12-29T16:00:03Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://kotaku.com/dev-behind-beloved-puzzle-game-says-rogue-steam-version-blatantly-exploits-my-copyrighted-material-2001014201"
+      "https://kotaku.com/actor-sues-rockstar-games-claiming-his-likeness-was-used-for-a-main-character-in-gta-6-2001014446"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-28T19:21:34Z",
-    "id": "energy-374a2db30959aec7"
-  },
-  {
-    "title": "Mixtape's Soundtrack Is Licensed in Perpetuity, and Artists Licensed Songs 'for Pennies'",
-    "summary": "Mixtape director Johnny Galvatron explains the \"generous\" licensing deals that made the hit indie possible.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/mixtape-licensing-johnny-galvatron-interview/",
-    "timestamp": "2026-12-28T19:00:21Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/mixtape-licensing-johnny-galvatron-interview/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-28T19:00:21Z",
-    "id": "energy-d4473d0ba454af69"
+    "data_as_of": "2026-12-29T16:00:03Z",
+    "id": "energy-a97637ba468230f4"
   },
   {
     "title": "Morphoice’s take on the Soviet Polivoks synth is FREE through December 31",

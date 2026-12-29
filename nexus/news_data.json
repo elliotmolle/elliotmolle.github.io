@@ -1,5 +1,48 @@
 [
   {
+    "title": "New training video explains storage as a transmission-only asset",
+    "summary": "The video explains how SATOAs differ from traditional market resources and how they can help address transmission constraints The post New training video explains storage as a transmission-only asset appeared first on ISO Newswire.",
+    "source": "ISO Newswire",
+    "url": "https://isonewswire.com/2026/12/29/new-training-video-explains-storage-as-a-transmission-only-asset/",
+    "timestamp": "2026-12-29T14:01:00Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://isonewswire.com/2026/12/29/new-training-video-explains-storage-as-a-transmission-only-asset/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "ISO New England",
+      "ISO-NE"
+    ],
+    "data_as_of": "2026-12-29T14:01:00Z",
+    "id": "energy-73b75674f56c3292"
+  },
+  {
+    "title": "Russia Begins Physical Startup Of Turkey’s First Nuclear Power Plant",
+    "summary": "Russia’s state nuclear corporation Rosatom has begun the physical startup of Unit 1 at Turkey’s first commercial nuclear power station, director-general Alexey Likhachev said on 28 December. Likhachev said fuel is planned to be loaded into the Akkuyu-1 reactor in the first quarter of 2027 and the plant is expected to supply its first electricity in late March or early April. Rosatom is building the facility on Turkey’s Mediterranean coast in Mersin province under a 2010 agreement reported to be worth nearly $25bn (€23bn). Four reactor units are under construction and work on the remaining units is continuing, Likhachev said.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/russia-begins-physical-startup-of-turkey-s-first-nuclear-power-plant-12-2-2026",
+    "timestamp": "2026-12-29T10:44:37Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/russia-begins-physical-startup-of-turkey-s-first-nuclear-power-plant-12-2-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-29T10:44:37Z",
+    "id": "energy-731d669ae47d60a9"
+  },
+  {
     "title": "New training videos illustrate buyer-side market power evaluation outcomes",
     "summary": "The videos use case studies to explore different outcomes. The post New training videos illustrate buyer-side market power evaluation outcomes appeared first on ISO Newswire.",
     "source": "ISO Newswire",
