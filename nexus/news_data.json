@@ -1,5 +1,26 @@
 [
   {
+    "title": "China Pours First Concrete For Hualong One At ‘World’s First’ Hybrid Nuclear Power Station",
+    "summary": "First concrete has been poured for the nuclear island of the second Hualong One nuclear power reactor at the site of a “world first” hybrid nuclear power station in Jiangsu province, eastern China. According to official announcements from China National Nuclear Power (CNNP), a subsidiary of China National Nuclear Corporation (CNNC), construction of Phase I of the Jiangsu Xuwei Nuclear Energy Heating and Power Plant is now fully underway, with all three units having officially started construction in 2026. The Jiangsu Xuwei project, owned and managed by CNNC subsidiary CNNC Suneng Nuclear Power Company, will consist of two Hualong One pressurised water reactor (PWR) units and a high-temperature gas-cooled reactor (HTGR) known as Chilong One.",
+    "source": "NucNet: Global Nuclear News",
+    "url": "https://www.nucnet.org/news/china-pours-first-concrete-for-hualong-one-at-world-s-first-hybrid-nuclear-power-station-12-3-2026",
+    "timestamp": "2026-12-30T10:39:04Z",
+    "topic": "Energy",
+    "category": "Nuclear Technology",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.nucnet.org/news/china-pours-first-concrete-for-hualong-one-at-world-s-first-hybrid-nuclear-power-station-12-3-2026"
+    ],
+    "source_tier": "trade",
+    "primary_source": false,
+    "entities": [
+      "NucNet"
+    ],
+    "data_as_of": "2026-12-30T10:39:04Z",
+    "id": "energy-b271762ec55ac107"
+  },
+  {
     "title": "New training video explains storage as a transmission-only asset",
     "summary": "The video explains how SATOAs differ from traditional market resources and how they can help address transmission constraints The post New training video explains storage as a transmission-only asset appeared first on ISO Newswire.",
     "source": "ISO Newswire",
