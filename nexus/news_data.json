@@ -1,5 +1,27 @@
 [
   {
+    "title": "ISO-NE files 2nd phase of capacity auction reforms with FERC",
+    "summary": "The reforms are intended to improve power system reliability and cost-effectiveness as the region’s resource mix evolves. The post ISO-NE files 2nd phase of capacity auction reforms with FERC appeared first on ISO Newswire.",
+    "source": "ISO Newswire",
+    "url": "https://isonewswire.com/2026/12/31/iso-ne-files-2nd-phase-of-capacity-auction-reforms-with-ferc/",
+    "timestamp": "2026-12-31T14:09:55Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://isonewswire.com/2026/12/31/iso-ne-files-2nd-phase-of-capacity-auction-reforms-with-ferc/"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "ISO New England",
+      "ISO-NE"
+    ],
+    "data_as_of": "2026-12-31T14:09:55Z",
+    "id": "energy-8ea271aeb4c9904e"
+  },
+  {
     "title": "China Pours First Concrete For Hualong One At ‘World’s First’ Hybrid Nuclear Power Station",
     "summary": "First concrete has been poured for the nuclear island of the second Hualong One nuclear power reactor at the site of a “world first” hybrid nuclear power station in Jiangsu province, eastern China. According to official announcements from China National Nuclear Power (CNNP), a subsidiary of China National Nuclear Corporation (CNNC), construction of Phase I of the Jiangsu Xuwei Nuclear Energy Heating and Power Plant is now fully underway, with all three units having officially started construction in 2026. The Jiangsu Xuwei project, owned and managed by CNNC subsidiary CNNC Suneng Nuclear Power Company, will consist of two Hualong One pressurised water reactor (PWR) units and a high-temperature gas-cooled reactor (HTGR) known as Chilong One.",
     "source": "NucNet: Global Nuclear News",
@@ -62,27 +84,5 @@
     ],
     "data_as_of": "2026-12-29T10:44:37Z",
     "id": "energy-731d669ae47d60a9"
-  },
-  {
-    "title": "New training videos illustrate buyer-side market power evaluation outcomes",
-    "summary": "The videos use case studies to explore different outcomes. The post New training videos illustrate buyer-side market power evaluation outcomes appeared first on ISO Newswire.",
-    "source": "ISO Newswire",
-    "url": "https://isonewswire.com/2026/12/28/new-training-videos-illustrate-buyer-side-market-power-evaluation-outcomes/",
-    "timestamp": "2026-12-28T15:47:26Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://isonewswire.com/2026/12/28/new-training-videos-illustrate-buyer-side-market-power-evaluation-outcomes/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "ISO New England",
-      "ISO-NE"
-    ],
-    "data_as_of": "2026-12-28T15:47:26Z",
-    "id": "energy-6740000a2970c41f"
   }
 ]
