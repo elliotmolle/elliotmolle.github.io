@@ -1,57 +1,165 @@
 [
   {
-    "title": "What Can We Learn From the State of Video Games in 2026? Nothing!",
-    "summary": "A complicated year for video games made it hard to figure out what's working and what's not in a troubled industry.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/video-game-industry-2026-analysis/",
-    "timestamp": "2026-12-31T17:30:20Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/video-game-industry-2026-analysis/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-31T17:30:20Z",
-    "id": "energy-39ce4c3b08e57c23"
-  },
-  {
-    "title": "Most frontier labs are tracking you, and you cannot stop them",
+    "title": "I Built an Image Forensics Tool. Then It Lost a Boat",
     "summary": "Comments",
     "source": "Hacker News",
-    "url": "https://awfulaitools.com/blog",
-    "timestamp": "2026-12-31T17:22:05Z",
+    "url": "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/",
+    "timestamp": "2027-01-01T17:17:01Z",
     "topic": "Computer Science",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://awfulaitools.com/blog"
+      "https://www.argeliuslabs.com/i-built-an-image-forensics-tool-then-it-lost-a-boat/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-31T17:22:05Z",
-    "id": "energy-365629de9efd68bb"
+    "data_as_of": "2027-01-01T17:17:01Z",
+    "id": "energy-dd861f77ebf43d20"
   },
   {
-    "title": "GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a Catch",
-    "summary": "GTA 6 dataminer uncovers fan-requested option to reduce vignetting in latest updates, but you can’t use it yet",
+    "title": "TRELLIS.3",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "timestamp": "2027-01-01T17:06:58Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://microsoft.github.io/TRELLIS.3/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2027-01-01T17:06:58Z",
+    "id": "energy-26b35c3123b60bf9"
+  },
+  {
+    "title": "A list of disposable email domains",
+    "summary": "Comments",
+    "source": "Hacker News",
+    "url": "https://github.com/disposable-email-domains/disposable-email-domains",
+    "timestamp": "2027-01-01T17:06:39Z",
+    "topic": "Computer Science",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://github.com/disposable-email-domains/disposable-email-domains"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2027-01-01T17:06:39Z",
+    "id": "energy-7088b308cc615676"
+  },
+  {
+    "title": "‘Dracula,’ ‘Frankenstein,’ and More Classics Officially Enter the Public Domain in 2027",
+    "summary": "Discover the movies, books, and characters entering the U.S. public domain in 2027, including the 1931 films Dracula and Frankenstein.",
     "source": "Polygon.com",
-    "url": "https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/",
-    "timestamp": "2026-12-31T17:14:15Z",
+    "url": "https://www.polygon.com/public-domain-list-2027/",
+    "timestamp": "2027-01-01T17:00:22Z",
     "topic": "Gaming",
     "category": "General",
     "impact": "Low",
     "sentiment": "Neutral",
     "citations": [
-      "https://www.polygon.com/grand-theft-auto-6-update-reduce-vignette-feature-revealed-datamine/"
+      "https://www.polygon.com/public-domain-list-2027/"
     ],
     "source_tier": "primary",
     "primary_source": false,
-    "data_as_of": "2026-12-31T17:14:15Z",
-    "id": "energy-515c34517773d79e"
+    "data_as_of": "2027-01-01T17:00:22Z",
+    "id": "energy-02ca48964c15a16c"
+  },
+  {
+    "title": "10 Best Sci-Fi and Fantasy TV Shows of 2026, Ranked",
+    "summary": "From epic fantasy adventures to ambitious sci-fi dramas, these are the 10 best science fiction and fantasy TV shows of 2026, ranked.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/",
+    "timestamp": "2027-01-01T16:00:21Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/best-science-fiction-fantasy-tv-shows-2026/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2027-01-01T16:00:21Z",
+    "id": "energy-c45cee53e580b95a"
+  },
+  {
+    "title": "2026’s Most Overlooked R-Rated Sci-Fi Thriller Is Now Streaming on HBO Max",
+    "summary": "Director Adam Wingard's most recent horror-thriller may still find its footing.",
+    "source": "Polygon.com",
+    "url": "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/",
+    "timestamp": "2027-01-01T15:00:21Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.polygon.com/onslaught-2026-streaming-release-hbo-max/"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2027-01-01T15:00:21Z",
+    "id": "energy-b32f8a6249d9e012"
+  },
+  {
+    "title": "How batteries changed California’s grid",
+    "summary": "A conversation with David Hothschild and Siva Gunda of the California Energy Commission.",
+    "source": "Volts",
+    "url": "https://www.volts.wtf/p/how-batteries-changed-californias",
+    "timestamp": "2027-01-01T14:01:51Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.volts.wtf/p/how-batteries-changed-californias"
+    ],
+    "source_tier": "opinion",
+    "primary_source": false,
+    "data_as_of": "2027-01-01T14:01:51Z",
+    "id": "energy-ab90df064d7ae0bd"
+  },
+  {
+    "title": "Anti-Piracy Measure Reportedly Morphs Cutesy New Ant Colony Sim Into A Horror Game With Multiple Endings",
+    "summary": "The pirated version of the Steam indie game Antopolis: The Ant Colony Simulator sounds like something straight out of a creepypasta",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289",
+    "timestamp": "2026-12-31T19:00:14Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/anti-piracy-measure-reportedly-morphs-cutesy-new-ant-colony-sim-into-a-horror-game-with-multiple-endings-2001015289"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-31T19:00:14Z",
+    "id": "energy-aef35f6632ddd2a4"
+  },
+  {
+    "title": "GTA 6‘s Podcasts Are A Nightmare, And I Need More Of Them",
+    "summary": "Rockstar has outdone itself",
+    "source": "Kotaku",
+    "url": "https://kotaku.com/gta-6s-podcasts-are-a-nightmare-and-i-need-more-of-them-2001014879",
+    "timestamp": "2026-12-31T18:00:11Z",
+    "topic": "Gaming",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://kotaku.com/gta-6s-podcasts-are-a-nightmare-and-i-need-more-of-them-2001014879"
+    ],
+    "source_tier": "primary",
+    "primary_source": false,
+    "data_as_of": "2026-12-31T18:00:11Z",
+    "id": "energy-2c03489a47205080"
   },
   {
     "title": "Zack Zwiezen’s Top 10 Games Of 2026",
@@ -70,96 +178,6 @@
     "primary_source": false,
     "data_as_of": "2026-12-31T17:00:31Z",
     "id": "energy-aa4c646d45446fd4"
-  },
-  {
-    "title": "Nimony 6.0.0 – The final evolution of Nim",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://nimony.org/version_6_0_0.html",
-    "timestamp": "2026-12-31T16:39:45Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://nimony.org/version_6_0_0.html"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-31T16:39:45Z",
-    "id": "energy-29a1626d016a6212"
-  },
-  {
-    "title": "Microsoft's AI Chief: 15 predictions for 2027",
-    "summary": "Comments",
-    "source": "Hacker News",
-    "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
-    "timestamp": "2026-12-31T16:34:00Z",
-    "topic": "Computer Science",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://x.com/mustafasuleyman/status/2137942334503370810"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-31T16:34:00Z",
-    "id": "energy-2343fba055564a33"
-  },
-  {
-    "title": "Epic Games Store Officially Makes Co-op FPS Free to Claim for Limited Time",
-    "summary": "The Epic Games Store has a selection of free PC games that changes every week. The latest free offering will be available until Jan. 7.",
-    "source": "Polygon.com",
-    "url": "https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/",
-    "timestamp": "2026-12-31T16:13:46Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.polygon.com/epic-games-store-free-games-december-31-2026-pc-download/"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-31T16:13:46Z",
-    "id": "energy-d504bb9921ce8237"
-  },
-  {
-    "title": "The Best Video Game Moments Of 2026",
-    "summary": "From big narrative reveals to little mechanical moments, here are some of our favorite moments in games this year",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/the-best-video-game-moments-of-2026-2001014918",
-    "timestamp": "2026-12-31T16:00:39Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/the-best-video-game-moments-of-2026-2001014918"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-31T16:00:39Z",
-    "id": "energy-9441719ac7fe1835"
-  },
-  {
-    "title": "Sony Sues Trump Government To Get Its Full Tariff Refund Back",
-    "summary": "The PlayStation 5 maker is demanding a prompt refund while an appeal is underway",
-    "source": "Kotaku",
-    "url": "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285",
-    "timestamp": "2026-12-31T15:15:46Z",
-    "topic": "Gaming",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://kotaku.com/sony-sues-trump-government-to-get-its-tariff-refund-back-2001015285"
-    ],
-    "source_tier": "primary",
-    "primary_source": false,
-    "data_as_of": "2026-12-31T15:15:46Z",
-    "id": "energy-ea77e0a0d959b6ae"
   },
   {
     "title": "Ronda Rousey announces she's pregnant with her third child",

@@ -1,5 +1,29 @@
 [
   {
+    "title": "2026 Year in Review: The Top 10 Stories That Defined the Year",
+    "summary": "Long-term planning delivered meaningful results for Entergy Mississippi customers and communities in 2026, including lower costs, a more resilient grid and new opportunities for economic growth. These 10 stories capture the progress and partnerships shaping Mississippi’s energy future. Source",
+    "source": "Entergy",
+    "url": "https://www.entergy.com/blog/2026-year-in-review-the-top-10-stories-that-defined-the-year",
+    "timestamp": "2026-12-31T19:22:36Z",
+    "topic": "Energy",
+    "category": "General",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.entergy.com/blog/2026-year-in-review-the-top-10-stories-that-defined-the-year"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "Entergy"
+    ],
+    "tickers": [
+      "ETR"
+    ],
+    "data_as_of": "2026-12-31T19:22:36Z",
+    "id": "energy-6d618ef330009e2e"
+  },
+  {
     "title": "ISO-NE files 2nd phase of capacity auction reforms with FERC",
     "summary": "The reforms are intended to improve power system reliability and cost-effectiveness as the region’s resource mix evolves. The post ISO-NE files 2nd phase of capacity auction reforms with FERC appeared first on ISO Newswire.",
     "source": "ISO Newswire",
@@ -22,6 +46,58 @@
     "id": "energy-8ea271aeb4c9904e"
   },
   {
+    "title": "Hakan Ozmen",
+    "summary": "Hakan Ozmen Ashutosh Kumar Wed, 12/30/2026 - 10:36 Hakan Ozmen is chief executive officer (CEO) of GE Vernova’s Wind segment, leading a global team that delivers onshore and offshore wind turbines, technology, and services to meet the world’s growing demand for affordable, reliable, carbon-free power. Hakan brings more than 30 years of international leadership experience across the energy, infrastructure, and telecommunications sectors. From 2025 to 2026, he served as CEO of Gridspertise Group, a company backed by Enel and CVC Capital Partners that delivers software, services, and advanced metering technologies to modernize electricity grids. From 2018 to 2025, he served as executive vice president of Prysmian Group and president and CEO of Prysmian PowerLink, leading its global transmission and subsea projects business. He oversaw 21 manufacturing facilities and a fleet of cable-laying vessels, delivering major international infrastructure projects and advancing next-generation high-voltage direct current (HVDC) technology. From 2011 to 2018, Hakan served as president and CEO of Prysmian Group North America, overseeing operations across the United States, Canada, and Central Amer…",
+    "source": "GE Vernova | The Energy of Change",
+    "url": "https://www.gevernova.com/company/leadership/hakan-ozmen",
+    "timestamp": "2026-12-30T15:36:48Z",
+    "topic": "Energy",
+    "category": "Company News",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.gevernova.com/company/leadership/hakan-ozmen"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "GE Vernova",
+      "GE-Hitachi",
+      "GE"
+    ],
+    "tickers": [
+      "GEV"
+    ],
+    "data_as_of": "2026-12-30T15:36:48Z",
+    "id": "energy-9b9e99cb6368aa40"
+  },
+  {
+    "title": "Claire McDonough",
+    "summary": "Claire McDonough Ashutosh Kumar Wed, 12/30/2026 - 10:30 Claire McDonough is chief financial officer (CFO) of GE Vernova. In this role, she oversees all aspects of finance, digital technology, sourcing, and business development, and is responsible for relationships with investors, capital markets, and rating agencies as well as overall business process transformation. Claire joined GE Vernova in November of 2026. Most recently, Claire served as CFO of Rivian, where she was responsible for finance, corporate and business development, strategy, vehicle repair and maintenance and facilities. In this role, she guided Rivian through its initial public offering, created a strong financial foundation and managed multiple complex, multi-billion-dollar initiatives – including Rivian’s joint venture with Volkswagen Group. Prior to Rivian, Claire served as a Managing Director in Investment Banking and co-head of the Disruptive Commerce Group at J.P. Morgan. She has also held financial leadership roles at Fairway Market and Credit Suisse, bringing a sophisticated blend of capital markets expertise and hands-on operational leadership. Claire also spent a period of time as a professional pastry…",
+    "source": "GE Vernova | The Energy of Change",
+    "url": "https://www.gevernova.com/company/leadership/claire-mcdonough",
+    "timestamp": "2026-12-30T15:30:43Z",
+    "topic": "Energy",
+    "category": "Company News",
+    "impact": "Low",
+    "sentiment": "Neutral",
+    "citations": [
+      "https://www.gevernova.com/company/leadership/claire-mcdonough"
+    ],
+    "source_tier": "primary",
+    "primary_source": true,
+    "entities": [
+      "GE Vernova",
+      "GE-Hitachi",
+      "GE"
+    ],
+    "tickers": [
+      "GEV"
+    ],
+    "data_as_of": "2026-12-30T15:30:43Z",
+    "id": "energy-6cef5a1f3754f343"
+  },
+  {
     "title": "China Pours First Concrete For Hualong One At ‘World’s First’ Hybrid Nuclear Power Station",
     "summary": "First concrete has been poured for the nuclear island of the second Hualong One nuclear power reactor at the site of a “world first” hybrid nuclear power station in Jiangsu province, eastern China. According to official announcements from China National Nuclear Power (CNNP), a subsidiary of China National Nuclear Corporation (CNNC), construction of Phase I of the Jiangsu Xuwei Nuclear Energy Heating and Power Plant is now fully underway, with all three units having officially started construction in 2026. The Jiangsu Xuwei project, owned and managed by CNNC subsidiary CNNC Suneng Nuclear Power Company, will consist of two Hualong One pressurised water reactor (PWR) units and a high-temperature gas-cooled reactor (HTGR) known as Chilong One.",
     "source": "NucNet: Global Nuclear News",
@@ -41,48 +117,5 @@
     ],
     "data_as_of": "2026-12-30T10:39:04Z",
     "id": "energy-b271762ec55ac107"
-  },
-  {
-    "title": "New training video explains storage as a transmission-only asset",
-    "summary": "The video explains how SATOAs differ from traditional market resources and how they can help address transmission constraints The post New training video explains storage as a transmission-only asset appeared first on ISO Newswire.",
-    "source": "ISO Newswire",
-    "url": "https://isonewswire.com/2026/12/29/new-training-video-explains-storage-as-a-transmission-only-asset/",
-    "timestamp": "2026-12-29T14:01:00Z",
-    "topic": "Energy",
-    "category": "General",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://isonewswire.com/2026/12/29/new-training-video-explains-storage-as-a-transmission-only-asset/"
-    ],
-    "source_tier": "primary",
-    "primary_source": true,
-    "entities": [
-      "ISO New England",
-      "ISO-NE"
-    ],
-    "data_as_of": "2026-12-29T14:01:00Z",
-    "id": "energy-73b75674f56c3292"
-  },
-  {
-    "title": "Russia Begins Physical Startup Of Turkey’s First Nuclear Power Plant",
-    "summary": "Russia’s state nuclear corporation Rosatom has begun the physical startup of Unit 1 at Turkey’s first commercial nuclear power station, director-general Alexey Likhachev said on 28 December. Likhachev said fuel is planned to be loaded into the Akkuyu-1 reactor in the first quarter of 2027 and the plant is expected to supply its first electricity in late March or early April. Rosatom is building the facility on Turkey’s Mediterranean coast in Mersin province under a 2010 agreement reported to be worth nearly $25bn (€23bn). Four reactor units are under construction and work on the remaining units is continuing, Likhachev said.",
-    "source": "NucNet: Global Nuclear News",
-    "url": "https://www.nucnet.org/news/russia-begins-physical-startup-of-turkey-s-first-nuclear-power-plant-12-2-2026",
-    "timestamp": "2026-12-29T10:44:37Z",
-    "topic": "Energy",
-    "category": "Nuclear Technology",
-    "impact": "Low",
-    "sentiment": "Neutral",
-    "citations": [
-      "https://www.nucnet.org/news/russia-begins-physical-startup-of-turkey-s-first-nuclear-power-plant-12-2-2026"
-    ],
-    "source_tier": "trade",
-    "primary_source": false,
-    "entities": [
-      "NucNet"
-    ],
-    "data_as_of": "2026-12-29T10:44:37Z",
-    "id": "energy-731d669ae47d60a9"
   }
 ]
